@@ -135,3 +135,12 @@ test("ja: ビデオ, never 動画", async () => {
   const { readFileSync } = await import("node:fs");
   for (const file of ["src/i18n/ui/ja.ts", "src/i18n/before/ja.json", "src/content/legal/privacy/ja.json"]) expect(readFileSync(file, "utf8"), file).not.toContain("動画");
 });
+
+// No page warns about files from versions before 0.4.41: no release before it was used
+// by anyone else (owner, 27 November 2026)
+for (const code of codes) {
+  test(`${code}: no warning about versions before 0.4.41`, async () => {
+    for (const [key, text] of Object.entries(await strings(code))) expect(text, key).not.toContain("0.4.41");
+  });
+}
+

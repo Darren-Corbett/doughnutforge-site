@@ -67,7 +67,10 @@ test("first 3.0 store: the FAQs on new contact codes and older apps", async ({ p
   // Older files: every .vlt2 file still opens in 3.0 (it no longer reads .vlt1, which the site never names)
   await page.goto("/security/technical-details/");
   const technical = await page.locator("main").innerText();
-  expect(technical.includes("Every .vlt2 file made by an earlier version still opens"), "older files line").toBe(on);
+  // True of every version, so not held for a stage; no warning about versions before 0.4.41,
+  // which nobody else ever used (owner, 27 November 2026)
+  expect(technical, "older files line").toContain("Every .vlt2 file made by an earlier version still opens in the current version.");
+  expect(technical).not.toContain("0.4.41");
   expect(technical).not.toContain(".vlt1");
 });
 
