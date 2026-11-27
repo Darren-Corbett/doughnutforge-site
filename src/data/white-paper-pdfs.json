@@ -1,1 +1,122 @@
-{}
+{
+  "cs": {
+    "source": "effafbaa1d25b20607287635348b1af1b2c6d63c9230af6c8081ad2be9ea02e8",
+    "pdf": "76727870f7695511b08e1ec8a5d5f43e07174d41fa4f78ac8b38257b886ff5b3"
+  },
+  "da": {
+    "source": "113bf6a9b958b5f5a39cd18515df548df7cb3ffa4f3fc6cd934781c2516fb87f",
+    "pdf": "bf6747befbab57696538b2bd6902f634ef27627e29663f2be1f36f256247b7b0"
+  },
+  "de": {
+    "source": "cdf1e9d344cdbb16284ed4a802b2b69c8b7709fe8f26d937d5ca248e8921c6f1",
+    "pdf": "df1df6a8c9fbf18441a95a6eac1dea54191f2ace114e308d7db23a9e8fe099e4"
+  },
+  "el": {
+    "source": "f76647f5c901cc5b4b5ccd21f01e323662afd148a4dea353e581944ef92582a5",
+    "pdf": "1c701a3b866e0b32cbeed7544cb93e29000b68d11dcee38bebf54e0000ddd230"
+  },
+  "en": {
+    "source": "3315c3255c17d685e4f962a10f7c648422c385b7726babe19b03f48f35280731",
+    "pdf": "678ed963c3009a63bdac8c7cd7c6cea4c943ce9ee118b0a3b8f478ab7e277db2"
+  },
+  "en-US": {
+    "source": "80e50feb474a812669336631a545bc2a98dbf22ee1a42f99d4c4dbc3e8b2509e",
+    "pdf": "2cbedf864c5bcd494572e68c6ab81b2457069c67bded0671d4e81384d074027a"
+  },
+  "es": {
+    "source": "3f4cdf28e5c8829d53a666ead9d6a0d5fe42c9f364bab3af37b3b93c35530553",
+    "pdf": "9d930d82ec384ed4332a98e163f1164426c6ea4f472f7e97f9e1df45f86aa59d"
+  },
+  "es-MX": {
+    "source": "20f68dbf4e678cbb51e4460b4db211616d95d28a4d4029c6ccd00e44e43f306a",
+    "pdf": "d6a02ccdddbbe49cd301b4fb73eb908efd6a29c27b5331624c7c8d416c31fb9e"
+  },
+  "fi": {
+    "source": "cfd54846b51d5a1dfe30c023c58db8f0b05754cf9a6bf8d37c6fabea9dcefd03",
+    "pdf": "fd799a4bc0635afa13ae9a519b68e5953ae82ce2c425a83e599329a9deec3ed9"
+  },
+  "fr": {
+    "source": "81d4821409c5bc710dbccbbb3df1b59d0fb94dae8edc78416318b847f872df12",
+    "pdf": "89590bef38696a6fa20464710fb54f2c8b778843f1eea9c7efb0a2d77c0a3bcf"
+  },
+  "hi": {
+    "source": "025b320b76a80129bdfdf76c327e8d611f0f7f9ffd0379ec407a6c58e018d757",
+    "pdf": "a7a77a94d6a09f25bda4a3008eb7a69b6cfc0837737f89af4817b093ac3b0e39"
+  },
+  "hu": {
+    "source": "33de27cc8cb5a5ac7d0dbc297023d44fcb320138f8d74a787003b6f7a9f4ecf5",
+    "pdf": "7ca161a4e8b8bf4557c5ef139397ddd3f477a7efc64987d3eb0821f50a252104"
+  },
+  "id": {
+    "source": "691fb9513ad73325dc560f59a482b7a2825ac7ee09568dc7fd47ceeec49d147b",
+    "pdf": "eacbca520ae972db5ce1498355b3c1fcf10158a9b957770b22d5b69cc2d63e06"
+  },
+  "it": {
+    "source": "9e230b476fe1ec7224b5143a699747f076c544c33986ed48db9d31eb6c193ae4",
+    "pdf": "696a05681ee80887aabad9b0dd323d16f0acdf0dd3c100fedeb44a1f5890b19f"
+  },
+  "ja": {
+    "source": "225a6f4faaa1ddae882cfaabe5ce19dd0385a6788bbd471ae79f864840337421",
+    "pdf": "60669682454dd7321f5b74757f776f250f8cad9a632cdae647ad4e1fca60a10e"
+  },
+  "ko": {
+    "source": "2c63c862d729847311b6943f25660d721d0afc5556a296021901499578abacc4",
+    "pdf": "66b4acf16b11289a764ccbe1137ff5d759793547213d9d40b26fa8e53ad0d51c"
+  },
+  "ms": {
+    "source": "3a72814c1375d61b187c7f28c038d274a7b6e5040d1e9e85d5a1b25ffb6b56e5",
+    "pdf": "d8d71f1ba67db3c30081dd90519b7a2a5dd3fb525f6a0bbebb7c81a171618b99"
+  },
+  "nl": {
+    "source": "ce1997bbde22076b621d48ff82ebdbd2a14448b822b93630d6ded1516a642d01",
+    "pdf": "cc3bed1ad7771cc67930d773c9aafe93aa735919338b6975a6fb44897832f800"
+  },
+  "no": {
+    "source": "07ce46fa8309fcc10361ee1dd4beb9cafcb4e606078726b82d85a0cc2a086d50",
+    "pdf": "fb7f237f6261a8c37f3a6c3bc659778c8a840b77d79210e219681abcfc6b73b4"
+  },
+  "pl": {
+    "source": "77e4fdd579b375bd4d7b60ff0015d94a0f21d8cddcece3ed91173dfed1699d68",
+    "pdf": "10375ffbd95e79343654ef77922ea8842a9db17349606fdce80c351e07ca0144"
+  },
+  "pt-BR": {
+    "source": "f3046eac8c5dc2bbc7dba1a7172955845faf0e4f5d2abbeba7a848e0a2925fe8",
+    "pdf": "b490f35045af34320aaba5d00b886ea1a1637e9eb4a0c23623587431c976c4b2"
+  },
+  "ro": {
+    "source": "3caf0d36d88b544910712ade3cb8f61543d8ff390f3942d78546ce6da143de51",
+    "pdf": "cf68d1b91b83a4262076afd82d7f69958cdd6345486104b3326e618d67efa6bd"
+  },
+  "ru": {
+    "source": "860caa0d309a16dec2645e3000522b04e063247b68a8ac269cabf8bf9f87d40a",
+    "pdf": "9582048f5c02a054819590e8612065f198e16419ea8eaeefb56c983fcfcd7d80"
+  },
+  "sv": {
+    "source": "ba7743ed32cb0bb67ff28bfcf36aeee1ee287255fa19a50c32a81b1e68516d57",
+    "pdf": "0b0bf1f347131e14bc1960f4c42bf0d7384ec82f40dd7cb214d5c822944af27e"
+  },
+  "th": {
+    "source": "a83bbe452530a22242f521fd3f8d1c76032f7207bb624843e417d77f14629328",
+    "pdf": "0cdfa44acfc1ecce930a6b285467492b80b917df04b81d05d2383a50590e4202"
+  },
+  "tr": {
+    "source": "598b8350a324c11415c78559526f671e721eed328d87a02cba4e678bddfd98e5",
+    "pdf": "66cee0927dec47111471fab29d663cb32942a59b5ce5b314b8a02043348eada2"
+  },
+  "uk": {
+    "source": "94696a63afdc9af4fadcd50d2a9eb2b3efece6532abdf2680224180384594b8e",
+    "pdf": "f70159421ce985d7809f706a13f5a594aed4791c74ad1765fe362d36a21e125f"
+  },
+  "vi": {
+    "source": "d74f648460a8acaf5962d819c973f896c37491dca3fef5ed9ab9cd555f7813c5",
+    "pdf": "0509804b29f77ea7bcd2a5c2c058d6524d7263f182f44dfa3bfa6b79f15f59c4"
+  },
+  "zh-CN": {
+    "source": "52eefd7f99ba1614cc3684cd0e84a14f783f3f497163890f8a412b866656c7f2",
+    "pdf": "39ef84995e5af49bb224012cc238908fff31081d672b68717773861f992a79a0"
+  },
+  "zh-TW": {
+    "source": "f0aab59b15a57393c6036ded3a0d6498704bed1fb1a43fe953c571d954174491",
+    "pdf": "e3619b791a02211835b7c0208f86cec35f50ee7b6332467ea57dc5687b15ef76"
+  }
+}

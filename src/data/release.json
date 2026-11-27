@@ -1,4 +1,4 @@
 {
-  "androidOnSale": false,
-  "storesWith3": []
+  "androidOnSale": true,
+  "storesWith3": ["ios", "android", "mac", "windows"]
 }
