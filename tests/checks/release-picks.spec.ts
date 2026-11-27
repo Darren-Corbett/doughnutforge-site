@@ -99,8 +99,10 @@ for (const code of codes) {
 
 // The white paper is a translated page: every language has its own, with hreflang (owner, 26 November 2026)
 test("the white paper is one of the translated pages", async () => {
-  const { translatedPages } = await import("../../src/i18n/alternates");
-  expect(translatedPages).toContain("security/white-paper/");
+  // Read as text: the module imports JSON the test runner cannot load (check-hreflang checks the built pages)
+  const { readFileSync } = await import("node:fs");
+  const list = readFileSync("src/i18n/alternates.ts", "utf8").match(/export const translatedPages = \[([\s\S]*?)\];/)![1]!;
+  expect(list).toContain('"security/white-paper/"');
 });
 
 // The claims review of 26 November 2026: the folders line, the pre-3.0 quantum limit and
