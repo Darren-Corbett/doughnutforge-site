@@ -380,7 +380,7 @@ export default {
   "technical.visible.dates.text": "没有密钥就无法读取任何日期。该文件带有您的电脑为任何文件赋予的普通日期。",
   "technical.visible.format.label": "它是 Doughnut Forge 文件这一事实，及其格式版本：",
   "technical.visible.format.text": "可见。",
-  "technical.visible.older": "用早于 0.4.41 的版本创建的文件，无需密钥即可看出它发给谁、由谁发送。用早期版本创建的每个 .vlt2 文件在当前版本中仍可打开。",
+  "technical.visible.older": "用早期版本创建的每个 .vlt2 文件在当前版本中仍可打开。",
   "technical.text.title": "将加密消息复制为文本",
   "technical.text.intro": "加密消息是纯文本：位于 BEGIN FORGE ENCLAVE 行和 END FORGE ENCLAVE 行之间的标准 Base64。它可以粘贴到电子邮件、聊天或帖子中。",
   "technical.text.wrap.label": "换行没有问题。",

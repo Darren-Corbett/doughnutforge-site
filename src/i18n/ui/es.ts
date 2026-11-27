@@ -376,7 +376,7 @@ export default {
   "technical.visible.dates.text": "no se puede leer ninguna fecha sin la clave. El archivo tiene las fechas normales que tu ordenador da a cualquier archivo.",
   "technical.visible.format.label": "Que es un archivo de Doughnut Forge, y la versión de su formato:",
   "technical.visible.format.text": "visibles.",
-  "technical.visible.older": "Los archivos creados con versiones anteriores a la 0.4.41 muestran sin la clave para quién son y quién los envió. Todo archivo .vlt2 creado con una versión anterior se sigue abriendo en la versión actual.",
+  "technical.visible.older": "Todo archivo .vlt2 creado con una versión anterior se sigue abriendo en la versión actual.",
   "technical.text.title": "Copiar un mensaje cifrado como texto",
   "technical.text.intro": "Un mensaje cifrado es texto sin formato: Base64 estándar entre una línea BEGIN FORGE ENCLAVE y una línea END FORGE ENCLAVE. Se puede pegar en un correo electrónico, un chat o una publicación.",
   "technical.text.wrap.label": "El ajuste de línea no es un problema.",

@@ -398,7 +398,7 @@ export default {
   "technical.visible.dates.text": "kulcs nélkül semmilyen dátum nem olvasható ki. A fájlon a szokásos dátumok szerepelnek, amelyeket a számítógéped bármely fájlnak ad.",
   "technical.visible.format.label": "Az, hogy Doughnut Forge-fájlról van szó, és a formátum verziója:",
   "technical.visible.format.text": "látható.",
-  "technical.visible.older": "A 0.4.41-nél régebbi verziókkal készült fájlok kulcs nélkül is megmutatják, kinek szólnak, és ki küldte őket. Minden korábbi verzióval készült .vlt2 fájl továbbra is megnyílik a jelenlegi verzióban.",
+  "technical.visible.older": "Minden korábbi verzióval készült .vlt2 fájl továbbra is megnyílik a jelenlegi verzióban.",
   "technical.text.title": "Titkosított üzenet másolása szövegként",
   "technical.text.intro": "A titkosított üzenet egyszerű szöveg: szabványos Base64 egy BEGIN FORGE ENCLAVE sor és egy END FORGE ENCLAVE sor között. Beilleszthető e-mailbe, csevegésbe vagy bejegyzésbe.",
   "technical.text.wrap.label": "A sortörés nem gond.",

@@ -394,7 +394,7 @@ export default {
   "technical.visible.dates.text": "ingen datoer kan læses uden nøglen. Filen har de normale datoer, som din computer giver enhver fil.",
   "technical.visible.format.label": "At det er en Doughnut Forge-fil, og dens formatversion:",
   "technical.visible.format.text": "synligt.",
-  "technical.visible.older": "Filer, der er lavet med versioner ældre end 0.4.41, viser uden nøglen, hvem de er til, og hvem der har sendt dem. Hver .vlt2-fil, der er lavet af en tidligere version, kan stadig åbnes i den nuværende version.",
+  "technical.visible.older": "Hver .vlt2-fil, der er lavet af en tidligere version, kan stadig åbnes i den nuværende version.",
   "technical.text.title": "Kopiering af en krypteret besked som tekst",
   "technical.text.intro": "En krypteret besked er almindelig tekst: standard-Base64 mellem en BEGIN FORGE ENCLAVE-linje og en END FORGE ENCLAVE-linje. Den kan indsættes i en e-mail, en chat eller et opslag.",
   "technical.text.wrap.label": "Ombrudte linjer er i orden.",

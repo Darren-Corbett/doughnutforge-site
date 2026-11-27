@@ -376,7 +376,7 @@ export default {
   "technical.visible.dates.text": "zonder de sleutel zijn geen datums te lezen. Het bestand heeft de gewone datums die uw computer aan elk bestand geeft.",
   "technical.visible.format.label": "Dat het een Doughnut Forge-bestand is, en de formaatversie:",
   "technical.visible.format.text": "zichtbaar.",
-  "technical.visible.older": "Bestanden die zijn gemaakt met versies ouder dan 0.4.41, tonen zonder de sleutel voor wie ze zijn en wie ze heeft verstuurd. Elk .vlt2-bestand dat met een eerdere versie is gemaakt, opent nog steeds in de huidige versie.",
+  "technical.visible.older": "Elk .vlt2-bestand dat met een eerdere versie is gemaakt, opent nog steeds in de huidige versie.",
   "technical.text.title": "Een versleuteld bericht als tekst kopiëren",
   "technical.text.intro": "Een versleuteld bericht is platte tekst: standaard Base64 tussen een regel BEGIN FORGE ENCLAVE en een regel END FORGE ENCLAVE. Het kan in een e-mail, een chat of een post worden geplakt.",
   "technical.text.wrap.label": "Afgebroken regels zijn geen probleem.",

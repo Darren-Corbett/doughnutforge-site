@@ -398,7 +398,7 @@ export default {
   "technical.visible.dates.text": "mitään päivämääriä ei voi lukea ilman avainta. Tiedostolla on tavalliset päivämäärät, jotka tietokoneesi antaa jokaiselle tiedostolle.",
   "technical.visible.format.label": "Se, että kyseessä on Doughnut Forge -tiedosto, ja sen muotoversio:",
   "technical.visible.format.text": "näkyvissä.",
-  "technical.visible.older": "Versiota 0.4.41 vanhemmilla versioilla tehdyt tiedostot näyttävät ilman avainta, kenelle ne on tarkoitettu ja kuka ne lähetti. Jokainen aiemmalla versiolla tehty .vlt2-tiedosto aukeaa edelleen nykyisessä versiossa.",
+  "technical.visible.older": "Jokainen aiemmalla versiolla tehty .vlt2-tiedosto aukeaa edelleen nykyisessä versiossa.",
   "technical.text.title": "Salatun viestin kopioiminen tekstinä",
   "technical.text.intro": "Salattu viesti on pelkkää tekstiä: tavallista Base64-koodausta BEGIN FORGE ENCLAVE -rivin ja END FORGE ENCLAVE -rivin välissä. Sen voi liittää sähköpostiin, chattiin tai julkaisuun.",
   "technical.text.wrap.label": "Rivitys ei haittaa.",

@@ -493,8 +493,7 @@ export default {
     "no dates can be read without the key. The file has the normal dates your computer gives any file.",
   "technical.visible.format.label": "That it is a Doughnut Forge file, and its format version:",
   "technical.visible.format.text": "visible.",
-  "technical.visible.older":
-    "Files made with versions older than 0.4.41 show who they are for, and who sent them, without the key. Every .vlt2 file made by an earlier version still opens in the current version.",
+  "technical.visible.older": "Every .vlt2 file made by an earlier version still opens in the current version.",
   "technical.text.title": "Copying an encrypted message as text",
   "technical.text.intro":
     "An encrypted message is plain text: standard Base64 between a BEGIN FORGE ENCLAVE line and an END FORGE ENCLAVE line. It can be pasted into an email, a chat or a post.",

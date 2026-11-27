@@ -388,7 +388,7 @@ export default {
   "technical.visible.dates.text": "tidak ada tanggal yang dapat dibaca tanpa kunci. File memiliki tanggal biasa yang diberikan komputer Anda pada file apa pun.",
   "technical.visible.format.label": "Bahwa ini file Doughnut Forge, dan versi formatnya:",
   "technical.visible.format.text": "terlihat.",
-  "technical.visible.older": "File yang dibuat dengan versi lebih lama dari 0.4.41 menunjukkan untuk siapa file itu dan siapa pengirimnya tanpa kunci. Setiap file .vlt2 yang dibuat oleh versi sebelumnya tetap dapat dibuka di versi saat ini.",
+  "technical.visible.older": "Setiap file .vlt2 yang dibuat oleh versi sebelumnya tetap dapat dibuka di versi saat ini.",
   "technical.text.title": "Menyalin pesan terenkripsi sebagai teks",
   "technical.text.intro": "Pesan terenkripsi adalah teks biasa: Base64 standar di antara baris BEGIN FORGE ENCLAVE dan baris END FORGE ENCLAVE. Pesan ini dapat ditempelkan ke email, obrolan, atau postingan.",
   "technical.text.wrap.label": "Baris yang dipecah tidak masalah.",

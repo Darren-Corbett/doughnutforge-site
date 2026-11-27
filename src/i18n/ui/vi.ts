@@ -396,7 +396,7 @@ export default {
   "technical.visible.dates.text": "không thể đọc được ngày giờ nào khi không có khóa. Tệp có các ngày giờ thông thường mà máy tính của bạn gán cho mọi tệp.",
   "technical.visible.format.label": "Việc đây là tệp Doughnut Forge, và phiên bản định dạng của tệp:",
   "technical.visible.format.text": "thấy được.",
-  "technical.visible.older": "Các tệp được tạo bằng phiên bản cũ hơn 0.4.41 cho thấy chúng được gửi cho ai và ai đã gửi, mà không cần khóa. Mọi tệp .vlt2 được tạo bằng phiên bản trước vẫn mở được trong phiên bản hiện tại.",
+  "technical.visible.older": "Mọi tệp .vlt2 được tạo bằng phiên bản trước vẫn mở được trong phiên bản hiện tại.",
   "technical.text.title": "Sao chép tin nhắn đã mã hóa dưới dạng văn bản",
   "technical.text.intro": "Một tin nhắn đã mã hóa là văn bản thuần: Base64 tiêu chuẩn nằm giữa một dòng BEGIN FORGE ENCLAVE và một dòng END FORGE ENCLAVE. Có thể dán nó vào email, cuộc trò chuyện hoặc bài đăng.",
   "technical.text.wrap.label": "Xuống dòng không sao.",

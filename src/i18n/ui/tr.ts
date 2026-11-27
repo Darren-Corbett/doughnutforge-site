@@ -388,7 +388,7 @@ export default {
   "technical.visible.dates.text": "anahtar olmadan hiçbir tarih okunamaz. Dosya, bilgisayarınızın her dosyaya verdiği normal tarihleri taşır.",
   "technical.visible.format.label": "Bir Doughnut Forge dosyası olduğu ve biçim sürümü:",
   "technical.visible.format.text": "görünür.",
-  "technical.visible.older": "0.4.41'den eski sürümlerle oluşturulan dosyalar, kimin için olduklarını ve kimin gönderdiğini anahtar olmadan gösterir. Önceki bir sürümle oluşturulan her .vlt2 dosyası güncel sürümde yine de açılır.",
+  "technical.visible.older": "Önceki bir sürümle oluşturulan her .vlt2 dosyası güncel sürümde yine de açılır.",
   "technical.text.title": "Şifreli bir mesajı metin olarak kopyalama",
   "technical.text.intro": "Şifreli bir mesaj düz metindir: bir BEGIN FORGE ENCLAVE satırı ile bir END FORGE ENCLAVE satırı arasında standart Base64. Bir e-postaya, sohbete veya gönderiye yapıştırılabilir.",
   "technical.text.wrap.label": "Satır kaydırma sorun değildir.",

@@ -396,7 +396,7 @@ export default {
   "technical.visible.dates.text": "tiada tarikh boleh dibaca tanpa kunci. Fail itu mempunyai tarikh biasa yang diberikan oleh komputer anda kepada mana-mana fail.",
   "technical.visible.format.label": "Bahawa ia fail Doughnut Forge, dan versi formatnya:",
   "technical.visible.format.text": "kelihatan.",
-  "technical.visible.older": "Fail yang dibuat dengan versi lebih lama daripada 0.4.41 menunjukkan untuk siapa ia, dan siapa yang menghantarnya, tanpa kunci. Setiap fail .vlt2 yang dibuat oleh versi terdahulu masih boleh dibuka dalam versi semasa.",
+  "technical.visible.older": "Setiap fail .vlt2 yang dibuat oleh versi terdahulu masih boleh dibuka dalam versi semasa.",
   "technical.text.title": "Menyalin mesej tersulit sebagai teks",
   "technical.text.intro": "Mesej yang disulitkan ialah teks biasa: Base64 standard di antara baris BEGIN FORGE ENCLAVE dan baris END FORGE ENCLAVE. Ia boleh ditampal ke dalam e-mel, sembang atau hantaran.",
   "technical.text.wrap.label": "Baris yang dibalut tidak mengapa.",

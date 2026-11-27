@@ -62,7 +62,6 @@ export const gated: Partial<Record<UiKey, Stage>> = {
   "faq.older.q": "first3",
   "faq.older.a": "first3",
   "faq.share.a": "first3",
-  "technical.visible.older": "first3",
   "roadmap.small.text": "first3",
   "home.phones.title": "first3",
   "home.phones.text": "first3",

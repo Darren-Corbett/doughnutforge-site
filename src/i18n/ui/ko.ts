@@ -384,7 +384,7 @@ export default {
   "technical.visible.dates.text": "키 없이는 어떤 날짜도 읽을 수 없습니다. 파일에는 컴퓨터가 모든 파일에 붙이는 일반적인 날짜가 있습니다.",
   "technical.visible.format.label": "Doughnut Forge 파일이라는 사실과 형식 버전:",
   "technical.visible.format.text": "보입니다.",
-  "technical.visible.older": "0.4.41보다 오래된 버전으로 만든 파일은 누구를 위한 것인지, 누가 보냈는지가 키 없이 보입니다. 이전 버전으로 만든 .vlt2 파일은 모두 현재 버전에서 계속 열립니다.",
+  "technical.visible.older": "이전 버전으로 만든 .vlt2 파일은 모두 현재 버전에서 계속 열립니다.",
   "technical.text.title": "암호화된 메시지를 텍스트로 복사하기",
   "technical.text.intro": "암호화된 메시지는 일반 텍스트입니다. BEGIN FORGE ENCLAVE 줄과 END FORGE ENCLAVE 줄 사이에 있는 표준 Base64입니다. 이메일, 채팅, 게시물에 붙여 넣을 수 있습니다.",
   "technical.text.wrap.label": "줄바꿈은 괜찮습니다.",

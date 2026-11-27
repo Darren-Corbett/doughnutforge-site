@@ -388,7 +388,7 @@ export default {
   "technical.visible.dates.text": "nicio dată nu poate fi citită fără cheie. Fișierul are datele obișnuite pe care computerul tău le dă oricărui fișier.",
   "technical.visible.format.label": "Faptul că este un fișier Doughnut Forge și versiunea formatului său:",
   "technical.visible.format.text": "vizibile.",
-  "technical.visible.older": "Fișierele create cu versiuni mai vechi de 0.4.41 arată, fără cheie, pentru cine sunt și cine le-a trimis. Fiecare fișier .vlt2 creat cu o versiune anterioară se deschide în continuare în versiunea actuală.",
+  "technical.visible.older": "Fiecare fișier .vlt2 creat cu o versiune anterioară se deschide în continuare în versiunea actuală.",
   "technical.text.title": "Copierea unui mesaj criptat ca text",
   "technical.text.intro": "Un mesaj criptat este text simplu: Base64 standard între o linie BEGIN FORGE ENCLAVE și o linie END FORGE ENCLAVE. Poate fi lipit într-un e-mail, un chat sau o postare.",
   "technical.text.wrap.label": "Împărțirea pe mai multe rânduri nu este o problemă.",

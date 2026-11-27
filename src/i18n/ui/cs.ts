@@ -397,7 +397,7 @@ export default {
   "technical.visible.dates.text": "bez klíče nelze přečíst žádné datum. Soubor má běžné datumy, které počítač dává každému souboru.",
   "technical.visible.format.label": "To, že jde o soubor Doughnut Forge, a verze jeho formátu:",
   "technical.visible.format.text": "viditelné.",
-  "technical.visible.older": "Soubory vytvořené ve verzích starších než 0.4.41 ukazují bez klíče, pro koho jsou a kdo je poslal. Každý soubor .vlt2 vytvořený v dřívější verzi se v aktuální verzi stále otevře.",
+  "technical.visible.older": "Každý soubor .vlt2 vytvořený v dřívější verzi se v aktuální verzi stále otevře.",
   "technical.text.title": "Kopírování zašifrované zprávy jako textu",
   "technical.text.intro": "Zašifrovaná zpráva je prostý text: standardní Base64 mezi řádkem BEGIN FORGE ENCLAVE a řádkem END FORGE ENCLAVE. Lze ji vložit do e-mailu, chatu nebo příspěvku.",
   "technical.text.wrap.label": "Zalomení řádků nevadí.",

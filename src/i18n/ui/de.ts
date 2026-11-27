@@ -376,7 +376,7 @@ export default {
   "technical.visible.dates.text": "Ohne den Schlüssel lassen sich keine Datumsangaben lesen. Die Datei hat die normalen Datumsangaben, die Ihr Computer jeder Datei gibt.",
   "technical.visible.format.label": "Dass es eine Doughnut Forge-Datei ist, und ihre Formatversion:",
   "technical.visible.format.text": "sichtbar.",
-  "technical.visible.older": "Dateien, die mit Versionen vor 0.4.41 erstellt wurden, zeigen ohne den Schlüssel, für wen sie bestimmt sind und wer sie gesendet hat. Jede .vlt2-Datei, die mit einer früheren Version erstellt wurde, lässt sich in der aktuellen Version weiterhin öffnen.",
+  "technical.visible.older": "Jede .vlt2-Datei, die mit einer früheren Version erstellt wurde, lässt sich in der aktuellen Version weiterhin öffnen.",
   "technical.text.title": "Eine verschlüsselte Nachricht als Text kopieren",
   "technical.text.intro": "Eine verschlüsselte Nachricht ist reiner Text: Standard-Base64 zwischen einer Zeile BEGIN FORGE ENCLAVE und einer Zeile END FORGE ENCLAVE. Sie lässt sich in eine E-Mail, einen Chat oder einen Beitrag einfügen.",
   "technical.text.wrap.label": "Umbrochene Zeilen sind kein Problem.",

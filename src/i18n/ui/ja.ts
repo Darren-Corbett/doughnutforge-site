@@ -384,7 +384,7 @@ export default {
   "technical.visible.dates.text": "キーがなければ、日付は一切読み取れません。ファイルには、コンピュータがどのファイルにも付ける通常の日付があります。",
   "technical.visible.format.label": "Doughnut Forgeのファイルであることと、その形式のバージョン：",
   "technical.visible.format.text": "見えます。",
-  "technical.visible.older": "0.4.41より前のバージョンで作られたファイルでは、誰宛てか、誰が送ったかがキーなしで見えます。以前のバージョンで作られた.vlt2ファイルは、どれも現在のバージョンで引き続き開けます。",
+  "technical.visible.older": "以前のバージョンで作られた.vlt2ファイルは、どれも現在のバージョンで引き続き開けます。",
   "technical.text.title": "暗号化したメッセージをテキストとしてコピーする",
   "technical.text.intro": "暗号化されたメッセージはプレーンテキストです。BEGIN FORGE ENCLAVEの行とEND FORGE ENCLAVEの行の間にある標準的なBase64です。メール、チャット、投稿に貼り付けられます。",
   "technical.text.wrap.label": "改行が入っても問題ありません。",
