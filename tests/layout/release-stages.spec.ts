@@ -152,7 +152,7 @@ test("3.0 live: the roadmap from roadmap.md", async ({ page }) => {
   expect(await page.locator('[data-roadmap="then"] h3').allInnerTexts()).toEqual(["Doughnut Forge 3.2"]);
   await release("then", "Doughnut Forge 3.2", "A release about strength, not new features.", [
     "A full security review of the whole app, from the encryption itself to how files arrive, open and are saved, approached the way an attacker would.",
-    "Its findings fixed before the release.",
+    "The fixes it leads to.",
     "The white paper updated to describe what changed.",
   ]);
   // Shipped, Next, Then, Later, in that order

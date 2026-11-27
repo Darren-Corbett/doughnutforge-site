@@ -80,13 +80,27 @@ for (const lang of languages)
   });
 
 // Each translation says the English paper is the reference, and links to it
-for (const lang of languages.filter((l) => l.code !== "en" && translated.has(l.code)))
+// US English is English with US spelling, not a translation: no reference line (owner, 27 November 2026)
+for (const lang of languages.filter((l) => l.code !== "en" && l.code !== "en-US" && translated.has(l.code)))
   test(`white paper ${lang.code}: names the English version as the reference`, async ({ page }) => {
     await page.goto(`/${lang.path}/security/white-paper/`);
     const note = page.locator("main .reference");
     await expect(note).toHaveCount(1);
     await expect(note.locator('a[href="/security/white-paper/"][hreflang="en"]')).toHaveText("English");
   });
+
+// A wide table that scrolls sideways can be reached by keyboard, from its own script file;
+// a table that fits gets no extra stop (owner, 27 November 2026)
+test("white paper: a table that scrolls is focusable, one that fits is not", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 800 });
+  await page.goto("/security/white-paper/");
+  await expect(page.locator("script:not([src])", { hasText: "tabIndex" })).toHaveCount(0);
+  const tables = await page.locator("main .paper table").evaluateAll((ts) =>
+    ts.map((t) => ({ scrolls: t.scrollWidth > t.clientWidth, tabindex: t.getAttribute("tabindex") })),
+  );
+  expect(tables.some((t) => t.scrolls), "some table scrolls at 320px").toBe(true);
+  for (const t of tables) expect(t.tabindex, JSON.stringify(t)).toBe(t.scrolls ? "0" : null);
+});
 
 test("white paper en: no reference note on the English paper itself", async ({ page }) => {
   await page.goto("/security/white-paper/");

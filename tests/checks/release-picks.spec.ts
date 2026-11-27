@@ -112,3 +112,24 @@ for (const code of codes) {
     expect(s["press.shots.text"]).toContain("Doughnut Forge 2");
   });
 }
+
+// Owner, 27 November 2026: the security page promises a reply, not a time; Russian and
+// Hindi use the app's word for "account"; Japanese uses the app's ビデオ for "video"
+test("en: every security report gets a reply, with no promised time", async () => {
+  const en = await strings("en");
+  const line = Object.values(en).find((s) => s.includes("Every report gets a reply"));
+  expect(line).toContain("Every report gets a reply.");
+  expect(line).not.toMatch(/within \d+ days/);
+});
+test("ru and hi: the app's word for account, everywhere", async () => {
+  const { readFileSync } = await import("node:fs");
+  for (const file of ["src/i18n/ui/ru.ts", "src/i18n/before/ru.json"]) {
+    const text = readFileSync(file, "utf8");
+    expect(text, file).not.toMatch(/аккаунт|учётн/i);
+  }
+  for (const file of ["src/i18n/ui/hi.ts", "src/i18n/before/hi.json", "src/content/legal/privacy/hi.json"]) expect(readFileSync(file, "utf8"), file).not.toContain("अकाउंट");
+});
+test("ja: ビデオ, never 動画", async () => {
+  const { readFileSync } = await import("node:fs");
+  for (const file of ["src/i18n/ui/ja.ts", "src/i18n/before/ja.json", "src/content/legal/privacy/ja.json"]) expect(readFileSync(file, "utf8"), file).not.toContain("動画");
+});
