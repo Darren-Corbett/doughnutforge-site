@@ -254,7 +254,7 @@ export default {
   "roadmap.v31.unlocked": "Le message n’est jamais enregistré déchiffré : il n’apparaît à l’écran que tant qu’il est ouvert.",
   "roadmap.v31.rtl": "L’arabe, l’hébreu, le persan et l’ourdou, avec toute l’app affichée de droite à gauche.",
   "roadmap.v32.review": "Un examen complet de la sécurité de toute l’app, du chiffrement lui-même à la façon dont les fichiers arrivent, s’ouvrent et sont enregistrés, mené comme le ferait un attaquant.",
-  "roadmap.v32.fixes": "Ses constats corrigés avant la sortie.",
+  "roadmap.v32.fixes": "Les corrections qui en découlent.",
   "roadmap.v32.paper": "Le livre blanc mis à jour pour décrire ce qui a changé.",
   "roadmap.v4.title": "Doughnut Forge 4.0",
   "roadmap.v4.text": "Pour celles et ceux qui travaillent dans un terminal.",
@@ -283,8 +283,7 @@ export default {
   "security.report.private": "Sur GitHub, seul le développeur peut voir votre signalement. Il vous faut pour cela un compte GitHub gratuit ; par e-mail, ce compte est inutile.",
   "security.report.include":
     "Merci d'indiquer la version de l'app et la plateforme, ou l'adresse de la page, ce que vous avez fait, ce qui s'est passé et, si possible, les étapes ou un fichier qui montre le problème. N'envoyez jamais vos mots de récupération, votre mot de passe ni vos clés privées.",
-  "security.report.promise":
-    "Chaque signalement reçoit une réponse, généralement sous 7 jours. Doughnut Forge n'engagera aucune poursuite contre quiconque recherche et signale un problème de bonne foi : sans nuire à personne ni lire les données d'autrui, et en laissant le temps de corriger le problème avant d'en partager les détails.",
+  "security.report.promise": "Chaque signalement reçoit une réponse. Doughnut Forge n'engagera aucune poursuite contre quiconque recherche et signale un problème de bonne foi : sans nuire à personne ni lire les données d'autrui, et en laissant le temps de corriger le problème avant d'en partager les détails.",
   "security.report.credit": "Si vous le souhaitez, votre nom est cité lors de la publication du correctif. Il n'existe pas de programme de bug bounty : les signalements ne sont pas rémunérés.",
   "security.report.button": "Signaler une vulnérabilité",
   "security.technical.text": "Pour les lecteurs techniques : les méthodes de chiffrement et les clés utilisées par Doughnut Forge, son format de fichier, ce qui est visible sans la clé, son comportement réseau et ce contre quoi il ne protège pas.",

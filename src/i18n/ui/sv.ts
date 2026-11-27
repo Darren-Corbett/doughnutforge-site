@@ -271,7 +271,7 @@ export default {
   "roadmap.v31.unlocked": "Meddelandet sparas aldrig dekrypterat: det visas på skärmen bara medan det är öppet.",
   "roadmap.v31.rtl": "Arabiska, hebreiska, persiska och urdu, med hela appen ordnad från höger till vänster.",
   "roadmap.v32.review": "En fullständig säkerhetsgenomgång av hela appen, från själva krypteringen till hur filer kommer in, öppnas och sparas, gjord så som en angripare skulle gå till väga.",
-  "roadmap.v32.fixes": "Fynden åtgärdade före lanseringen.",
+  "roadmap.v32.fixes": "Åtgärderna som den leder till.",
   "roadmap.v32.paper": "Vitboken uppdaterad med det som har ändrats.",
   "roadmap.v4.title": "Doughnut Forge 4.0",
   "roadmap.v4.text": "För den som arbetar i en terminal.",
@@ -300,8 +300,7 @@ export default {
   "security.report.private": "På GitHub kan bara utvecklaren se din rapport. Du behöver ett kostnadsfritt GitHub-konto för det; via e-post går det utan.",
   "security.report.include":
     "Ange appens version och plattform, eller sidans adress, vad du gjorde, vad som hände och, om du kan, stegen eller en fil som visar problemet. Skicka aldrig dina återställningsord, ditt lösenord eller dina privata nycklar.",
-  "security.report.promise":
-    "Varje rapport får ett svar, oftast inom 7 dagar. Doughnut Forge vidtar inga rättsliga åtgärder mot någon som letar efter och rapporterar ett problem i god tro: utan att skada någon eller läsa andras data, och med tid för en åtgärd innan detaljer delas.",
+  "security.report.promise": "Varje rapport får ett svar. Doughnut Forge vidtar inga rättsliga åtgärder mot någon som letar efter och rapporterar ett problem i god tro: utan att skada någon eller läsa andras data, och med tid för en åtgärd innan detaljer delas.",
   "security.report.credit": "Om du vill nämns du vid namn när rättelsen släpps. Det finns ingen bug bounty: rapporter ger ingen ersättning.",
   "security.report.button": "Rapportera en sårbarhet",
   "security.technical.text": "För tekniska läsare: de krypteringsmetoder och nycklar som Doughnut Forge använder, filformatet, vad som syns utan nyckeln, hur appen beter sig i nätverket och vad den inte skyddar mot.",

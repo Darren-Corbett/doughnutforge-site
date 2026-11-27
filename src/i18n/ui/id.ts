@@ -266,7 +266,7 @@ export default {
   "roadmap.v31.unlocked": "Pesan tidak pernah disimpan dalam keadaan sudah didekripsi: pesan hanya tampil di layar selama dibuka.",
   "roadmap.v31.rtl": "Arab, Ibrani, Persia, dan Urdu, dengan seluruh aplikasi ditata dari kanan ke kiri.",
   "roadmap.v32.review": "Tinjauan keamanan menyeluruh atas seluruh aplikasi, dari enkripsinya sendiri hingga cara file diterima, dibuka, dan disimpan, dilakukan dengan cara pandang seorang penyerang.",
-  "roadmap.v32.fixes": "Temuannya diperbaiki sebelum rilis.",
+  "roadmap.v32.fixes": "Perbaikan yang dihasilkan dari tinjauan ini.",
   "roadmap.v32.paper": "White paper diperbarui untuk menjelaskan apa yang berubah.",
   "roadmap.v4.title": "Doughnut Forge 4.0",
   "roadmap.v4.text": "Untuk orang yang bekerja di terminal.",
@@ -295,8 +295,7 @@ export default {
   "security.report.private": "Di GitHub, hanya pengembang yang dapat melihat laporan Anda. Untuk itu, Anda memerlukan akun GitHub gratis; melalui email, akun tidak diperlukan.",
   "security.report.include":
     "Mohon sertakan versi aplikasi dan platformnya, atau alamat halamannya, apa yang Anda lakukan, apa yang terjadi, dan jika bisa, langkah-langkahnya atau file yang menunjukkan masalahnya. Jangan pernah mengirim kata pemulihan, kata sandi, atau kunci privat Anda.",
-  "security.report.promise":
-    "Setiap laporan akan dibalas, biasanya dalam 7 hari. Doughnut Forge tidak akan mengambil tindakan hukum terhadap siapa pun yang mencari dan melaporkan masalah dengan iktikad baik: tanpa merugikan siapa pun atau membaca data orang lain, dan dengan memberi waktu untuk perbaikan sebelum membagikan detailnya.",
+  "security.report.promise": "Setiap laporan akan dibalas. Doughnut Forge tidak akan mengambil tindakan hukum terhadap siapa pun yang mencari dan melaporkan masalah dengan iktikad baik: tanpa merugikan siapa pun atau membaca data orang lain, dan dengan memberi waktu untuk perbaikan sebelum membagikan detailnya.",
   "security.report.credit": "Jika Anda mau, nama Anda akan dicantumkan saat perbaikannya dirilis. Tidak ada bug bounty: laporan tidak dibayar.",
   "security.report.button": "Laporkan kerentanan",
   "security.technical.text": "Untuk pembaca teknis: metode enkripsi dan kunci yang digunakan Doughnut Forge, format filenya, apa yang dapat dilihat tanpa kunci, perilakunya di jaringan, dan apa yang tidak dilindunginya.",

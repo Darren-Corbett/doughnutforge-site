@@ -272,7 +272,7 @@ export default {
   "roadmap.v31.unlocked": "Wiadomość nigdy nie jest zapisywana w postaci odszyfrowanej: widać ją na ekranie tylko wtedy, gdy jest otwarta.",
   "roadmap.v31.rtl": "Arabski, hebrajski, perski i urdu, z całą aplikacją ułożoną od prawej do lewej.",
   "roadmap.v32.review": "Pełny przegląd bezpieczeństwa całej aplikacji, od samego szyfrowania po to, jak pliki trafiają do aplikacji, są otwierane i zapisywane, prowadzony tak, jak podszedłby do tego atakujący.",
-  "roadmap.v32.fixes": "Wykryte problemy poprawione przed wydaniem.",
+  "roadmap.v32.fixes": "Poprawki wynikające z przeglądu.",
   "roadmap.v32.paper": "Biała księga zaktualizowana o to, co się zmieniło.",
   "roadmap.v4.title": "Doughnut Forge 4.0",
   "roadmap.v4.text": "Dla osób, które pracują w terminalu.",
@@ -301,8 +301,7 @@ export default {
   "security.report.private": "Na GitHubie Twoje zgłoszenie widzi tylko deweloper. Potrzebujesz do tego bezpłatnego konta GitHub; e-mailem możesz zgłosić problem bez konta.",
   "security.report.include":
     "Podaj wersję aplikacji i platformę albo adres strony, opisz swoje działania i to, co się stało, a jeśli możesz, dołącz kroki lub plik, który pokazuje problem. Nigdy nie wysyłaj swoich słów odzyskiwania, hasła ani kluczy prywatnych.",
-  "security.report.promise":
-    "Na każde zgłoszenie przychodzi odpowiedź, zwykle w ciągu 7 dni. Doughnut Forge nie podejmie kroków prawnych wobec nikogo, kto w dobrej wierze szuka problemu i go zgłasza: nikomu nie szkodząc, nie czytając danych innych osób i dając czas na poprawkę przed ujawnieniem szczegółów.",
+  "security.report.promise": "Na każde zgłoszenie przychodzi odpowiedź. Doughnut Forge nie podejmie kroków prawnych wobec nikogo, kto w dobrej wierze szuka problemu i go zgłasza: nikomu nie szkodząc, nie czytając danych innych osób i dając czas na poprawkę przed ujawnieniem szczegółów.",
   "security.report.credit": "Jeśli chcesz, Twoje nazwisko zostanie podane przy wydaniu poprawki. Nie ma programu nagród za błędy (bug bounty): za zgłoszenia nie jest wypłacane wynagrodzenie.",
   "security.report.button": "Zgłoś lukę bezpieczeństwa",
   "security.technical.text": "Dla czytelników z wiedzą techniczną: metody szyfrowania i klucze, których używa Doughnut Forge, format plików, co widać bez klucza, zachowanie w sieci oraz przed czym Doughnut Forge nie chroni.",

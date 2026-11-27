@@ -275,7 +275,7 @@ export default {
   "roadmap.v31.unlocked": "Az alkalmazás az üzenetet soha nem menti el visszafejtve: csak addig látszik a képernyőn, amíg nyitva van.",
   "roadmap.v31.rtl": "Arab, héber, perzsa és urdu nyelv, az egész alkalmazás jobbról balra rendezve.",
   "roadmap.v32.review": "Az egész alkalmazás teljes biztonsági felülvizsgálata, a titkosítástól kezdve addig, hogyan érkeznek, nyílnak meg és mentődnek el a fájlok, úgy megközelítve, ahogy egy támadó tenné.",
-  "roadmap.v32.fixes": "A megállapítások javítása a kiadás előtt.",
+  "roadmap.v32.fixes": "A felülvizsgálatból következő javítások.",
   "roadmap.v32.paper": "A fehér könyv frissítése, hogy leírja, mi változott.",
   "roadmap.v4.title": "Doughnut Forge 4.0",
   "roadmap.v4.text": "Azoknak, akik terminálban dolgoznak.",
@@ -304,8 +304,7 @@ export default {
   "security.report.private": "A GitHubon a bejelentésedet csak a fejlesztő látja. Ehhez ingyenes GitHub-fiókra van szükséged; e-mailben fiók nélkül is beküldheted.",
   "security.report.include":
     "Add meg az alkalmazás verzióját és a platformot, vagy az oldal címét, hogy mit csináltál, mi történt, és ha tudod, a lépéseket vagy egy fájlt, amely megmutatja a problémát. Soha ne küldd el a helyreállítási szavaidat, a jelszavadat vagy a privát kulcsaidat.",
-  "security.report.promise":
-    "Minden bejelentésre érkezik válasz, általában 7 napon belül. A Doughnut Forge nem tesz jogi lépéseket senki ellen, aki jóhiszeműen keres és jelent be egy problémát: anélkül, hogy bárkinek kárt okozna vagy mások adatait elolvasná, és időt hagyva a javításra, mielőtt részleteket osztana meg.",
+  "security.report.promise": "Minden bejelentésre érkezik válasz. A Doughnut Forge nem tesz jogi lépéseket senki ellen, aki jóhiszeműen keres és jelent be egy problémát: anélkül, hogy bárkinek kárt okozna vagy mások adatait elolvasná, és időt hagyva a javításra, mielőtt részleteket osztana meg.",
   "security.report.credit": "Ha szeretnéd, a javítás kiadásakor a neved is megjelenik a köszönetnyilvánításban. Bug bounty program nincs: a bejelentésekért nem jár fizetség.",
   "security.report.button": "Sebezhetőség bejelentése",
   "security.technical.text": "Technikai érdeklődésű olvasóknak: a Doughnut Forge által használt titkosítási módszerek és kulcsok, a fájlformátuma, mi látható kulcs nélkül, hogyan viselkedik a hálózaton, és mi ellen nem véd.",

@@ -274,7 +274,7 @@ export default {
   "roadmap.v31.unlocked": "Zpráva se nikdy neukládá dešifrovaná: na obrazovce se zobrazuje, jen dokud je otevřená.",
   "roadmap.v31.rtl": "Arabština, hebrejština, perština a urdština, s celou aplikací zobrazenou zprava doleva.",
   "roadmap.v32.review": "Úplné posouzení zabezpečení celé aplikace, od samotného šifrování po to, jak soubory přicházejí, otevírají se a ukládají, vedené tak, jak by postupoval útočník.",
-  "roadmap.v32.fixes": "Jeho zjištění opravená před vydáním.",
+  "roadmap.v32.fixes": "Opravy, ke kterým povede.",
   "roadmap.v32.paper": "Bílá kniha aktualizovaná tak, aby popisovala, co se změnilo.",
   "roadmap.v4.title": "Doughnut Forge 4.0",
   "roadmap.v4.text": "Pro ty, kdo pracují v terminálu.",
@@ -303,8 +303,7 @@ export default {
   "security.report.private": "Na GitHubu uvidí vaše hlášení jen vývojář. Potřebujete k tomu bezplatný účet na GitHubu; e-mail funguje i bez něj.",
   "security.report.include":
     "Uveďte prosím verzi aplikace a platformu, nebo adresu stránky, co jste udělali, co se stalo, a pokud můžete, také postup nebo soubor, který problém ukazuje. Nikdy neposílejte svá obnovovací slova, heslo ani soukromé klíče.",
-  "security.report.promise":
-    "Na každé hlášení přijde odpověď, obvykle do 7 dnů. Doughnut Forge nepodnikne právní kroky proti nikomu, kdo v dobré víře hledá a nahlásí problém: aniž by komukoli ublížil nebo četl data jiných lidí, a pokud před zveřejněním podrobností ponechá čas na opravu.",
+  "security.report.promise": "Na každé hlášení přijde odpověď. Doughnut Forge nepodnikne právní kroky proti nikomu, kdo v dobré víře hledá a nahlásí problém: aniž by komukoli ublížil nebo četl data jiných lidí, a pokud před zveřejněním podrobností ponechá čas na opravu.",
   "security.report.credit": "Pokud si to přejete, budete při vydání opravy uvedeni jménem. Žádný program odměn za chyby (bug bounty) není: hlášení se neplatí.",
   "security.report.button": "Nahlásit zranitelnost",
   "security.technical.text": "Pro technicky zaměřené čtenáře: metody šifrování a klíče, které Doughnut Forge používá, jeho formát souborů, co je vidět bez klíče, jak se chová v síti a před čím nechrání.",

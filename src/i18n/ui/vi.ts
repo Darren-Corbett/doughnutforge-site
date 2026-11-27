@@ -273,7 +273,7 @@ export default {
   "roadmap.v31.unlocked": "Tin nhắn không bao giờ được lưu ở dạng đã giải mã: tin nhắn chỉ hiện trên màn hình trong lúc đang mở.",
   "roadmap.v31.rtl": "Tiếng Ả Rập, tiếng Do Thái, tiếng Ba Tư và tiếng Urdu, với toàn bộ ứng dụng được bố trí từ phải sang trái.",
   "roadmap.v32.review": "Một đợt rà soát bảo mật toàn diện cho toàn bộ ứng dụng, từ chính phần mã hóa đến cách tệp được nhận, mở và lưu, tiếp cận theo cách một kẻ tấn công sẽ làm.",
-  "roadmap.v32.fixes": "Các phát hiện được khắc phục trước khi phát hành.",
+  "roadmap.v32.fixes": "Các bản sửa lỗi xuất phát từ đợt rà soát.",
   "roadmap.v32.paper": "Sách trắng được cập nhật để mô tả những gì đã thay đổi.",
   "roadmap.v4.title": "Doughnut Forge 4.0",
   "roadmap.v4.text": "Dành cho những người làm việc trong terminal.",
@@ -302,8 +302,7 @@ export default {
   "security.report.private": "Trên GitHub, chỉ nhà phát triển mới xem được báo cáo của bạn. Bạn cần một tài khoản GitHub miễn phí để làm việc này; gửi qua email thì không cần tài khoản.",
   "security.report.include":
     "Vui lòng cho biết phiên bản ứng dụng và nền tảng, hoặc địa chỉ trang, bạn đã làm gì, điều gì đã xảy ra, và nếu có thể, các bước hoặc một tệp cho thấy vấn đề. Đừng bao giờ gửi các từ khôi phục, mật khẩu hoặc khóa riêng tư của bạn.",
-  "security.report.promise":
-    "Mọi báo cáo đều được phản hồi, thường trong vòng 7 ngày. Doughnut Forge sẽ không có hành động pháp lý nào với bất kỳ ai tìm và báo cáo vấn đề một cách thiện chí: không gây hại cho ai, không đọc dữ liệu của người khác, và dành thời gian để khắc phục trước khi chia sẻ chi tiết.",
+  "security.report.promise": "Mọi báo cáo đều được phản hồi. Doughnut Forge sẽ không có hành động pháp lý nào với bất kỳ ai tìm và báo cáo vấn đề một cách thiện chí: không gây hại cho ai, không đọc dữ liệu của người khác, và dành thời gian để khắc phục trước khi chia sẻ chi tiết.",
   "security.report.credit": "Nếu bạn muốn, tên của bạn sẽ được ghi nhận khi bản sửa lỗi được phát hành. Không có chương trình thưởng lỗi (bug bounty): báo cáo không được trả tiền.",
   "security.report.button": "Báo cáo lỗ hổng",
   "security.technical.text": "Dành cho người đọc quan tâm đến kỹ thuật: các phương pháp mã hóa và khóa mà Doughnut Forge sử dụng, định dạng tệp, những gì có thể thấy khi không có khóa, hoạt động mạng của ứng dụng và những gì Doughnut Forge không bảo vệ được.",

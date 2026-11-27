@@ -271,7 +271,7 @@ export default {
   "roadmap.v31.unlocked": "Beskeden gemmes aldrig dekrypteret: den vises kun på skærmen, mens den er åben.",
   "roadmap.v31.rtl": "Arabisk, hebraisk, persisk og urdu, med hele appen vist fra højre mod venstre.",
   "roadmap.v32.review": "En fuld gennemgang af sikkerheden i hele appen, fra selve krypteringen til hvordan filer kommer ind, åbnes og gemmes, set med en angribers øjne.",
-  "roadmap.v32.fixes": "Dens fund rettet før udgivelsen.",
+  "roadmap.v32.fixes": "De rettelser, den fører til.",
   "roadmap.v32.paper": "Whitepaperen opdateret, så den beskriver, hvad der er ændret.",
   "roadmap.v4.title": "Doughnut Forge 4.0",
   "roadmap.v4.text": "Til dem, der arbejder i en terminal.",
@@ -300,8 +300,7 @@ export default {
   "security.report.private": "På GitHub kan kun udvikleren se din rapport. Du skal have en gratis GitHub-konto til det; e-mail virker uden en.",
   "security.report.include":
     "Oplys venligst appens version og platform eller sidens adresse, hvad du gjorde, hvad der skete, og om muligt trinnene eller en fil, der viser problemet. Send aldrig dine gendannelsesord, din adgangskode eller dine private nøgler.",
-  "security.report.promise":
-    "Alle rapporter får et svar, som regel inden for 7 dage. Doughnut Forge vil ikke tage retslige skridt mod nogen, der i god tro leder efter og rapporterer et problem: uden at skade nogen eller læse andres data, og med tid til en rettelse, før detaljer deles.",
+  "security.report.promise": "Alle rapporter får et svar. Doughnut Forge vil ikke tage retslige skridt mod nogen, der i god tro leder efter og rapporterer et problem: uden at skade nogen eller læse andres data, og med tid til en rettelse, før detaljer deles.",
   "security.report.credit": "Hvis du ønsker det, bliver du nævnt ved navn, når rettelsen udgives. Der er ingen bug bounty: rapporter bliver ikke betalt.",
   "security.report.button": "Rapportér en sårbarhed",
   "security.technical.text": "Til tekniske læsere: de krypteringsmetoder og nøgler, som Doughnut Forge bruger, appens filformat, hvad der kan ses uden nøglen, appens netværksadfærd, og hvad den ikke beskytter mod.",

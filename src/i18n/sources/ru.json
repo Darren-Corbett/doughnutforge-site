@@ -101,11 +101,11 @@
   },
   "faq.offline.a": {
     "en": "24b25a49f1d6",
-    "text": "590eb0976de8"
+    "text": "e114d6763fc5"
   },
   "faq.offline.q": {
     "en": "d667044022db",
-    "text": "6be19dfa4e51"
+    "text": "941b51ce8b3a"
   },
   "faq.older.a": {
     "en": "d9525c6d2318",
@@ -129,7 +129,7 @@
   },
   "faq.platforms.aFree": {
     "en": "71c49635fc39",
-    "text": "5b6c1b18f14c"
+    "text": "cd06dde461d7"
   },
   "faq.platforms.q": {
     "en": "c6f63a297eb8",
@@ -169,7 +169,7 @@
   },
   "faq.restorePurchase.a": {
     "en": "a2a0c9f311e6",
-    "text": "28ac1b98e21a"
+    "text": "a3166d7aec36"
   },
   "faq.restorePurchase.q": {
     "en": "89c90a22d0ec",
@@ -473,15 +473,15 @@
   },
   "meta.features.description": {
     "en": "5679170ab5d8",
-    "text": "5f3b0656f87d"
+    "text": "74db9eeaf153"
   },
   "meta.features.title": {
     "en": "46598fa7ce7a",
-    "text": "106df4b254dd"
+    "text": "c2bd06eb128f"
   },
   "meta.home.description": {
     "en": "880e8050e220",
-    "text": "e6d300afb2a6"
+    "text": "411732ef1430"
   },
   "meta.home.title": {
     "en": "284f6503d5bf",
@@ -533,7 +533,7 @@
   },
   "meta.security.description": {
     "en": "0b3d7ab3c8e2",
-    "text": "0733b359f1d3"
+    "text": "e8abbcd96e1a"
   },
   "meta.security.title": {
     "en": "4eb9d9ba08b6",
@@ -609,7 +609,7 @@
   },
   "offline.text": {
     "en": "449ed2015c4f",
-    "text": "225f7f33c1ed"
+    "text": "e7ed592bd1e0"
   },
   "press.about.long": {
     "en": "3bae97ded740",
@@ -753,7 +753,7 @@
   },
   "pricing.where.textFree": {
     "en": "8d7aec6cabb2",
-    "text": "e44e585efbe5"
+    "text": "a7d9b9f0ac61"
   },
   "pricing.where.title": {
     "en": "f2ff3ffc2c74",
@@ -872,8 +872,8 @@
     "text": "9346bf1de29b"
   },
   "roadmap.v32.fixes": {
-    "en": "cd9f57b4e8e8",
-    "text": "dc4cca3e6fbf"
+    "en": "35e9d50f6eb4",
+    "text": "fecec201dcd0"
   },
   "roadmap.v32.paper": {
     "en": "2f179e4cbd4a",
@@ -1009,11 +1009,11 @@
   },
   "security.report.private": {
     "en": "5e892b824be6",
-    "text": "1f04faa59d95"
+    "text": "b73a3092930b"
   },
   "security.report.promise": {
-    "en": "cb0d8ba69f25",
-    "text": "f144539c6fef"
+    "en": "191e4ba13f9b",
+    "text": "3305c8436787"
   },
   "security.report.text": {
     "en": "264c874d372e",
@@ -1025,11 +1025,11 @@
   },
   "security.servers.text": {
     "en": "c4220faba5b7",
-    "text": "d45995e70d9f"
+    "text": "cb37e961e1e9"
   },
   "security.servers.title": {
     "en": "c0164242a75d",
-    "text": "3df4434102ad"
+    "text": "024461a1a3f6"
   },
   "security.technical.button": {
     "en": "c7f5ebebf0a6",
@@ -1277,7 +1277,7 @@
   },
   "support.ask.text": {
     "en": "8e19b49cfb24",
-    "text": "258caeb44ede"
+    "text": "998e31c5d6d9"
   },
   "support.ask.title": {
     "en": "e9c481e0c087",
@@ -1377,7 +1377,7 @@
   },
   "technical.glance.servers": {
     "en": "f4603140af83",
-    "text": "1a635d1feba0"
+    "text": "c2c33129add1"
   },
   "technical.glance.title": {
     "en": "46b396c85919",
@@ -1437,7 +1437,7 @@
   },
   "technical.lead": {
     "en": "7e0ba227c0da",
-    "text": "965c0ffb00e5"
+    "text": "1161a956f39e"
   },
   "technical.libraries.compression": {
     "en": "278b1b2a9c84",
@@ -1565,7 +1565,7 @@
   },
   "technical.network.none": {
     "en": "d0ffdf86e328",
-    "text": "04e5c25f3468"
+    "text": "6888943c06fe"
   },
   "technical.network.sharing": {
     "en": "70a5c45e2de7",

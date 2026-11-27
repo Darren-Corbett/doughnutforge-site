@@ -275,7 +275,7 @@ export default {
   "roadmap.v31.unlocked": "Viestiä ei koskaan tallenneta salaus purettuna: se näkyy näytöllä vain silloin, kun se on auki.",
   "roadmap.v31.rtl": "Arabia, heprea, persia ja urdu niin, että koko sovellus asettuu oikealta vasemmalle.",
   "roadmap.v32.review": "Koko sovelluksen kattava tietoturva-arviointi itse salauksesta siihen, miten tiedostot saapuvat, avautuvat ja tallentuvat, hyökkääjän näkökulmasta.",
-  "roadmap.v32.fixes": "Sen havaintojen korjaukset ennen julkaisua.",
+  "roadmap.v32.fixes": "Korjaukset, joihin se johtaa.",
   "roadmap.v32.paper": "Päivitetty white paper, joka kuvaa muutokset.",
   "roadmap.v4.title": "Doughnut Forge 4.0",
   "roadmap.v4.text": "Niille, jotka työskentelevät päätteessä.",
@@ -304,8 +304,7 @@ export default {
   "security.report.private": "GitHubissa vain kehittäjä näkee ilmoituksesi. Tarvitset siihen ilmaisen GitHub-tilin; sähköpostilla ilmoittaminen onnistuu ilman sitä.",
   "security.report.include":
     "Kerro sovelluksen versio ja alusta tai sivun osoite, mitä teit, mitä tapahtui ja, jos voit, vaiheet tai tiedosto, joka näyttää ongelman. Älä koskaan lähetä palautussanojasi, salasanaasi tai yksityisiä avaimiasi.",
-  "security.report.promise":
-    "Jokaiseen ilmoitukseen vastataan, yleensä 7 päivän kuluessa. Doughnut Forge ei ryhdy oikeustoimiin ketään vastaan, joka etsii ongelmaa ja ilmoittaa siitä vilpittömässä mielessä: vahingoittamatta ketään, lukematta muiden ihmisten tietoja ja antaen aikaa korjaukselle ennen yksityiskohtien jakamista.",
+  "security.report.promise": "Jokaiseen ilmoitukseen vastataan. Doughnut Forge ei ryhdy oikeustoimiin ketään vastaan, joka etsii ongelmaa ja ilmoittaa siitä vilpittömässä mielessä: vahingoittamatta ketään, lukematta muiden ihmisten tietoja ja antaen aikaa korjaukselle ennen yksityiskohtien jakamista.",
   "security.report.credit": "Halutessasi nimesi mainitaan, kun korjaus julkaistaan. Bug bounty -palkkioita ei ole: ilmoituksista ei makseta.",
   "security.report.button": "Ilmoita haavoittuvuudesta",
   "security.technical.text": "Teknisesti suuntautuneille lukijoille: Doughnut Forgen käyttämät salausmenetelmät ja avaimet, sen tiedostomuoto, mitä näkyy ilman avainta, miten se käyttää verkkoa ja mitä vastaan se ei suojaa.",

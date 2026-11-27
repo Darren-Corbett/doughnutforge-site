@@ -337,7 +337,7 @@ export default {
   "roadmap.v31.unlocked": "The message is never saved unlocked: it shows on screen only while it is open.",
   "roadmap.v31.rtl": "Arabic, Hebrew, Persian and Urdu, with the whole app laid out right to left.",
   "roadmap.v32.review": "A full security review of the whole app, from the encryption itself to how files arrive, open and are saved, approached the way an attacker would.",
-  "roadmap.v32.fixes": "Its findings fixed before the release.",
+  "roadmap.v32.fixes": "The fixes it leads to.",
   "roadmap.v32.paper": "The white paper updated to describe what changed.",
   "roadmap.v33.title": "Doughnut Forge 3.3",
   "roadmap.v33.text": "Groups.",
@@ -384,7 +384,7 @@ export default {
   "security.report.include":
     "Please include the app version and platform, or the page address, what you did, what happened, and, if you can, the steps or a file that shows the problem. Never send your recovery words, password or private keys.",
   "security.report.promise":
-    "Every report gets a reply, usually within 7 days. Doughnut Forge will not take legal action against anyone who looks for and reports a problem in good faith: without harming anyone or reading other people's data, and allowing time for a fix before sharing details.",
+    "Every report gets a reply. Doughnut Forge will not take legal action against anyone who looks for and reports a problem in good faith: without harming anyone or reading other people's data, and allowing time for a fix before sharing details.",
   "security.report.credit": "If you wish, you are credited by name when the fix is released. There is no bug bounty: reports are not paid.",
   "security.report.button": "Report a vulnerability",
   "security.technical.text":

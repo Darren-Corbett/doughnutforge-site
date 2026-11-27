@@ -271,7 +271,7 @@ export default {
   "roadmap.v31.unlocked": "Meldingen lagres aldri dekryptert: den vises på skjermen bare mens den er åpen.",
   "roadmap.v31.rtl": "Arabisk, hebraisk, persisk og urdu, med hele appen lagt opp fra høyre til venstre.",
   "roadmap.v32.review": "En full sikkerhetsgjennomgang av hele appen, fra selve krypteringen til hvordan filer kommer inn, åpnes og lagres, gjort slik en angriper ville gått frem.",
-  "roadmap.v32.fixes": "Funnene rettet før lanseringen.",
+  "roadmap.v32.fixes": "Rettelsene den fører til.",
   "roadmap.v32.paper": "Whitepaperen oppdatert med det som er endret.",
   "roadmap.v4.title": "Doughnut Forge 4.0",
   "roadmap.v4.text": "For dem som jobber i en terminal.",
@@ -300,8 +300,7 @@ export default {
   "security.report.private": "På GitHub kan bare utvikleren se rapporten din. Du trenger en gratis GitHub-konto for det; på e-post går det uten.",
   "security.report.include":
     "Ta med appversjon og plattform, eller adressen til siden, hva du gjorde, hva som skjedde, og om mulig trinnene eller en fil som viser problemet. Send aldri gjenopprettingsordene, passordet eller de private nøklene dine.",
-  "security.report.promise":
-    "Alle rapporter får svar, som regel innen 7 dager. Doughnut Forge vil ikke gå rettslig til verks mot noen som leter etter og melder fra om et problem i god tro: uten å skade noen eller lese andres data, og som gir tid til en rettelse før detaljer deles.",
+  "security.report.promise": "Alle rapporter får svar. Doughnut Forge vil ikke gå rettslig til verks mot noen som leter etter og melder fra om et problem i god tro: uten å skade noen eller lese andres data, og som gir tid til en rettelse før detaljer deles.",
   "security.report.credit": "Hvis du ønsker det, blir du nevnt med navn når rettelsen kommer ut. Det finnes ingen bug bounty: rapporter blir ikke betalt.",
   "security.report.button": "Meld fra om en sårbarhet",
   "security.technical.text": "For tekniske lesere: krypteringsmetodene og nøklene Doughnut Forge bruker, filformatet, hva som kan ses uten nøkkelen, hvordan appen oppfører seg på nettverket, og hva den ikke beskytter mot.",

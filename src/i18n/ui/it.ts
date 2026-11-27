@@ -254,7 +254,7 @@ export default {
   "roadmap.v31.unlocked": "Il messaggio non viene mai salvato decrittografato: appare sullo schermo solo finché è aperto.",
   "roadmap.v31.rtl": "Arabo, ebraico, persiano e urdu, con tutta l’app disposta da destra a sinistra.",
   "roadmap.v32.review": "Una revisione completa della sicurezza di tutta l’app, dalla crittografia stessa al modo in cui i file arrivano, si aprono e vengono salvati, condotta come farebbe un attaccante.",
-  "roadmap.v32.fixes": "Quanto emerso corretto prima del rilascio.",
+  "roadmap.v32.fixes": "Le correzioni che ne derivano.",
   "roadmap.v32.paper": "Il white paper aggiornato per descrivere cosa è cambiato.",
   "roadmap.v4.title": "Doughnut Forge 4.0",
   "roadmap.v4.text": "Per chi lavora in un terminale.",
@@ -283,8 +283,7 @@ export default {
   "security.report.private": "Su GitHub, solo lo sviluppatore può vedere la tua segnalazione. Per segnalare su GitHub ti serve un account GitHub gratuito; via email non serve.",
   "security.report.include":
     "Per favore, indica la versione dell'app e la piattaforma, oppure l'indirizzo della pagina, cosa hai fatto, cosa è successo e, se puoi, i passaggi o un file che mostra il problema. Non inviare mai le tue parole di recupero, la tua password o le tue chiavi private.",
-  "security.report.promise":
-    "Ogni segnalazione riceve una risposta, di solito entro 7 giorni. Doughnut Forge non intraprenderà azioni legali contro chi cerca e segnala un problema in buona fede: senza danneggiare nessuno né leggere i dati di altre persone, e lasciando il tempo per una correzione prima di condividere i dettagli.",
+  "security.report.promise": "Ogni segnalazione riceve una risposta. Doughnut Forge non intraprenderà azioni legali contro chi cerca e segnala un problema in buona fede: senza danneggiare nessuno né leggere i dati di altre persone, e lasciando il tempo per una correzione prima di condividere i dettagli.",
   "security.report.credit": "Se lo desideri, il tuo nome viene citato quando la correzione viene rilasciata. Non esiste un programma di bug bounty: le segnalazioni non sono pagate.",
   "security.report.button": "Segnala una vulnerabilità",
   "security.technical.text": "Per i lettori tecnici: i metodi di crittografia e le chiavi usati da Doughnut Forge, il suo formato di file, cosa si vede senza la chiave, il suo comportamento in rete e da cosa non protegge.",

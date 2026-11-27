@@ -85,7 +85,7 @@
   },
   "faq.free.a": {
     "en": "2a97cfbcada0",
-    "text": "f75d14b906a0"
+    "text": "c9b525e7c772"
   },
   "faq.free.q": {
     "en": "b8293ef87a01",
@@ -153,7 +153,7 @@
   },
   "faq.refund.a": {
     "en": "7aa3d9475ac3",
-    "text": "a5741e1a6dce"
+    "text": "3b0652a9af39"
   },
   "faq.refund.q": {
     "en": "e570f20be087",
@@ -193,7 +193,7 @@
   },
   "faq.subscription.a": {
     "en": "b00341e78e4f",
-    "text": "a91a4b807679"
+    "text": "e0dbd680f63d"
   },
   "faq.subscription.q": {
     "en": "e755b5900d91",
@@ -201,7 +201,7 @@
   },
   "faq.unlock.a": {
     "en": "983adffa5357",
-    "text": "a4c6e54d395b"
+    "text": "ae145b4ae7bd"
   },
   "faq.unlock.q": {
     "en": "c4f31d91ebb0",
@@ -241,7 +241,7 @@
   },
   "features.folders": {
     "en": "f81112ebe1a7",
-    "text": "6bc73bb55f45"
+    "text": "9019b631aab8"
   },
   "features.identity.more": {
     "en": "b121de21c077",
@@ -369,7 +369,7 @@
   },
   "home.pricing.text": {
     "en": "b32384f15312",
-    "text": "6af01a1367f5"
+    "text": "ec29ef82882e"
   },
   "home.pricing.title": {
     "en": "1f7f79212359",
@@ -505,7 +505,7 @@
   },
   "meta.press.description": {
     "en": "c270c9e5b63e",
-    "text": "2c7572dc2be4"
+    "text": "4c78cd809b6e"
   },
   "meta.press.title": {
     "en": "a51e3fea3761",
@@ -513,7 +513,7 @@
   },
   "meta.pricing.description": {
     "en": "9e2dce5237c0",
-    "text": "39e457616a11"
+    "text": "57dc7796e708"
   },
   "meta.pricing.title": {
     "en": "8b31abd34ed8",
@@ -661,7 +661,7 @@
   },
   "press.facts.priceValue": {
     "en": "0cc3c89d6e8c",
-    "text": "176a64b77981"
+    "text": "2879e686565f"
   },
   "press.facts.title": {
     "en": "235407ec6905",
@@ -717,7 +717,7 @@
   },
   "press.usage.text": {
     "en": "b2ec36c8952f",
-    "text": "43627aed9d3e"
+    "text": "7c3031e519da"
   },
   "press.usage.title": {
     "en": "66310250e650",
@@ -725,11 +725,11 @@
   },
   "pricing.free": {
     "en": "43784e22ffb5",
-    "text": "3771c1e66fa6"
+    "text": "0d3f7bc97baa"
   },
   "pricing.free.googlePlay": {
     "en": "76b180db9d1f",
-    "text": "fb26d8b41d7a"
+    "text": "feef9c8514b3"
   },
   "pricing.oneTime": {
     "en": "4ae6486e7206",
@@ -833,7 +833,7 @@
   },
   "roadmap.v3.free": {
     "en": "c79ca394108f",
-    "text": "9d5e556888fd"
+    "text": "797f066dffda"
   },
   "roadmap.v3.older": {
     "en": "e7ba4af67a8c",
@@ -872,8 +872,8 @@
     "text": "83d7154bce96"
   },
   "roadmap.v32.fixes": {
-    "en": "cd9f57b4e8e8",
-    "text": "6edb44f4e338"
+    "en": "35e9d50f6eb4",
+    "text": "51cbc042ae66"
   },
   "roadmap.v32.paper": {
     "en": "2f179e4cbd4a",
@@ -1012,8 +1012,8 @@
     "text": "8892cfbe1296"
   },
   "security.report.promise": {
-    "en": "cb0d8ba69f25",
-    "text": "76aac399121b"
+    "en": "191e4ba13f9b",
+    "text": "b7e58021aaaa"
   },
   "security.report.text": {
     "en": "264c874d372e",

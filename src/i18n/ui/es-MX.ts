@@ -254,7 +254,7 @@ export default {
   "roadmap.v31.unlocked": "El mensaje nunca se guarda descifrado: solo aparece en pantalla mientras está abierto.",
   "roadmap.v31.rtl": "Árabe, hebreo, persa y urdu, con toda la app dispuesta de derecha a izquierda.",
   "roadmap.v32.review": "Una revisión de seguridad completa de toda la app, desde el cifrado mismo hasta cómo llegan, se abren y se guardan los archivos, planteada como lo haría un atacante.",
-  "roadmap.v32.fixes": "Sus hallazgos, corregidos antes del lanzamiento.",
+  "roadmap.v32.fixes": "Las correcciones a las que dé lugar.",
   "roadmap.v32.paper": "El libro blanco, actualizado para describir lo que cambió.",
   "roadmap.v4.title": "Doughnut Forge 4.0",
   "roadmap.v4.text": "Para quienes trabajan en una terminal.",
@@ -283,8 +283,7 @@ export default {
   "security.report.private": "En GitHub, solo el desarrollador puede ver tu reporte. Para eso necesitas una cuenta gratuita de GitHub; por correo electrónico no hace falta.",
   "security.report.include":
     "Por favor, incluye la versión de la app y la plataforma, o la dirección de la página, qué hiciste, qué pasó y, si puedes, los pasos o un archivo que muestre el problema. Nunca envíes tus palabras de recuperación, tu contraseña ni tus claves privadas.",
-  "security.report.promise":
-    "Todos los reportes reciben respuesta, por lo general en un plazo de 7 días. Doughnut Forge no emprenderá acciones legales contra nadie que busque y reporte un problema de buena fe: sin dañar a nadie ni leer los datos de otras personas, y dando tiempo para una corrección antes de compartir detalles.",
+  "security.report.promise": "Todos los reportes reciben respuesta. Doughnut Forge no emprenderá acciones legales contra nadie que busque y reporte un problema de buena fe: sin dañar a nadie ni leer los datos de otras personas, y dando tiempo para una corrección antes de compartir detalles.",
   "security.report.credit": "Si lo deseas, se menciona tu nombre cuando se publique la corrección. No hay programa de recompensas por errores (bug bounty): los reportes no se pagan.",
   "security.report.button": "Reportar una vulnerabilidad",
   "security.technical.text": "Para lectores técnicos: los métodos de cifrado y las claves que usa Doughnut Forge, su formato de archivo, qué se puede ver sin la clave, su comportamiento en la red y contra qué no protege.",

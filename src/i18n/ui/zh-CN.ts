@@ -257,7 +257,7 @@ export default {
   "roadmap.v31.unlocked": "消息绝不会以解密状态保存：只在打开期间显示在屏幕上。",
   "roadmap.v31.rtl": "阿拉伯语、希伯来语、波斯语和乌尔都语，整个应用采用从右到左的布局。",
   "roadmap.v32.review": "对整个应用进行全面的安全评审，从加密本身到文件如何接收、打开和保存，并从攻击者的角度入手。",
-  "roadmap.v32.fixes": "在发布前修复评审发现的问题。",
+  "roadmap.v32.fixes": "根据评审结果进行修复。",
   "roadmap.v32.paper": "更新白皮书，说明有哪些变化。",
   "roadmap.v4.title": "Doughnut Forge 4.0",
   "roadmap.v4.text": "面向在终端中工作的人。",
@@ -286,8 +286,7 @@ export default {
   "security.report.private": "在 GitHub 上，只有开发者能看到您的报告。为此您需要一个免费的 GitHub 账户；通过电子邮件报告则无需账户。",
   "security.report.include":
     "请附上应用版本和平台（或页面地址）、您做了什么、发生了什么；如果可以，再附上复现步骤或能展示问题的文件。切勿发送您的恢复单词、密码或私钥。",
-  "security.report.promise":
-    "每份报告都会得到回复，通常在 7 天内。对于出于善意寻找并报告问题的人，Doughnut Forge 不会采取法律行动：前提是不伤害任何人、不读取他人的数据，并在分享细节之前留出修复时间。",
+  "security.report.promise": "每份报告都会得到回复。对于出于善意寻找并报告问题的人，Doughnut Forge 不会采取法律行动：前提是不伤害任何人、不读取他人的数据，并在分享细节之前留出修复时间。",
   "security.report.credit": "如果您愿意，修复发布时会署上您的名字以示致谢。没有漏洞赏金计划：报告不会获得报酬。",
   "security.report.button": "报告漏洞",
   "security.technical.text": "面向技术读者：Doughnut Forge 使用的加密方法和密钥、文件格式、没有密钥时能看到什么、网络行为，以及它无法防范的情况。",

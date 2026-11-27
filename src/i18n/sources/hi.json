@@ -473,15 +473,15 @@
   },
   "meta.features.description": {
     "en": "5679170ab5d8",
-    "text": "3ff863843a37"
+    "text": "8b7b9edd7914"
   },
   "meta.features.title": {
     "en": "46598fa7ce7a",
-    "text": "c41e8d4367ff"
+    "text": "29761c2208b1"
   },
   "meta.home.description": {
     "en": "880e8050e220",
-    "text": "15e2c5e9bcc7"
+    "text": "3be4e67747cc"
   },
   "meta.home.title": {
     "en": "284f6503d5bf",
@@ -533,7 +533,7 @@
   },
   "meta.security.description": {
     "en": "0b3d7ab3c8e2",
-    "text": "4ddceae668a2"
+    "text": "260a849f56cf"
   },
   "meta.security.title": {
     "en": "4eb9d9ba08b6",
@@ -609,7 +609,7 @@
   },
   "offline.text": {
     "en": "449ed2015c4f",
-    "text": "d04376deee43"
+    "text": "5d68537b7b9d"
   },
   "press.about.long": {
     "en": "3bae97ded740",
@@ -872,8 +872,8 @@
     "text": "9d56c3d940cd"
   },
   "roadmap.v32.fixes": {
-    "en": "cd9f57b4e8e8",
-    "text": "4a85488c9f07"
+    "en": "35e9d50f6eb4",
+    "text": "9ba61f1a0fda"
   },
   "roadmap.v32.paper": {
     "en": "2f179e4cbd4a",
@@ -1009,11 +1009,11 @@
   },
   "security.report.private": {
     "en": "5e892b824be6",
-    "text": "8c2ae5ddefdb"
+    "text": "6b9a8c7d7f20"
   },
   "security.report.promise": {
-    "en": "cb0d8ba69f25",
-    "text": "0f036a204ec9"
+    "en": "191e4ba13f9b",
+    "text": "50397bf8dcd6"
   },
   "security.report.text": {
     "en": "264c874d372e",
@@ -1025,11 +1025,11 @@
   },
   "security.servers.text": {
     "en": "c4220faba5b7",
-    "text": "29e8db490934"
+    "text": "ced392e20162"
   },
   "security.servers.title": {
     "en": "c0164242a75d",
-    "text": "65500a4288ec"
+    "text": "c1cf74a8b0f3"
   },
   "security.technical.button": {
     "en": "c7f5ebebf0a6",
@@ -1277,7 +1277,7 @@
   },
   "support.ask.text": {
     "en": "8e19b49cfb24",
-    "text": "162f0866ef3c"
+    "text": "ce9fdcaeae77"
   },
   "support.ask.title": {
     "en": "e9c481e0c087",
@@ -1377,7 +1377,7 @@
   },
   "technical.glance.servers": {
     "en": "f4603140af83",
-    "text": "ed0f8949a802"
+    "text": "9b058d2fbb4e"
   },
   "technical.glance.title": {
     "en": "46b396c85919",
@@ -1437,7 +1437,7 @@
   },
   "technical.lead": {
     "en": "7e0ba227c0da",
-    "text": "f92390740748"
+    "text": "ca8e70b99972"
   },
   "technical.libraries.compression": {
     "en": "278b1b2a9c84",
@@ -1565,7 +1565,7 @@
   },
   "technical.network.none": {
     "en": "d0ffdf86e328",
-    "text": "6c3c0bcb3467"
+    "text": "07bc17c93a9c"
   },
   "technical.network.sharing": {
     "en": "70a5c45e2de7",

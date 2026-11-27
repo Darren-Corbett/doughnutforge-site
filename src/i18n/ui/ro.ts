@@ -266,7 +266,7 @@ export default {
   "roadmap.v31.unlocked": "Mesajul nu este salvat niciodată decriptat: apare pe ecran doar cât timp este deschis.",
   "roadmap.v31.rtl": "Araba, ebraica, persana și urdu, cu întreaga aplicație așezată de la dreapta la stânga.",
   "roadmap.v32.review": "O analiză completă a securității întregii aplicații, de la criptarea propriu-zisă până la felul în care fișierele sosesc, se deschid și sunt salvate, abordată așa cum ar face-o un atacator.",
-  "roadmap.v32.fixes": "Problemele găsite remediate înainte de lansare.",
+  "roadmap.v32.fixes": "Remedierile care rezultă din analiză.",
   "roadmap.v32.paper": "Cartea albă actualizată pentru a descrie ce s-a schimbat.",
   "roadmap.v4.title": "Doughnut Forge 4.0",
   "roadmap.v4.text": "Pentru cei care lucrează în terminal.",
@@ -295,8 +295,7 @@ export default {
   "security.report.private": "Pe GitHub, doar dezvoltatorul îți poate vedea raportul. Ai nevoie pentru asta de un cont GitHub gratuit; prin e-mail merge și fără cont.",
   "security.report.include":
     "Include versiunea aplicației și platforma sau adresa paginii, ce ai făcut, ce s-a întâmplat și, dacă poți, pașii sau un fișier care arată problema. Nu trimite niciodată cuvintele de recuperare, parola sau cheile private.",
-  "security.report.promise":
-    "Fiecare raport primește un răspuns, de obicei în 7 zile. Doughnut Forge nu va iniția acțiuni legale împotriva nimănui care caută și raportează o problemă cu bună-credință: fără să facă rău nimănui sau să citească datele altor persoane și lăsând timp pentru o remediere înainte de a face publice detaliile.",
+  "security.report.promise": "Fiecare raport primește un răspuns. Doughnut Forge nu va iniția acțiuni legale împotriva nimănui care caută și raportează o problemă cu bună-credință: fără să facă rău nimănui sau să citească datele altor persoane și lăsând timp pentru o remediere înainte de a face publice detaliile.",
   "security.report.credit": "Dacă dorești, numele tău este menționat când este lansată remedierea. Nu există un program de recompense pentru erori (bug bounty): rapoartele nu sunt plătite.",
   "security.report.button": "Raportează o vulnerabilitate",
   "security.technical.text": "Pentru cititorii cu interes tehnic: metodele de criptare și cheile pe care le folosește Doughnut Forge, formatul său de fișier, ce se poate vedea fără cheie, comportamentul său în rețea și împotriva a ce nu te protejează.",

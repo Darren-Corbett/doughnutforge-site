@@ -254,7 +254,7 @@ export default {
   "roadmap.v31.unlocked": "Die Nachricht wird nie entschlüsselt gespeichert: Zu sehen ist sie nur auf dem Bildschirm, solange sie geöffnet ist.",
   "roadmap.v31.rtl": "Arabisch, Hebräisch, Persisch und Urdu, wobei die ganze App von rechts nach links angeordnet ist.",
   "roadmap.v32.review": "Eine vollständige Sicherheitsprüfung der ganzen App, von der Verschlüsselung selbst bis dazu, wie Dateien ankommen, geöffnet und gespeichert werden, aus der Sicht eines Angreifers.",
-  "roadmap.v32.fixes": "Die Befunde der Prüfung vor der Veröffentlichung behoben.",
+  "roadmap.v32.fixes": "Die Korrekturen, zu denen die Prüfung führt.",
   "roadmap.v32.paper": "Das Whitepaper aktualisiert, sodass es beschreibt, was sich geändert hat.",
   "roadmap.v4.title": "Doughnut Forge 4.0",
   "roadmap.v4.text": "Für alle, die im Terminal arbeiten.",
@@ -283,8 +283,7 @@ export default {
   "security.report.private": "Auf GitHub kann nur der Entwickler Ihre Meldung sehen. Sie brauchen dafür ein kostenloses GitHub-Konto; per E-Mail geht es auch ohne.",
   "security.report.include":
     "Bitte nennen Sie die App-Version und Plattform oder die Adresse der Seite, was Sie getan haben, was passiert ist und, wenn möglich, die Schritte oder eine Datei, die das Problem zeigt. Senden Sie niemals Ihre Wiederherstellungswörter, Ihr Passwort oder Ihre privaten Schlüssel.",
-  "security.report.promise":
-    "Jede Meldung erhält eine Antwort, meist innerhalb von 7 Tagen. Doughnut Forge geht rechtlich nicht gegen Personen vor, die in gutem Glauben nach einem Problem suchen und es melden: ohne jemandem zu schaden oder fremde Daten zu lesen, und mit genügend Zeit für eine Behebung, bevor Details geteilt werden.",
+  "security.report.promise": "Jede Meldung erhält eine Antwort. Doughnut Forge geht rechtlich nicht gegen Personen vor, die in gutem Glauben nach einem Problem suchen und es melden: ohne jemandem zu schaden oder fremde Daten zu lesen, und mit genügend Zeit für eine Behebung, bevor Details geteilt werden.",
   "security.report.credit": "Wenn Sie möchten, werden Sie bei der Veröffentlichung der Behebung namentlich genannt. Es gibt kein Bug-Bounty-Programm: Meldungen werden nicht bezahlt.",
   "security.report.button": "Schwachstelle melden",
   "security.technical.text": "Für technisch Interessierte: die Verschlüsselungsverfahren und Schlüssel, die Doughnut Forge verwendet, das Dateiformat, was ohne den Schlüssel sichtbar ist, das Verhalten im Netzwerk und wovor Doughnut Forge nicht schützt.",
