@@ -7,21 +7,19 @@
 import { expect, test } from "../support/browser";
 import languageData from "../../src/i18n/languages.json" with { type: "json" };
 import { each } from "../support/each";
+import { ui } from "../support/ui";
+import { reached, uiNow } from "../support/release";
+import { securityReviewPath } from "../../src/data/roadmap";
 
 // LANGS narrows the run, as in the other layout tests ("en" for English)
 const languages = languageData.languages.filter((l) => !process.env.LANGS || process.env.LANGS.split(",").includes(l.path));
 const prefix = (l: (typeof languages)[number]) => (l.code === "en" ? "" : `/${l.path}`);
 const ADVISORIES = "https://github.com/Darren-Corbett/forge-privacy/security/advisories/new";
-const SECTIONS = ["shipped", "next", "later"];
-// Names that stay untranslated on the technical details page, in every language
-const TECHNICAL_NAMES = ["AES-256-GCM", "X25519", "ML-KEM-768", "Ed25519", "HKDF-SHA-256", "Argon2id", "BIP-39", "aes-gcm (RustCrypto)", "BEGIN FORGE ENCLAVE"];
-
-/** One UI string in a language, falling back to English as the site does */
-const ui = async (code: string, key: string): Promise<string> => {
-  const own = (await import(`../../src/i18n/ui/${code}.ts`)).default as Record<string, string>;
-  if (own[key] !== undefined) return own[key];
-  return ((await import("../../src/i18n/ui/en.ts")).default as Record<string, string>)[key]!;
-};
+const SECURITY_EMAIL = "support@doughnut-forge.app";
+const SECTIONS = ["shipped", "next", "then", "later"];
+// Names that stay untranslated on the technical details page, in every language;
+// the new format's names appear once every store sells 3.0
+const TECHNICAL_NAMES = ["AES-256-GCM", "X25519", "ML-KEM-768", ...(reached("all3") ? ["ML-KEM-1024", "ML-DSA-87"] : []), "Ed25519", "HKDF-SHA-256", "Argon2id", "BIP-39", "aes-gcm (RustCrypto)", "BEGIN FORGE ENCLAVE"];
 
 for (const lang of languages) {
   test.describe(lang.code, () => {
@@ -36,7 +34,7 @@ for (const lang of languages) {
       const res = await page.goto(`${prefix(lang)}/roadmap/`);
       expect(res?.status()).toBe(200);
       await expect(page.locator("h1")).toHaveCount(1);
-      // Shipped, next and later only, in that order; next and later always have items
+      // Shipped, next, then and later only, in that order; next and later always have items
       const sections = await page.locator("[data-roadmap]").evaluateAll((els) => els.map((e) => e.getAttribute("data-roadmap")));
       expect(sections.every((s) => SECTIONS.includes(s!)), `sections: ${sections}`).toBe(true);
       expect(sections).toEqual([...sections].sort((a, b) => SECTIONS.indexOf(a!) - SECTIONS.indexOf(b!)));
@@ -48,15 +46,19 @@ for (const lang of languages) {
         expect(await page.locator(`[data-roadmap="${status}"] li`).count(), `${status} items`).toBeGreaterThan(0);
       }
       await expect(page.locator("[data-planned]")).toHaveCount(0);
-      // Doughnut Forge 2 has shipped; next is Android, then smaller improvements.
-      // Nothing describes internal security work (owner, 10 November 2026).
-      await expect(page.locator('[data-roadmap="shipped"] h3')).toHaveText([await ui(lang.code, "roadmap.v2.title")]);
-      await expect(page.locator('[data-roadmap="next"] h3')).toHaveText([
-        await ui(lang.code, "roadmap.android.title"),
-        await ui(lang.code, "roadmap.small.title"),
-      ]);
+      // Shipped, newest first: the new file format (once every store sells 3.0),
+      // Android (once on sale) and Doughnut Forge 2; next, Android until then, and
+      // smaller improvements. Nothing describes internal security work (owner,
+      // 10 November 2026).
+      // Once 3.0 is live, one Doughnut Forge 3.0 entry takes the place of both (src/data/roadmap.ts)
+      const shipped = reached("live3")
+        ? ["roadmap.v3.title", "roadmap.v2.title"]
+        : [...(reached("all3") ? ["roadmap.format.title"] : []), ...(reached("android") ? ["roadmap.android.title"] : []), "roadmap.v2.title"];
+      const next = reached("live3") ? ["roadmap.v31.title"] : [...(reached("android") ? [] : ["roadmap.android.title"]), "roadmap.small.title"];
+      await expect(page.locator('[data-roadmap="shipped"] h3')).toHaveText(await Promise.all(shipped.map((k) => ui(lang.code, k))));
+      await expect(page.locator('[data-roadmap="next"] h3')).toHaveText(await Promise.all(next.map((k) => ui(lang.code, k))));
       // The Doughnut Forge 2 entry lists its highlights
-      expect(await page.locator('[data-roadmap="shipped"] li:first-child ul li').count(), "v2 highlights").toBeGreaterThan(0);
+      expect(await page.locator('[data-roadmap="shipped"] .points li').count(), "v2 highlights").toBeGreaterThan(0);
       // No dates, finding codes or version numbers, in any language
       const text = await page.locator("main").innerText();
       expect(text).not.toMatch(/\b20\d\d\b/);
@@ -94,8 +96,12 @@ for (const lang of languages) {
         await expect(a).toHaveAttribute("rel", /noopener/);
       }
       await expect(page.locator('main a[href*="/issues"]')).toHaveCount(0);
+      // Or by email (decision 1), the address written out in every language
+      const email = page.locator(`main a[href="mailto:${SECURITY_EMAIL}"]`);
+      await expect(email).toHaveCount(1);
+      await expect(email).toHaveText(SECURITY_EMAIL);
       // The page links to the roadmap, where the planned audit is listed
-      await expect(page.locator(`main a[href="${prefix(lang)}/roadmap/"]`)).toHaveCount(1);
+      await expect(page.locator(`main a[href="${prefix(lang)}/${securityReviewPath}"]`)).toHaveCount(1);
       if (lang.code === "en") {
         const text = await page.locator("main").innerText();
         expect(text).not.toMatch(/military|unbreakable|guarantee|verified sender|has been audited|was audited/i);
@@ -107,7 +113,8 @@ for (const lang of languages) {
       const res = await page.goto(`${prefix(lang)}/security/technical-details/`);
       expect(res?.status()).toBe(200);
       await expect(page.locator("h1")).toHaveCount(1);
-      const text = await page.locator("main").innerText();
+      // A name with a Finnish ending ("BEGIN FORGE ENCLAVE -rivin") is joined with no-break spaces (src/middleware.ts)
+      const text = (await page.locator("main").innerText()).replaceAll("\u00a0", " ");
       for (const name of TECHNICAL_NAMES) expect(text, name).toContain(name);
       // Four facts at a glance, then an "On this page" list that reaches every section
       await expect(page.locator(".glance li")).toHaveCount(4);
@@ -123,9 +130,10 @@ for (const lang of languages) {
       for (const table of await each(page.locator("main table"), 4)) await expect(table.locator('thead th[scope="col"]')).toHaveCount(2);
       // The page describes the app as it is, not one release of it
       expect(text).not.toContain("0.4.46");
-      // It says plainly that there has been no audit yet, and links to the plan
-      expect(text).toContain(await ui(lang.code, "security.audit.text"));
-      await expect(page.locator(`main a[href="${prefix(lang)}/roadmap/"]`)).toHaveCount(1);
+      // It says plainly that there has been no audit yet, and links to the plan: the
+      // security review on the roadmap once 3.0 is live (src/data/roadmap.ts)
+      expect(text).toContain(await uiNow(lang.code, "security.audit.text"));
+      await expect(page.locator(`main a[href="${prefix(lang)}/${securityReviewPath}"]`)).toHaveCount(1);
       if (lang.code === "en") {
         // "does not guarantee" is a limit the page must state, never a promise
         expect(text).not.toMatch(/military|unbreakable|(?<!not )guarantee|verified sender|has been audited|was audited|open.source|certified|passphrase/i);
@@ -172,6 +180,8 @@ test("security.txt", async ({ request }) => {
   const body = await res.text();
   expect(body).toContain(`Contact: ${ADVISORIES}`);
   expect(body).toContain("Policy: https://doughnut-forge.app/security/");
+  // The white paper is named once it is published
+  expect(body.includes("Policy: https://doughnut-forge.app/security/white-paper/"), "white paper policy").toBe(reached("all3"));
   expect(body).toContain("Canonical: https://doughnut-forge.app/.well-known/security.txt");
   expect(body).not.toContain("/issues");
   // RFC 9116: one Expires, in the future and no more than a year ahead

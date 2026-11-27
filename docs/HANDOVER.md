@@ -28,12 +28,60 @@ Where the site work stands, and what comes next. Read this at the start of every
 
 ---
 
+## Release-day dry run and the 26 November roadmap (26 November 2026)
+
+- **Plan (owner, 26 Nov):** all four stores are released together once approved. The site is one final commit on main with every store on 3.0, Android on sale, and the white paper and new roadmap published, fully checked and not pushed; the owner pushes it once every store page shows 3.0. The checklist, with the store-by-store fallback, is `~/Desktop/review/launch-site/RELEASE-DAY.md`.
+- **Roadmap (owner, 26 Nov):** 3.1 names Arabic, Hebrew, Persian and Urdu; a new 3.4 (split a secret across your own devices) sits between 3.3 and 4.0; 4.0 starts "Doughnut CLI, …" (never translated). The 3.4 setup line is two sentences (owner). 28 languages, independently reviewed. Held behind `live3`.
+- **High-risk files touched, each with the owner's yes (26 Nov):**
+  - `translatedPages` in `src/i18n/alternates.ts`: `security/white-paper/` added. The paper had an English page only; `src/pages/[lang]/security/white-paper.astro` now builds it in every language once every store sells 3.0, so the 29 PDFs can be made and each page carries hreflang.
+  - `public/.well-known/security.txt`: the owner approved the line `Policy: https://doughnut-forge.app/security/white-paper/` under the existing Policy line (Expires stays 2027-10-24). It goes in with the final commit, with `release.json`: the build refuses a Policy line for a paper page that is not built, and refuses a built paper without it.
+  - `scripts/check-sender-claims.mjs`: the app's quoted warnings in the white paper are set aside with either apostrophe (' or ’), because the build turns ' into ’ and the Italian quote was never set aside; nothing else about the check changed (tests `1034461`).
+  - `src/content/legal/privacy/` (owner's yes 27 Nov): section 1 says where the password and identity are kept on each platform (white paper 9.2, 9.4), in all 30 languages, reviewed; the old "keys held in your system's credential manager" clause is gone. Then (owner's approved text, 27 Nov): on iPhone and iPad iOS may keep the saved password after the app is deleted, never in backups or moved, removed at the next setup; on Android removed at uninstall. Also 27 Nov: ru and hi use the app's word for account in the policy (wording only).
+- **Network lines** (`technical.network.none`, `technical.glance.network`, 30 languages): the `[PENDING-WHITEPAPER-PDF]` marker is gone, wording unchanged; the final paper's principle 1 says the same (owner, 26 Nov).
+- **Copy lint:** the final paper's "unlock commands" paragraph is approved (unlocking the identity, not the purchase).
+- **Store tests** now follow the pricing stage (`ebe5243`): they expected the old Android card text and would have failed the final commit.
+- **Still to do in a Mac slot:** the 30 PDFs (`~/forge-work/pdf-job.sh`), the release-day screenshots for the owner's visual yes, and the Home phone-width check with the longer 3.1 line.
+
+---
+
+## White paper PDFs made by the site, all 30 (25 November 2026)
+
+- **Owner, 25 November 2026:** the English PDF is no longer the app side's own file. The site makes all 30 PDFs, English included, from their page texts with `scripts/make-white-paper-pdf.mjs`; the `--from` hand-over path is gone (tests `d50d81a`, change `3e7ff38`).
+- **High-risk file touched, with the owner's yes:** `scripts/check-white-paper.mjs` lost its "handed over" branch; every PDF must now be the PDF of its current text (tests `5ab4c77`, change `dd78ec3`). Its three hand-over tests were replaced by one that fails on an old "handed over" record.
+- The final paper (`website-handoff/v3/white-paper-final-v3-20261125.md`, with no date: "**Final for Doughnut Forge 3.0.0.**") is translated and reviewed into 29 languages in `~/forge-work/paper-final-1125/` (also the base in `~/forge-work/paper-base-1125/`); `~/forge-work/pdf-job.sh <final paper .md>` makes the 30 PDFs in the preview copy at full 3.0 and runs the paper check.
+
+---
+
 ## Two-week SEO check (16 November 2026)
 
 - **The `/get/` 404s in Search Console are expected.** Seven addresses (`/get/microsoft-store/` and `/get/mac-app-store/` in vi, nl, th and hi) were reported, but every `/get/<store>/<language>/` address returns 404: those pages existed for about a day before `/go/` replaced them on 26 October, and nothing on the site links to them. No redirect (owner): Google will drop them, so a failed validation there needs no action.
 - **Sitemap:** 373 addresses, live and built, the same set: 12 page types × 30 languages, 12 posts and `/blog/`. Search Console's 372 was read before "Does encryption protect against hackers?" went live.
 - **Download links:** "Get Doughnut Forge" at the end of "How Doughnut Forge uses it" in the quantum-safe post; in the WhatsApp post, "encrypt them yourself" in "In short" links to the post's own section on doing that. Both use full addresses so they survive Medium.
 - **Left alone (owner):** the WhatsApp title and description, until the new "Is WhatsApp private?" section can be measured; **review on 30 November 2026**. The home title (the "donutforge" query) and the harvest post are unchanged.
+
+---
+
+## Night of 18 to 19 November 2026 (`release/launch`)
+
+- Technical details, the Android restore line and the old-file wording, in all 30 languages, each behind its stage (`4c53801`); tests first (`82ff3a8`, `a96f3a6`). Four translation batches, independent review with back-translation, every blocking finding fixed and re-checked, stamped.
+- Google Play badge placeholder that the site never loads (`57c5db0`, `0141911`); the build fails if Android goes on sale before the official files are in.
+- The white paper may wrap inline code at any character, so 320px phones never scroll sideways (`f7b5844`, `638db6e`, owner's yes).
+- White paper: all 29 translations and US English are finished and held outside git (`~/Desktop/review/launch-site/v3-held/`), with the app's real screen texts. Astro lowercases content ids, so the five capital-letter languages (en-US, es-MX, pt-BR, zh-CN, zh-TW) would not have built at stage 3; the paper's loader now keeps the case (found while making preview PDFs; test `bda4608`).
+- Waiting on the owner: the morning list at the top of `~/Desktop/review/launch-site/v3-held/work/STATUS.md`.
+
+## Store switch on `release/launch` (18 November 2026)
+
+- The stores release 3.0 one by one, so the branch now switches in three stages (Android on sale, the first store with 3.0, every store with 3.0), set by `src/data/release.json`. Until a stage, its strings keep main's text in every language and its new lines, links, FAQs, roadmap entries, library rows, post sentences and the white paper page are left out. Today's data reaches no stage, so the branch builds the same pages as `main` plus the security reporting changes. Steps per stage: `docs/launch/JOINT-LAUNCH.md`.
+- Checked: stage 0 and stage 2 builds and stage tests (Chromium, WebKit, WebKit iPhone on the changed specs). Stage 1 needs the Play badge files; stage 3 needs the paper texts, which stay outside git until then.
+- The stale 14 November English white paper and its PDF left the branch; the final texts are held in `~/Desktop/review/launch-site/v3-held/`.
+- Waiting on the owner: the replacement for the sharing post's unknown-sender bullet; whether security.txt keeps its white paper Policy line before stage 3.
+
+## Joint launch branch (14 November 2026)
+
+- **On `main`, live:** the quantum promise ("stays protected") replaced by the approved phrase in `faq.quantum.a`, `security.quantum.text` and two posts, in 30 languages (`39a9001`, pushed by the owner). The owner updates the Medium copies of "Harvest now, decrypt later" and "Quantum-safe encryption explained", and the app side the Mac and iOS store descriptions ("Built for the long term").
+- **Branch `release/launch`** (pushed to origin with the owner's yes; the deploy runs on `main` only) holds the Android 1.0 and new-file-format work for the joint launch. What is done, what waits and the launch-day steps: [`docs/launch/JOINT-LAUNCH.md`](launch/JOINT-LAUNCH.md). New strings waiting for translations: [`docs/launch/v3-copy.md`](launch/v3-copy.md).
+- **New checks in every build:** `check-android-claims.mjs` (no iPhone-only file protection claimed for Android, in English) and `check-white-paper.mjs` (nothing from the app's private notes in the white paper; each PDF made from its current text). The PDF is made by hand: `npm run build`, `node scripts/make-white-paper-pdf.mjs --lang <code>`, build again.
+- **Rule for the branch (owner, 14 November 2026):** until launch, nothing on it may describe a weakness of the current file format. Sentences held back are kept outside the repo, in `~/Desktop/review/website-handoff/v3/white-paper-held-back.md`.
 
 ---
 

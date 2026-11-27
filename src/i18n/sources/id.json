@@ -20,8 +20,16 @@
     "text": "4757dc8d5647"
   },
   "download.coming": {
-    "en": "bc1ee089d6a8",
-    "text": "1f1ae576e85f"
+    "en": "18609915cb99",
+    "text": "0af9fb6c7dbc"
+  },
+  "download.requires.android": {
+    "en": "a9e35bd27bb3",
+    "text": "06b308d2da99"
+  },
+  "download.requires.ios": {
+    "en": "3d46d5023a17",
+    "text": "fc3316f2156d"
   },
   "download.requires.mac": {
     "en": "1b9c04bcfb6a",
@@ -51,13 +59,37 @@
     "en": "12fa8f0175a0",
     "text": "e1f2b4cea746"
   },
+  "faq.code.a": {
+    "en": "6a8efe0f07f5",
+    "text": "00b869fe8443"
+  },
+  "faq.code.q": {
+    "en": "149045881b8b",
+    "text": "20fb7f43921e"
+  },
   "faq.data.a": {
-    "en": "bf5bad196719",
-    "text": "de927f698fb7"
+    "en": "43505ed87f6e",
+    "text": "79076bc59160"
   },
   "faq.data.q": {
     "en": "2207b89043c1",
     "text": "c2670bf2ecef"
+  },
+  "faq.desktop.a": {
+    "en": "459592d2a760",
+    "text": "4884442ffe6d"
+  },
+  "faq.desktop.q": {
+    "en": "dd20a7118adb",
+    "text": "011c3f6b32de"
+  },
+  "faq.free.a": {
+    "en": "2a97cfbcada0",
+    "text": "878edada4ea2"
+  },
+  "faq.free.q": {
+    "en": "b8293ef87a01",
+    "text": "bc983ceaa58c"
   },
   "faq.messaging.a": {
     "en": "df8a6450b9a0",
@@ -68,12 +100,20 @@
     "text": "12de3ee079a5"
   },
   "faq.offline.a": {
-    "en": "2414ba67c954",
-    "text": "1438600239b8"
+    "en": "24b25a49f1d6",
+    "text": "54da22c49a2b"
   },
   "faq.offline.q": {
     "en": "d667044022db",
     "text": "9dd834fa5dbc"
+  },
+  "faq.older.a": {
+    "en": "d9525c6d2318",
+    "text": "4da21c0c2266"
+  },
+  "faq.older.q": {
+    "en": "249de21a831d",
+    "text": "75c067c10e32"
   },
   "faq.password.a": {
     "en": "bfd119ae593b",
@@ -84,16 +124,20 @@
     "text": "19d46f121a96"
   },
   "faq.platforms.a": {
-    "en": "c0a37f63ca08",
-    "text": "c2d4eb3c5ec2"
+    "en": "d9d248a422b3",
+    "text": "bbbb6e8a5f4e"
+  },
+  "faq.platforms.aFree": {
+    "en": "71c49635fc39",
+    "text": "7eabc4aa83d9"
   },
   "faq.platforms.q": {
     "en": "c6f63a297eb8",
     "text": "fa8315d00c10"
   },
   "faq.quantum.a": {
-    "en": "914cd520f6fc",
-    "text": "62db23b6183a"
+    "en": "94ff9027483d",
+    "text": "f420c3bdbcfa"
   },
   "faq.quantum.q": {
     "en": "b430b5338c1b",
@@ -107,17 +151,33 @@
     "en": "6caa7273994b",
     "text": "ebee19fe4982"
   },
+  "faq.refund.a": {
+    "en": "7aa3d9475ac3",
+    "text": "ae0746962863"
+  },
+  "faq.refund.q": {
+    "en": "e570f20be087",
+    "text": "d656de75a5ca"
+  },
   "faq.restore.a": {
-    "en": "edcc80ad1fc4",
-    "text": "006b0ed7786d"
+    "en": "b011315255f7",
+    "text": "6eb459a9e1d1"
   },
   "faq.restore.q": {
     "en": "f3bb860b08c7",
     "text": "be9ae290257d"
   },
+  "faq.restorePurchase.a": {
+    "en": "a2a0c9f311e6",
+    "text": "2afc5dcbef71"
+  },
+  "faq.restorePurchase.q": {
+    "en": "89c90a22d0ec",
+    "text": "57057757fc85"
+  },
   "faq.share.a": {
-    "en": "2c35d0460d14",
-    "text": "33b7848643b5"
+    "en": "b5188970c764",
+    "text": "38ee953d01f4"
   },
   "faq.share.q": {
     "en": "03bf053f8e48",
@@ -132,20 +192,40 @@
     "text": "c7ff94a44ea8"
   },
   "faq.subscription.a": {
-    "en": "3f3cab79da06",
-    "text": "c709caf2aecb"
+    "en": "b00341e78e4f",
+    "text": "4f60ca2077eb"
   },
   "faq.subscription.q": {
     "en": "e755b5900d91",
     "text": "ee1ee2f01255"
   },
+  "faq.unlock.a": {
+    "en": "983adffa5357",
+    "text": "36ddd6ebd55b"
+  },
+  "faq.unlock.q": {
+    "en": "c4f31d91ebb0",
+    "text": "6c49c893ff76"
+  },
+  "faq.webview.a": {
+    "en": "a93613792c7b",
+    "text": "11826c75d690"
+  },
+  "faq.webview.q": {
+    "en": "3d7bf3c4f2d1",
+    "text": "9d33ec9edf92"
+  },
   "faq.which.a": {
-    "en": "9bfd0a79849e",
-    "text": "271551986b1c"
+    "en": "43d37ce43de2",
+    "text": "a6b0649a6bb1"
   },
   "faq.which.q": {
     "en": "be4932a64133",
     "text": "3e3ce31b2a87"
+  },
+  "features.cta.text": {
+    "en": "5e99ea1d01d5",
+    "text": "bf36096e5e6b"
   },
   "features.cta.title": {
     "en": "8a5b1de8eedf",
@@ -158,6 +238,10 @@
   "features.desktop.title": {
     "en": "7454b50ed2b7",
     "text": "db4c4405cfcf"
+  },
+  "features.folders": {
+    "en": "f81112ebe1a7",
+    "text": "0037cf342263"
   },
   "features.identity.more": {
     "en": "b121de21c077",
@@ -188,8 +272,8 @@
     "text": "c174a3067355"
   },
   "features.lead": {
-    "en": "72359c36e052",
-    "text": "415090aa4748"
+    "en": "030517c5ff77",
+    "text": "4ad3f6ac5cd2"
   },
   "features.longTerm.text": {
     "en": "cc5e6f51c8b5",
@@ -215,6 +299,10 @@
     "en": "fb9ef894175c",
     "text": "93822a46a1cc"
   },
+  "footer.whitePaper": {
+    "en": "fbaacd907026",
+    "text": "fbaacd907026"
+  },
   "go.back": {
     "en": "2b3d81876202",
     "text": "4e968a91296f"
@@ -227,9 +315,17 @@
     "en": "ef3fc854956d",
     "text": "9b7f815d2a34"
   },
+  "go.open.googlePlay": {
+    "en": "31ee65efe5b4",
+    "text": "adc52d59eaba"
+  },
   "go.tap": {
     "en": "753cb13b3d8f",
     "text": "9f43c36b4762"
+  },
+  "go.tap.googlePlay": {
+    "en": "1cc0afbd5373",
+    "text": "93c3fc370286"
   },
   "home.cta.primary": {
     "en": "48335741e14d",
@@ -243,9 +339,13 @@
     "en": "ae4b298e8a41",
     "text": "3d21817c9032"
   },
+  "home.freeLine": {
+    "en": "6f6b2f414b25",
+    "text": "35e3735d6938"
+  },
   "home.lead": {
-    "en": "93cde9431f4a",
-    "text": "13b61cd5a2c9"
+    "en": "5c167cb6892e",
+    "text": "eac12b3d44b2"
   },
   "home.phones.altFile": {
     "en": "e759d0465dae",
@@ -260,20 +360,20 @@
     "text": "ffe6842fe953"
   },
   "home.phones.text": {
-    "en": "9c8cfb38284d",
-    "text": "8f92cd5b00fa"
+    "en": "a0f2fa9b6c55",
+    "text": "3154e56bb193"
   },
   "home.phones.title": {
-    "en": "f1e7a69f6960",
-    "text": "fdbe40a35fa2"
+    "en": "3345c7824151",
+    "text": "566457271c69"
   },
   "home.pricing.text": {
-    "en": "f640ff4b8fab",
-    "text": "9ab3408642d2"
+    "en": "b32384f15312",
+    "text": "58a9c661c400"
   },
   "home.pricing.title": {
-    "en": "4d20b15bd090",
-    "text": "a27aa5a2e6ad"
+    "en": "1f7f79212359",
+    "text": "aa02c6ece71a"
   },
   "home.specimen.caption": {
     "en": "0a006b8705a3",
@@ -296,8 +396,8 @@
     "text": "13866b97a19f"
   },
   "home.summary": {
-    "en": "750655f60743",
-    "text": "c89bbd77a8b7"
+    "en": "b6bb11a084c4",
+    "text": "9124578495b6"
   },
   "home.tagline": {
     "en": "caa0861ead91",
@@ -320,8 +420,8 @@
     "text": "a55b654a9d64"
   },
   "home.what.text": {
-    "en": "c1fee526712d",
-    "text": "39ae37ac93c9"
+    "en": "51f72a714b2a",
+    "text": "1335b035d2d8"
   },
   "home.what.title": {
     "en": "e9873b6112d2",
@@ -348,8 +448,8 @@
     "text": "63392d8287b3"
   },
   "legal.trademarks.other": {
-    "en": "f2da63942724",
-    "text": "ee8aaeee8792"
+    "en": "e3d539153cfc",
+    "text": "80917fe409ac"
   },
   "legal.trademarks.title": {
     "en": "722a2858f406",
@@ -364,28 +464,28 @@
     "text": "23d4516f9857"
   },
   "meta.download.description": {
-    "en": "f6ff650daf93",
-    "text": "df2e1066b1a5"
+    "en": "c98332618171",
+    "text": "28a5c82bc898"
   },
   "meta.download.title": {
-    "en": "68404345f410",
-    "text": "3aa73c18af3a"
+    "en": "4eda7a94e198",
+    "text": "93e3e05c0374"
   },
   "meta.features.description": {
-    "en": "deef289d4c0e",
-    "text": "7bf09bdcd3ee"
+    "en": "5679170ab5d8",
+    "text": "2abba0ae0404"
   },
   "meta.features.title": {
     "en": "46598fa7ce7a",
     "text": "70989efcfe5c"
   },
   "meta.home.description": {
-    "en": "24f946cc87e7",
-    "text": "3c8f5355453f"
+    "en": "880e8050e220",
+    "text": "49b6752ea0ff"
   },
   "meta.home.title": {
-    "en": "1bddaec0f21b",
-    "text": "1fb65f64e5d5"
+    "en": "284f6503d5bf",
+    "text": "935d3480bf6c"
   },
   "meta.known.description": {
     "en": "3d73dde0e8b9",
@@ -412,20 +512,20 @@
     "text": "9a97a2e93e8c"
   },
   "meta.pricing.description": {
-    "en": "41f6484a616f",
-    "text": "f7c87592ec48"
+    "en": "9e2dce5237c0",
+    "text": "0de97ce80bf7"
   },
   "meta.pricing.title": {
-    "en": "0baa34c080e5",
-    "text": "faaeb0604151"
+    "en": "8b31abd34ed8",
+    "text": "281655e74730"
   },
   "meta.privacy.description": {
     "en": "be145c3a0f35",
     "text": "bfcf1196309b"
   },
   "meta.roadmap.description": {
-    "en": "cc137717c3fb",
-    "text": "ef0d496db994"
+    "en": "e478dcb55faa",
+    "text": "3c1c017b4ebd"
   },
   "meta.roadmap.title": {
     "en": "1677756c8528",
@@ -456,8 +556,8 @@
     "text": "658254b789c7"
   },
   "meta.technical.description": {
-    "en": "6fc9bb1cf67a",
-    "text": "adc78425a527"
+    "en": "bdaac4a92b38",
+    "text": "2a31794aa61e"
   },
   "meta.technical.title": {
     "en": "99ea67801fc9",
@@ -520,8 +620,8 @@
     "text": "960ac28e322a"
   },
   "press.about.shortText": {
-    "en": "f00bd863aa46",
-    "text": "c9f6e89b325f"
+    "en": "8b7c94b17b05",
+    "text": "79acb9bfc680"
   },
   "press.about.title": {
     "en": "444b1330c3dd",
@@ -536,8 +636,8 @@
     "text": "006e42317925"
   },
   "press.facts.coming": {
-    "en": "4f7d64017689",
-    "text": "1f9c6aff8ac8"
+    "en": "fb6f7c93e6bf",
+    "text": "0a509a372dc8"
   },
   "press.facts.contact": {
     "en": "7131fea1917d",
@@ -560,8 +660,8 @@
     "text": "64857d78a0b3"
   },
   "press.facts.priceValue": {
-    "en": "835917ca0915",
-    "text": "9183e2ea4f09"
+    "en": "0cc3c89d6e8c",
+    "text": "95945cee8a2c"
   },
   "press.facts.title": {
     "en": "235407ec6905",
@@ -604,8 +704,8 @@
     "text": "4b3a500088b7"
   },
   "press.shots.text": {
-    "en": "b7bf7b34421f",
-    "text": "d15e1c67f22e"
+    "en": "6c6078001456",
+    "text": "9929a32cc65e"
   },
   "press.shots.title": {
     "en": "067348ce6894",
@@ -623,9 +723,21 @@
     "en": "66310250e650",
     "text": "1a89102e5418"
   },
+  "pricing.free": {
+    "en": "43784e22ffb5",
+    "text": "53b7c2002d24"
+  },
+  "pricing.free.googlePlay": {
+    "en": "76b180db9d1f",
+    "text": "f774c4b8d857"
+  },
   "pricing.oneTime": {
     "en": "4ae6486e7206",
-    "text": "9ad534269b57"
+    "text": "5c4ba25625d2"
+  },
+  "pricing.oneTime.googlePlay": {
+    "en": "4c7571d1ee4f",
+    "text": "51c6c5d969a5"
   },
   "pricing.questions": {
     "en": "ad227025ac3b",
@@ -636,8 +748,12 @@
     "text": "6b4eda5f5523"
   },
   "pricing.where.text": {
-    "en": "43304b2e7547",
-    "text": "ccf9b5566e72"
+    "en": "52ea15cd0d39",
+    "text": "87746a023973"
+  },
+  "pricing.where.textFree": {
+    "en": "8d7aec6cabb2",
+    "text": "0183f52e444b"
   },
   "pricing.where.title": {
     "en": "f2ff3ffc2c74",
@@ -654,6 +770,14 @@
   "roadmap.audit.title": {
     "en": "bfb75f56d798",
     "text": "e22c473a907d"
+  },
+  "roadmap.format.text": {
+    "en": "df12a176392d",
+    "text": "1cd1c4c1d743"
+  },
+  "roadmap.format.title": {
+    "en": "f01b986a6870",
+    "text": "908330f08e83"
   },
   "roadmap.later": {
     "en": "73b6e48a1b55",
@@ -672,12 +796,16 @@
     "text": "c6008c3b6ab5"
   },
   "roadmap.small.text": {
-    "en": "3b31a32431bc",
-    "text": "0c77c82263e2"
+    "en": "15276dc38567",
+    "text": "8eb7cbc3bb78"
   },
   "roadmap.small.title": {
     "en": "8db4a227c85b",
     "text": "4622e52aa6cd"
+  },
+  "roadmap.then": {
+    "en": "0597f441dcca",
+    "text": "6c4a9351dd26"
   },
   "roadmap.title": {
     "en": "92375f997ffe",
@@ -691,17 +819,153 @@
     "en": "e52f38a1cf00",
     "text": "e52f38a1cf00"
   },
+  "roadmap.v3.android": {
+    "en": "8cf459f193d0",
+    "text": "8838747aba95"
+  },
+  "roadmap.v3.cards": {
+    "en": "e586d43338de",
+    "text": "7f2993523f2a"
+  },
+  "roadmap.v3.format": {
+    "en": "7304b4092ab5",
+    "text": "46760d6178bc"
+  },
+  "roadmap.v3.free": {
+    "en": "c79ca394108f",
+    "text": "63e59e3793f3"
+  },
+  "roadmap.v3.older": {
+    "en": "e7ba4af67a8c",
+    "text": "e88432961d73"
+  },
+  "roadmap.v3.sealed": {
+    "en": "7ddcdd7dd27d",
+    "text": "0896b120936e"
+  },
+  "roadmap.v3.sender": {
+    "en": "2ec07bea5c58",
+    "text": "f1932febdbaf"
+  },
+  "roadmap.v3.title": {
+    "en": "0b7a11731dd4",
+    "text": "0b7a11731dd4"
+  },
+  "roadmap.v31.messages": {
+    "en": "c0dbc3ccbd30",
+    "text": "03d293693467"
+  },
+  "roadmap.v31.rtl": {
+    "en": "0479c534f4f9",
+    "text": "a5a6eca4126d"
+  },
+  "roadmap.v31.text": {
+    "en": "8ae71d820515",
+    "text": "33ac07fb4754"
+  },
+  "roadmap.v31.title": {
+    "en": "e5ce3429a2b2",
+    "text": "e5ce3429a2b2"
+  },
+  "roadmap.v31.unlocked": {
+    "en": "4c2fa6e44f44",
+    "text": "34d4cd9d73dd"
+  },
+  "roadmap.v32.fixes": {
+    "en": "35e9d50f6eb4",
+    "text": "aa3e3cf4ab1f"
+  },
+  "roadmap.v32.paper": {
+    "en": "2f179e4cbd4a",
+    "text": "48da950d3847"
+  },
+  "roadmap.v32.review": {
+    "en": "adde907ad1d6",
+    "text": "a1b9257abb8f"
+  },
+  "roadmap.v32.text": {
+    "en": "018aeb0cc4fe",
+    "text": "6ec0d007accc"
+  },
+  "roadmap.v32.title": {
+    "en": "a0f955952cf0",
+    "text": "a0f955952cf0"
+  },
+  "roadmap.v33.encrypt": {
+    "en": "c53a5449509a",
+    "text": "5497b113515e"
+  },
+  "roadmap.v33.make": {
+    "en": "309e6661cbde",
+    "text": "484efbbcd3b6"
+  },
+  "roadmap.v33.only": {
+    "en": "0901125bd2d8",
+    "text": "d5fbf6399f33"
+  },
+  "roadmap.v33.text": {
+    "en": "1d40b5b28319",
+    "text": "23a7963188c3"
+  },
+  "roadmap.v33.title": {
+    "en": "8684caad9c18",
+    "text": "8684caad9c18"
+  },
+  "roadmap.v34.setup": {
+    "en": "386ce8717818",
+    "text": "de5ec70272f6"
+  },
+  "roadmap.v34.split": {
+    "en": "6544f7282965",
+    "text": "53b33b0492cc"
+  },
+  "roadmap.v34.text": {
+    "en": "5fb19bad9b01",
+    "text": "b1417829dc3f"
+  },
+  "roadmap.v34.threshold": {
+    "en": "ff894a66deec",
+    "text": "49efd926981f"
+  },
+  "roadmap.v34.title": {
+    "en": "7e80c7e603fc",
+    "text": "7e80c7e603fc"
+  },
+  "roadmap.v4.both": {
+    "en": "9bd76742bfd8",
+    "text": "4b981cccc903"
+  },
+  "roadmap.v4.cli": {
+    "en": "861523ffbcea",
+    "text": "84a3b83c1e47"
+  },
+  "roadmap.v4.free": {
+    "en": "223d480e6ca6",
+    "text": "736c4bf65751"
+  },
+  "roadmap.v4.identity": {
+    "en": "d811b48c6968",
+    "text": "329515b8b084"
+  },
+  "roadmap.v4.text": {
+    "en": "85bada2f7733",
+    "text": "f84d763e8648"
+  },
+  "roadmap.v4.title": {
+    "en": "a3e055cf1ab6",
+    "text": "a3e055cf1ab6"
+  },
   "security.audit.link": {
     "en": "844c086de4c0",
     "text": "d4d34c1a812b"
   },
   "security.audit.text": {
-    "en": "0da71fd7dbac",
-    "text": "e088638b245a"
+    "en": "97ee9ed9ed4b",
+    "text": "9dc8f93ab671"
   },
   "security.audit.title": {
-    "en": "6b168273d20b",
-    "text": "e9fdb87e5ebe"
+    "en": "1514a58f4699",
+    "text": "5ec1e2641fa7"
   },
   "security.device.text": {
     "en": "2be40a1ef645",
@@ -724,28 +988,36 @@
     "text": "12cfad84fcd5"
   },
   "security.quantum.text": {
-    "en": "e9b9846bb9c9",
-    "text": "ded530d7676f"
+    "en": "957956a17370",
+    "text": "e2b50f37c07f"
   },
   "security.quantum.title": {
-    "en": "e473c02d49cf",
-    "text": "4c1f33546c81"
+    "en": "e683c6934540",
+    "text": "202822fbcb39"
   },
   "security.report.button": {
     "en": "3805db21012a",
     "text": "4c3a888612a7"
   },
+  "security.report.credit": {
+    "en": "8820225128b7",
+    "text": "3d79d8001948"
+  },
+  "security.report.include": {
+    "en": "17fd74ecd40d",
+    "text": "bf0dc0807bcd"
+  },
   "security.report.private": {
-    "en": "5347975cf13a",
-    "text": "d9c4c7b44be8"
+    "en": "5e892b824be6",
+    "text": "e014c110eb8b"
   },
   "security.report.promise": {
     "en": "191e4ba13f9b",
     "text": "28f6ff0b4263"
   },
   "security.report.text": {
-    "en": "91addd62ac27",
-    "text": "0f299e1e0979"
+    "en": "264c874d372e",
+    "text": "432c1b4c4334"
   },
   "security.report.title": {
     "en": "3805db21012a",
@@ -770,6 +1042,18 @@
   "security.title": {
     "en": "8f6fb4eb7f42",
     "text": "576f6e82e560"
+  },
+  "security.whitePaper.link": {
+    "en": "59672594ace2",
+    "text": "4a15583340d6"
+  },
+  "security.whitePaper.text": {
+    "en": "8aae5d852e37",
+    "text": "34a380cf197e"
+  },
+  "security.whitePaper.title": {
+    "en": "3fff81b37295",
+    "text": "ae84bab2a89a"
   },
   "skip": {
     "en": "ac576a66d456",
@@ -964,8 +1248,8 @@
     "text": "f01cf98273e2"
   },
   "status.comingSoon": {
-    "en": "4f7d64017689",
-    "text": "1f9c6aff8ac8"
+    "en": "fb6f7c93e6bf",
+    "text": "0a509a372dc8"
   },
   "support.ask.bug": {
     "en": "f75e0bd8ff23",
@@ -1036,8 +1320,8 @@
     "text": "9fe859c3dccf"
   },
   "technical.encryption.auth.text": {
-    "en": "4764c508cc48",
-    "text": "2899211baef8"
+    "en": "ddab55326028",
+    "text": "27be736676b8"
   },
   "technical.encryption.cipher.label": {
     "en": "689922a56a27",
@@ -1084,8 +1368,8 @@
     "text": "3eeb09929e9a"
   },
   "technical.glance.exchange": {
-    "en": "b4d978a002f5",
-    "text": "648ba88ca605"
+    "en": "1894881afc21",
+    "text": "3ff549b733f1"
   },
   "technical.glance.network": {
     "en": "e3910fbdac70",
@@ -1112,8 +1396,8 @@
     "text": "bb57072ea267"
   },
   "technical.keys.exchange.text": {
-    "en": "fcde43b8e663",
-    "text": "ccafb9e3b418"
+    "en": "11b3f54233ec",
+    "text": "f27ad02d6f8b"
   },
   "technical.keys.identity.label": {
     "en": "8e3886338f68",
@@ -1144,8 +1428,8 @@
     "text": "77952b0e1345"
   },
   "technical.keys.signatures.text": {
-    "en": "58620ec036c1",
-    "text": "d382207a3a66"
+    "en": "7c6a28701694",
+    "text": "588ad8b3550c"
   },
   "technical.keys.title": {
     "en": "3889a7f966da",
@@ -1211,6 +1495,14 @@
     "en": "f19b49b91281",
     "text": "b8d47f554d26"
   },
+  "technical.limits.forward.label": {
+    "en": "ff9a2f660c6b",
+    "text": "cb7e65666c49"
+  },
+  "technical.limits.forward.text": {
+    "en": "6baedd1442b7",
+    "text": "5658b5029061"
+  },
   "technical.limits.passcode.label": {
     "en": "9c1b47d07fb2",
     "text": "ee2a35bae56b"
@@ -1219,29 +1511,37 @@
     "en": "842d7f0be65d",
     "text": "5515e541e84a"
   },
+  "technical.limits.quantum.label": {
+    "en": "113ce5f89652",
+    "text": "339bd5446db5"
+  },
+  "technical.limits.quantum.text": {
+    "en": "9a22d051a834",
+    "text": "53f4bd6c38fd"
+  },
   "technical.limits.recipients.label": {
     "en": "127562805dbc",
     "text": "213353ef9d29"
   },
   "technical.limits.recipients.text": {
-    "en": "490c0578f7e0",
-    "text": "29e28cbb03e1"
+    "en": "4747ef64576d",
+    "text": "ce0f939b386b"
   },
   "technical.limits.sender.label": {
-    "en": "ece44d8c422a",
-    "text": "cf8fdb605460"
+    "en": "242be0019eb8",
+    "text": "20f48726bfe9"
   },
   "technical.limits.sender.text": {
-    "en": "8ed3f55bcc7e",
-    "text": "5a7c2bf14f6f"
+    "en": "49959b70ce1f",
+    "text": "e63490723346"
   },
   "technical.limits.title": {
     "en": "66f23b8ec3bf",
     "text": "d67b3c3a0e51"
   },
   "technical.limits.visible.label": {
-    "en": "4aff01f48ee3",
-    "text": "c9b41ce54729"
+    "en": "2ef739e2293e",
+    "text": "af960555ae8e"
   },
   "technical.limits.visible.text": {
     "en": "6dc56dca9b68",
@@ -1250,6 +1550,14 @@
   "technical.link": {
     "en": "146705414621",
     "text": "c80bd9c1cd60"
+  },
+  "technical.network.androidA": {
+    "en": "47185b0f1350",
+    "text": "d24e43cf7cff"
+  },
+  "technical.network.androidB": {
+    "en": "c008b8ec6409",
+    "text": "44544196a5dd"
   },
   "technical.network.apple": {
     "en": "9104e3a917c0",
@@ -1284,8 +1592,8 @@
     "text": "85c312a2cc4b"
   },
   "technical.stored.memory.text": {
-    "en": "f8725dbb1e14",
-    "text": "ed3f3a3fe06b"
+    "en": "07509503f801",
+    "text": "53b0ae5770a2"
   },
   "technical.stored.output.label": {
     "en": "457f4957af84",
@@ -1300,8 +1608,8 @@
     "text": "b83abc037750"
   },
   "technical.stored.passes.text": {
-    "en": "d4735e3a265e",
-    "text": "d4735e3a265e"
+    "en": "4e07408562be",
+    "text": "4e07408562be"
   },
   "technical.stored.salt.label": {
     "en": "9a8fe3207621",
@@ -1312,8 +1620,8 @@
     "text": "ae6373ad2ebc"
   },
   "technical.stored.text": {
-    "en": "5437ad8d53d9",
-    "text": "2e63562f2310"
+    "en": "0f571fce64db",
+    "text": "fb4b2dab0268"
   },
   "technical.stored.title": {
     "en": "f4340bc41415",
@@ -1395,6 +1703,14 @@
     "en": "b5658fc8edda",
     "text": "51486f992b6c"
   },
+  "technical.unlock.android.label": {
+    "en": "17d3f4de6a7e",
+    "text": "17d3f4de6a7e"
+  },
+  "technical.unlock.android.text": {
+    "en": "0e26b4beb0f2",
+    "text": "8ed36520ab67"
+  },
   "technical.unlock.ios.label": {
     "en": "1b1333c08d9f",
     "text": "a9310b999fab"
@@ -1436,8 +1752,8 @@
     "text": "3e6241620e02"
   },
   "technical.visible.count.text": {
-    "en": "2c4633df7b34",
-    "text": "d31bed134d48"
+    "en": "69c4f849a4f1",
+    "text": "479c641658a0"
   },
   "technical.visible.dates.label": {
     "en": "d65545885ac6",
@@ -1480,20 +1796,24 @@
     "text": "a3e3435c2714"
   },
   "technical.visible.older": {
-    "en": "8e5e29599f19",
-    "text": "52438a938179"
+    "en": "6e2fe113c8f8",
+    "text": "00d43dc6c9b9"
   },
   "technical.visible.size.label": {
     "en": "c987f668d963",
     "text": "d1a04cd8cfe7"
   },
   "technical.visible.size.text": {
-    "en": "2824f9986bf1",
-    "text": "d7c144ba51be"
+    "en": "8c54a6592899",
+    "text": "b5a26b4f241d"
   },
   "technical.visible.title": {
     "en": "dcba9c4e7f8a",
     "text": "9a3cdc17d79c"
+  },
+  "technical.whitePaper": {
+    "en": "02cf03648f01",
+    "text": "6835e03facd3"
   },
   "v2.notes.backups": {
     "en": "c9942be7742e",

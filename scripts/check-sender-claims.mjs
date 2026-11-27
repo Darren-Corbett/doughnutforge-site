@@ -19,6 +19,7 @@
 //   node scripts/check-sender-claims.mjs [--dist <dir>]
 import { readdirSync, readFileSync } from "node:fs";
 import { parseArgs } from "node:util";
+import { blocksOf, langOf } from "./page-text.mjs";
 
 const root = new URL("..", import.meta.url).pathname;
 const dist = (parseArgs({ options: { dist: { type: "string" } } }).values.dist ?? `${root}dist`).replace(/\/?$/, "/");
@@ -141,24 +142,23 @@ const compiled = Object.fromEntries(
 );
 const tableFor = (lang) => compiled[lang] ?? compiled[lang.split("-")[0]];
 
-// Block elements end a block of text; inline ones (links, bold) do not
-const BLOCK = /<\/?(?:p|li|h[1-6]|td|th|dt|dd|div|section|article|header|footer|nav|main|aside|blockquote|figcaption|caption|title|summary|ul|ol|table|tr|br|label|button|option)\b[^>]*>/gi;
-const ENTITY = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
-const decode = (s) =>
-  s.replace(/&(?:#x([0-9a-f]+)|#(\d+)|(\w+));/gi, (m, hex, dec, name) => (hex ? String.fromCodePoint(parseInt(hex, 16)) : dec ? String.fromCodePoint(+dec) : (ENTITY[name] ?? m)));
-
-/** What visitors and search engines read on a page, as blocks of text */
-const blocksOf = (html) => {
-  // Line-break markup (src/middleware.ts) may sit inside a word; it is removed first
-  html = html.replace(/<wbr>/g, "").replace(/<span class="keep-word">([^<]*)<\/span>/g, "$1");
-  const attrs = [
-    ...[...html.matchAll(/<(?:img|area)\b[^>]*\salt="([^"]*)"/gi)].map((m) => m[1]),
-    ...[...html.matchAll(/\stitle="([^"]*)"/gi)].map((m) => m[1]),
-    ...[...html.matchAll(/<meta\s[^>]*(?:name|property)="(?:description|og:description|twitter:description)"[^>]*>/gi)].map((m) => /content="([^"]*)"/.exec(m[0])?.[1] ?? ""),
-  ];
-  const text = html.replace(/<(script|style|template)\b[\s\S]*?<\/\1>/gi, " ").replace(/<!--[\s\S]*?-->/g, " ").replace(BLOCK, "\n").replace(/<[^>]+>/g, " ");
-  return [...text.split("\n"), ...attrs].map((b) => decode(b).normalize("NFC").replace(/\s+/g, " ").trim()).filter(Boolean);
-};
+// App screen texts the white paper quotes word for word, each saying the sender was
+// NOT confirmed (owner, 19 November 2026). Only these exact texts are set aside; the
+// rest of their block, and the same words anywhere else, are still checked
+// (tests/checks/check-sender-claims.spec.ts).
+const QUOTED_APP_TEXTS = [
+  // it secure-directory.json decryptModal.unknownSignerDetail (white paper 7.1)
+  "Se non te lo aspettavi, chiedi conferma alla persona che l'ha inviato prima di aprirlo o usarlo.",
+  // ja common.json status.folderDecryptNotChecked (white paper 7.4)
+  "復号が停止されたため、アプリはこのフォルダの送信者を確認できませんでした。",
+  // ro secure-directory.json decryptModal.unknownSignerDetail (white paper 7.1)
+  "Dacă nu te așteptai la asta, verifică cu persoana care l-a trimis înainte să îl deschizi sau să îl folosești.",
+].map((t) => t.normalize("NFC"));
+// The build's typesetting turns ' into ’, so either apostrophe matches here, and only here
+const QUOTED_APP_PATTERNS = QUOTED_APP_TEXTS.map(
+  (quoted) => new RegExp(quoted.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/'/g, "['\u2019]"), "g"),
+);
+const withoutQuotedAppTexts = (block) => QUOTED_APP_PATTERNS.reduce((text, pattern) => text.replace(pattern, " "), block);
 
 const hits = (re, s) => [...s.matchAll(new RegExp(re, "giu"))].map((m) => m[0]);
 const problems = [];
@@ -166,7 +166,7 @@ const langs = new Set();
 let pages = 0;
 for (const file of readdirSync(dist, { recursive: true }).map(String).filter((f) => f.endsWith(".html")).sort()) {
   const html = readFileSync(`${dist}${file}`, "utf8");
-  const lang = /<html\b[^>]*\slang="([^"]+)"/i.exec(html)?.[1] ?? "en";
+  const lang = langOf(html);
   pages++;
   langs.add(lang);
   const own = tableFor(lang);
@@ -176,7 +176,7 @@ for (const file of readdirSync(dist, { recursive: true }).map(String).filter((f)
   }
   // English too, for any English word left on a translated page
   const tables = own === compiled.en ? [own] : [own, compiled.en];
-  for (const block of blocksOf(html)) {
+  for (const block of blocksOf(html).map(withoutQuotedAppTexts)) {
     const words = new Set();
     for (const t of tables) {
       for (const w of [...hits(t.verified, block), ...hits(t.tamper, block), ...hits(t.identity, block)]) words.add(w);

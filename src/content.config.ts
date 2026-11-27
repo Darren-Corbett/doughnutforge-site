@@ -6,6 +6,7 @@
 import { defineCollection } from "astro:content";
 import { glob, type Loader } from "astro/loaders";
 import { z } from "astro/zod";
+import { reached } from "./data/stages";
 
 const BASE = "./src/content/blog";
 const posts = glob({ pattern: "*/[^_]*.{md,mdx}", base: BASE });
@@ -38,4 +39,28 @@ const blog = defineCollection({
     }),
 });
 
-export const collections = { blog };
+// The security white paper: one Markdown file per language, in
+// src/content/white-paper/<lang code>.md. English is the reference; each
+// translation says so. Its PDF is made from the built page
+// (scripts/make-white-paper-pdf.mjs) and checked by scripts/check-white-paper.mjs.
+// Its texts come in once every store sells 3.0 (src/data/stages.ts); until then
+// the collection is empty.
+const whitePaper = defineCollection({
+  // Ids keep the file name's case ("es-MX", not Astro's default "es-mx"), so each
+  // language's page finds its own text
+  loader: reached("all3")
+    ? glob({ pattern: "*.md", base: "./src/content/white-paper", generateId: ({ entry }) => entry.replace(/\.md$/, "") })
+    : () => [],
+  schema: z.object({
+    title: z.string().max(70),
+    description: z.string().min(50).max(160),
+    lead: z.string(),
+    /** The link to this language's PDF */
+    pdf: z.string(),
+    /** Translations only: "This is a translation. The English version is the reference." */
+    reference: z.string().optional(),
+    lang: z.string(),
+  }),
+});
+
+export const collections = { blog, whitePaper };

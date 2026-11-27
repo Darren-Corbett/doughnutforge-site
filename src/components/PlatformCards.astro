@@ -1,10 +1,12 @@
 ---
-// One card per platform, in the order of src/data/stores.ts (mobile first): the
+// One card per platform, phones first (see ROWS below): the
 // store badge where the app is on sale, "Coming soon" with no link where it is
 // not. Every visitor sees the same order.
 import StoreBadge from "./StoreBadge.astro";
+import { pricingNow } from "../data/pricing";
 import { platformName, platforms, storeNames, type PlatformId } from "../data/stores";
 import { fill, useStrings, type Language, type UiKey } from "../i18n";
+import { storePhrase } from "../i18n/store-phrases";
 
 interface Props {
   lang: Language;
@@ -14,25 +16,35 @@ interface Props {
 }
 const { lang, mode, heading: Heading } = Astro.props;
 const { t } = useStrings(lang.code);
+// Free to download, with one in-app purchase, where the phone store sells 3.0
+const { free } = pricingNow;
 
 // Only platforms on sale have requirements, taken from the app repo's build settings
-const REQUIRES: Partial<Record<PlatformId, UiKey>> = {
+// Two rows from tablet width: phones on top, computers below, at every stage (owner,
+// 25 November 2026). Android's card says "coming" until it is on sale.
+const ROWS: PlatformId[] = ["ios", "android", "mac", "windows"];
+const cards = [...platforms].sort((a, b) => ROWS.indexOf(a.id) - ROWS.indexOf(b.id));
+
+// Every card on sale has one, so the cards keep the same shape (owner, 24 November 2026)
+const REQUIRES: Record<PlatformId, UiKey> = {
+  ios: "download.requires.ios",
   mac: "download.requires.mac",
   windows: "download.requires.windows",
+  android: "download.requires.android",
 };
 ---
 
 <ul class="cards" role="list">
   {
-    platforms.map((p) => (
+    cards.map((p) => (
       <li class:list={["card", p.status === "available" ? "on-sale" : "coming"]} data-platform={p.id} data-coming={p.status === "coming" || undefined}>
         <Heading class="name">{platformName(lang, p.id)}</Heading>
         {p.status === "available" ? (
           <>
-            <p class="status">
+            <p class:list={["status", mode === "download" && "requires"]}>
               {mode === "pricing"
-                ? fill(t("pricing.oneTime"), { store: storeNames[p.store] })
-                : REQUIRES[p.id] && t(REQUIRES[p.id]!)}
+                ? fill(t(storePhrase(p.store, free.includes(p.id) ? "free" : "oneTime")), { store: storeNames[p.store] })
+                : t(REQUIRES[p.id])}
             </p>
             <div class="buy" data-nosnippet>
               <StoreBadge platform={p.id} store={p.store} storeId={p.storeId} lang={lang} />
@@ -69,11 +81,16 @@ const REQUIRES: Partial<Record<PlatformId, UiKey>> = {
     font-weight: 900;
     letter-spacing: -0.01em;
   }
+  /* No card ends with one word alone on its last line, in any language (owner, 25 November 2026) */
   .status {
+    text-wrap: pretty;
     margin-top: 6px;
     font-size: 17px;
     line-height: 1.5;
     color: #475569;
+  }
+  .requires {
+    font-size: 15px;
   }
   .coming .status {
     font-weight: 800;
@@ -107,9 +124,11 @@ const REQUIRES: Partial<Record<PlatformId, UiKey>> = {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
   }
+  /* Two by two from desktop width too (owner, 25 November 2026): phones on top, computers
+     below, so no card sits alone on a row */
   @media (min-width: 1024px) {
     .cards {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      max-width: 48rem;
     }
   }
 </style>

@@ -100,9 +100,13 @@ Not claimed: that signatures are post-quantum (they are not); "quantum-proof" or
 | 4.14 | The recipient decrypts with their own identity; no file password | store ("They open them with their own identity"); `vault.rs:340` (no file passwords exist) |
 | 4.15 | "Access Denied": not encrypted for this identity, or changed since it was encrypted | `errors.json:21-22` |
 | 4.16 | "Unknown Sender Detected": the file still opens, but the app cannot match the sender to one of your contacts | `secure-directory.json:60`; `reader.rs:181-182` |
-| 4.17 | Folders encrypted on a computer cannot be opened on iPhone or iPad | `mobile_vault.rs:135, 162` |
+| 4.17 | Folders encrypted on a computer cannot be opened on iPhone, iPad or Android | `mobile_vault.rs:135, 162`; Android: `~/Desktop/review/android-live/app-answers.md` (Android launch: package, §3 files and text, no folders); `src/data/stores.ts` (android available) |
 | 4.18 | Losing the backup phrase and password means files sent to you cannot be opened | `mobile-guides.json:25`; `mobile-views.json:126` |
 | 4.19 | Screenshots of the Identity and Contacts screens are from the iPhone app | `fastlane/screenshots/ios/en-GB/iphone_05_identity.png`, `iphone_03_contacts.png`; App Store lookup `itunes.apple.com/lookup?id=6821344597` (iPhone and iPad app, live 27 October 2026) |
+| 4.20 | A contact on an older card shows "Old card: ask for a new one" until they share their card again | Owner, 14 November 2026 (the app's words for the joint launch); exact string to be confirmed by the app side in `website-brief.md` |
+| 4.21 | After the update to the new file format, everyone has a new contact code | `src/content/white-paper/en.md` section 6.3 (contact code v2); website brief section 1 |
+| 4.22 | From stage 3 (every store sells 3.0, `src/data/stages.ts`): the 3.0 warning "The sender is not in your Contacts, or their contact card is out of date." with "If you were not expecting this, check with the person who sent it before you open or use it."; the app names a contact as the sender only when the file is signed with the keys on that contact's new card, otherwise it shows that the sender is unknown, and the name is only as reliable as the card (owner, 18 November 2026: replaces the earlier added sentence, which did not match the final app) | Final white paper (3.0.0, held until stage 3), section 7.1 table and 12.1; sender wording: `~/Desktop/review/website-handoff/v3/decisions.md` decision 4 |
+| 4.23 | From stage 3: "Sender not shown" for files made with an older version of Doughnut Forge, which does not say who sent them | Final white paper, sections 7.1 (engine 1 and 2 row) and 12.1 |
 | R4.1 | *Reasoning:* the usual advice to send a password separately, and why that is fragile | general advice, no external fact |
 
 Not claimed: QR codes; pasting a contact ID; that the app shows who sent a file; password-only sharing; that a Mac-made file opens on Windows (no test found).
@@ -163,14 +167,14 @@ Rules for both posts (owner): no logos; product names as plain words only; never
 
 | # | Claim in the post | Source | Checked | Status |
 |---|---|---|---|---|
-| D1 | For iPhone and iPad, Mac and Windows; Android is coming | `src/data/stores.ts`; site `faq.which.a` (Linux left out, owner) | 2026-10-29 | verified |
+| D1 | For iPhone and iPad, Android, Mac and Windows (Android from the joint launch) | `src/data/stores.ts`; site `faq.which.a` (Linux left out, owner) | 2026-10-29 | verified |
 | D2 | One-time purchase on each platform, never a subscription | row 1.16; site `faq.platforms.a` | 2026-10-29 | verified |
 | D3 | No account and no servers; works entirely on the device, even without an internet connection | rows 1.2, 2.5 | 2026-10-29 | verified |
-| D4 | Encrypts files and text; whole folders on a computer only, not on iPhone or iPad | rows 1.1, 4.17; HANDOVER "Mobile first" | 2026-10-29 | verified |
+| D4 | Encrypts files and text; whole folders on a computer only, not on iPhone, iPad or Android | rows 1.1, 4.17; `~/Desktop/review/android-live/app-answers.md` (Android launch: package, §3 files and text, no folders); `src/data/stores.ts` (android available); HANDOVER "Mobile first" | 2026-10-29 | verified |
 | D5 | Each file or note is encrypted for the people you choose, who open it with their own identity; there is no file password | rows 1.14, 4.10, 4.14 | 2026-10-29 | verified |
 | D6 | The locked file can be sent any way, including a cloud folder; the other person needs Doughnut Forge to open it | row 4.13; site `faq.recipient.a` | 2026-10-29 | verified |
 | D7 | If you lose your password and every way to recover your identity (your 24-word backup phrase), your files cannot be opened | row 2.4; app `identity.json:16, 20` (24 words). Recovery shards are not named: the Security tab that makes them is hidden behind `enableDayTwoFunctionality`, which is off (`theme-slice.ts:14`, `common.ts` `ALMOST_ALL_TABS`) | 2026-10-29 | verified |
-| D8 | Uses post-quantum encryption | row 3.1 | 2026-10-29 | verified |
+| D8 | Uses post-quantum encryption and signatures (from the joint launch) | row 3.1; `src/content/white-paper/en.md` section 3.3 (Ed25519 with ML-DSA-87) | 2026-11-14 | verified |
 | D9 | Not open source | app `Cargo.toml` (`license = "Proprietary"`) | 2026-10-29 | verified |
 | D10 | No independent security audit yet | site `security.audit.text` ("planned" dropped, owner) | 2026-10-29 | verified |
 
@@ -195,7 +199,7 @@ Rules for both posts (owner): no logos; product names as plain words only; never
 | 5.N6 | DHS said it is "aware of a potential breach" | [NPR](https://www.npr.org/2026/10/28/nx-s1-6021497/dhs-hack-ice); [BBC](https://www.bbc.co.uk/news/articles/cq8jzkpjr28vo) | 2026-10-29 |
 | 5.N7 | "the third time in recent weeks that a government agency has been targeted by leaks or hacks" | [BBC](https://www.bbc.co.uk/news/articles/cq8jzkpjr28vo) | 2026-10-29 |
 | 5.E1 | ICO: "you could encrypt the data yourself before you upload it"; it helps only if the key is not also stored in the same cloud storage | [ICO: Encryption scenarios](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/security/encryption/encryption-scenarios/) ("provided you don’t also store the key in the same cloud storage system") | 2026-10-29 |
-| 5.D1 | Encrypts files and text on iPhone, iPad, Mac or Windows PC; works entirely on the device, even without an internet connection; whole folders on a computer | rows D1, D3, D4, 1.1, 2.5; `src/data/stores.ts` | 2026-10-29 |
+| 5.D1 | Encrypts files and text on iPhone, iPad, Android phone, Mac or Windows PC; works entirely on the device, even without an internet connection; whole folders on a computer | rows D1, D3, D4, 1.1, 2.5; `src/data/stores.ts` | 2026-10-29 |
 | 5.D2 | No servers, no account; password and keys never stored on a server or sent across the network | rows D3, 2.6; site `faq.storage.a`, `security.keys.text` | 2026-10-29 |
 | 5.D3 | Encrypt a private message for your contacts and share it however you like | `src/i18n/store/en.json` ("Encrypt text" feature) | 2026-10-29 |
 | 5.D4 | You choose who can open each file; each opens it with their own identity; no file password | rows D5, 4.10, 4.14 | 2026-10-29 |
@@ -207,6 +211,16 @@ Rules for both posts (owner): no logos; product names as plain words only; never
 | 5.R1 | *Reasoning:* it cannot protect data other organisations hold about you, or a file already unlocked | follows from 5.D1 and 5.D5 (it works only on files you encrypt) | 2026-10-29 |
 
 Not claimed: that Doughnut Forge would have prevented the breach; any name of the group, company, leak site, database or publishers; any political statement; DHS statements beyond "aware of a potential breach".
+
+## Download page requirements (19 November 2026)
+
+| # | Claim on the page | Source |
+|---|---|---|
+| DL1 | `download.requires.android`: "Needs Android 10 or later, with Android System WebView 111 or later (updated from Google Play)." Shown only once Android is on sale (`src/data/stages.ts`, stage "android") | Android 10: `app-answers.md` §4 (minimum Android 10, API 29), owner's yes in `docs/android-release-plan.md` item 9. WebView 111 and the update from Google Play: final white paper (3.0.0, held until stage 3), section 9.3 ("if the phone's System WebView is older than version 111, the app shows only a screen asking the person to update it from Google Play"). Owner's yes to the wording, 19 November 2026 |
+| DL3 | `download.requires.ios`: "Needs iOS or iPadOS 17 or later." | Owner, 24 November 2026: `minimumSystemVersion` "17.0" in the 3.0.0 release candidate; the App Store listing also says 17.0 for 2.x |
+| DL4 | `download.requires.android` is now only "Needs Android 10 or later."; the WebView advice moved to the Support answer `faq.webview.q`/`faq.webview.a`: Android System WebView, a free part of Android, shows the app's screens; version 111 or later; older, and the app shows only a screen asking for the update from Google Play | Same sources as DL1 (white paper 9.3; owner's yes to the wording, 24 November 2026, REVIEW item 28) |
+| DL5 | `home.freeLine`: "On {free}, Doughnut Forge is free to download and use." under the Home headline, naming only the phone stores that sell 3.0 | The approved sentence (pricing-and-unlock.md v2), cut after "and use" (owner, 24 November 2026, REVIEW item 28) |
+| DL2 | From the Android stage, the platform lists that say files and text can be encrypted and shared name Android: `meta.home.description`, `home.lead`, `home.what.text`, `meta.features.description`, `features.lead`, `blog.cta.text` | Owner, 19 November 2026: Android 3.0.0 can encrypt text and share it through the phone's share sheet; approved Play listing: "Encrypt text: Encrypt a private message for your contacts and share it however you like." Files on Android: `app-answers.md` §3 (single files; no folders). Nothing is claimed about how shared text opens |
 
 ## Site FAQ and Technical details page (30 October 2026)
 
@@ -272,7 +286,7 @@ FAQ answer `faq.messaging.a` ("Why not just use WhatsApp or another encrypted me
 | 7.16 | The technical details page names the exact methods and lists what Doughnut Forge does not protect against, including a compromised device and anyone who can open a file copying what is inside | site `security.technical.text`; `docs/TECH-SPEC.md` "What Doughnut Forge does not protect against"; row 6.17 | repo |
 | 7.17 | Screenshot caption: files are encrypted and decrypted on the device, and nothing is uploaded | row 2.3; same image, alt text and caption as post 5 | repo |
 | 7.18 | No independent security audit yet; one is planned | site `security.audit.text` ("One is planned."); `src/data/roadmap.ts` (`roadmap.audit`, later) | repo |
-| 7.19 | Available for iPhone and iPad, Mac and Windows; one-time purchase on each platform, never a subscription | `src/data/stores.ts` (ios, mac, windows available); site `home.pricing.title`, `faq.platforms.a` | repo |
+| 7.19 | Available for iPhone and iPad, Android, Mac and Windows; one-time purchase on each platform, never a subscription | `src/data/stores.ts` (ios, android, mac, windows available); site `home.pricing.title`, `faq.platforms.a` | repo |
 | 7.20 | Losing your password and your 24-word backup phrase means your files cannot be opened | rows D7, 2.4; site `faq.backup.a` | repo |
 | 7.21 | Reasoning, not a sourced fact: the two clocks; protecting long-lived files as if the second clock might run out first; examples of long-lived files; the six questions; locking a new copy does not change old ones | consistent with 7.5 to 7.9 | n/a |
 
@@ -399,6 +413,25 @@ Not claimed: that CISA says device encryption fails once a device is unlocked (n
 | 10.D1 | Doughnut Forge is an app for encrypting files on your own device | site `security.device.text`; row 7.15 | repo |
 
 Not claimed: any app named as dangerous (PCMag's ten apps are in a chart image and were not confirmed from its text); any iOS version affected by the Binance flaw, or whether Apple has fixed it (BC: "unclear"); anything from Forbes (403 to automated reading) or The Sun (2023); that people are deleting apps in large numbers (no source opened).
+
+## Mobile pricing from 3.0.0 (20 November 2026, behind the "mobileFree" stage)
+
+Source for every row: the owner's decisions of 20 November 2026 (night-mode message, items 1 to 3: mobile pricing, desktop unchanged, approved store wording). Each phone platform switches when its own store sells 3.0 (`src/data/pricing.ts`); Mac and Windows never change.
+
+| # | Claim on the site | Source |
+|---|---|---|
+| P1 | iPhone, iPad and Android: free to download; one in-app purchase, paid once, unlocks encrypting files, photos and videos (`home.pricing.text`, `meta.pricing.description`, `pricing.free`, `faq.subscription.a`, `press.facts.priceValue`) | owner item 1; approved description paragraph (item 3) |
+| P2 | Free: encrypting text, opening what is sent to you (files, photos, videos), saving received items, contacts, identity, settings; no ads (`faq.free.a`) | owner item 1 ("Free: …"; "No subscription, account, servers or ads") |
+| P3 | The purchase is called "Encrypt files" in the store; in the app "Unlock file encryption", "Restore purchase"; the store shows the price in your own currency (`faq.unlock.a`, `faq.restorePurchase.a`) | owner items 1 and 3 (app wording) |
+| P4 | Withdrawn (owner, 22 November 2026): there were no iOS sales before 3.0, so the site has no answer for earlier buyers (`faq.earlier` removed) | owner, 22 Nov |
+| P5 | The purchase restores on other devices on the same App Store or Google Play account; not across stores (`pricing.where.textFree`, `faq.platforms.aFree`, `faq.restorePurchase.a`). Family Sharing is not mentioned | owner item 1 |
+| P6 | A refund locks file encryption again; opening anything stays free (`faq.refund.a`) | owner item 1 |
+| P7 | Mac and Windows: still a one-time purchase, nothing locked (`faq.desktop.a`, `pricing.oneTime`) | owner item 2 |
+| P8 | A connection is needed to buy or restore the in-app purchase (`faq.offline.a`) | follows from P1 and P5: the stores sell and restore it |
+| P9 | Privacy policy `sec2Purchase`: Apple or Google keeps a record of the purchase under its own privacy policy; the developer does not receive files, keys or contacts | owner's answer 1, 20 November 2026 (wording) |
+| P10 | Posts: "never a subscription: pricing shows how it is bought on each platform" (rows 1.16, D2, 5.D9, 6.18, 7.19 until the stage); the Mac post now says "On Mac, … a one-time purchase" (row 1.16) | rows P1, P7 |
+
+Not claimed: any price amount; Family Sharing; anything about what Apple or Google see beyond P9 (the white paper's buying section is [PENDING-WHITEPAPER-PDF]: `technical.network.none` carries the marker, so the stage cannot go live without it); any Android internet or permission claim ([PENDING-ANDROID-PERMISSION]).
 
 ## Post 11: Is a password-protected ZIP file secure?
 `src/content/blog/en/is-a-password-protected-zip-file-secure.mdx`, phrase "is a password protected zip file secure". Backlog row Q1; publish date 23 November 2026. Sources: WZ = [WinZip Knowledge Base: How strong is WinZip's encryption?](https://kb.corel.com/125902) (WinZip's knowledge base, now at Corel; the old kb.winzip.com address no longer loads); IC = [ICO: Encryption scenarios](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/security/encryption/encryption-scenarios/) (dated 2 September 2025; under review).

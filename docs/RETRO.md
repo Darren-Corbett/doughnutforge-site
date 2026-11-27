@@ -173,3 +173,46 @@ The work: Part B items 1 to 8 on the local branch, from the v2 website pack only
 - Problem: commits that fail the type check, and a commit check that cannot stop a commit.
 - Change: English keys and their translations land in the same commit, so every commit passes the type check; and `npm run check:commit` runs as its own step, and a non-zero exit stops the commit (never piped through `grep`).
 - How we will know: on the next item with translated copy, every commit passes `npm run check:commit` when checked out on its own. Check at the next retro.
+
+## 18 November 2026, a subagent read the app repo (a repeat)
+
+- Problem: a translation subagent updating the French white paper read the app's French translation files in `~/git/forge-wt/release-3.0.0/src/locales/fr/` and ran one read-only `git branch` in `~/git/doughnut-forge`, to find new app strings that were not yet in the handoff files. It changed nothing. The owner's rule for this work is that the website session never reads the app repo; this is a repeat of an earlier breach of the same rule (that one is not recorded in this file). Cause: the rule lived in the session's status file, and the subagent briefs did not state it, so a subagent with a real need (missing strings) found its own way.
+- Change: every subagent brief states the rule as its first hard limit (never read, list or run anything in `~/git/doughnut-forge` or under `~/git/forge-wt/`; app wording comes only from the handoff files). Missing app strings get a logged stand-in, swapped exactly when the app side sends them. The French stand-ins stay stand-ins like every other language's.
+- When to check: at the end of the white paper translations (all 30 languages).
+- Result: open.
+
+## 21 November 2026, a translation passed review and then stopped the build
+
+- Problem: the copy sweep's Russian FAQ answer said "давно проверенными временем методами" (time-tested); two independent reviewers passed it, but the site's sender check rejects forms of "проверенный" near words about contacts, so the build stopped after the commit (`3344ba2`, fixed in `7f83b2b`, before any push). Running the same check on every string at every stage then found three more drafts that would have stopped the stage-3 build (fr "vérifiée", pt-BR "verificadas", ro "verificate" in the authentication line).
+- Change (owner's yes, 21 November): every translation review runs the site's own sender check on the drafted strings before its verdict (`~/Desktop/review/launch-site/v3-held/work/strings-sender-check.mjs <drafts.json>`, which feeds them to `scripts/check-sender-claims.mjs` unchanged); a hit is blocking. Written into the review briefs.
+- When to check: after the next two translation batches (pricing from pricing-and-unlock.md; the features closing line).
+- Result: kept (22 November: the features line, the pricing batch and the roadmap batch all ran it before the verdict; 0 hits, no build stopped).
+
+## 22 November 2026, a commit went in with a type error
+
+- Problem: `astro check` reported 1 error (a dynamic list tag on the roadmap page) and the commit still went in (`581de40`, fixed in `628b1f4`, before any push). `check:commit` does fail on errors, but it ran as a separate step, chained to `git commit` with `;`, so the commit did not wait for it.
+- Change (owner's yes, 22 November): `npm run check:commit -- -m "<message>"` makes the commit itself, only after the type check passes (CLAUDE.md updated). Checked: a staged file with a type error was refused and nothing was committed.
+- When to check: in a month (22 December 2026): no commit needs a follow-up type fix.
+- Result: open.
+
+## 23 November 2026, a held line would have changed before its stage
+
+- Problem: the English Security line, held until 3.0 (`src/i18n/gated.ts`), had its new text saved as its earlier text in `src/i18n/before/en.json`, because the English was changed before the earlier texts were copied. English would have shown the new line before 3.0. A new stage test caught it before the push (`fdaa37d`, fixed in `a647d71`).
+- Change (owner's yes, 23 November): `scripts/check-held-text.mjs` runs in every build and fails when a held string's earlier text is already its new text, in any language. Genuine cases go in `src/i18n/held-same.json` with a one-line reason; an entry that is no longer needed fails too. The list starts empty.
+- When to check: in a month (23 December 2026): no held line changed before its stage, and the exceptions list is still short.
+- Result: open.
+
+## 24 November 2026, a build wrote 200 MB into the synced Desktop
+
+- Problem: a check build of `main` ran in the main working copy at `~/Desktop/review/launch-site/main-wt`, which also held its own `node_modules`. The build wrote 203 MB of output into the iCloud-synced Desktop; iCloud started syncing it and the Mac's load rose from about 5 to 65 while the app session was running simulator work. The output was moved to `~/forge-work` at once. The memory rule "bulk output to ~/forge-work" covered renders and screenshots, but a working copy kept on the Desktop builds there by default.
+- Change (owner, 24 November): the main working copy moved to `~/forge-work/main-wt` (`git worktree move`, uncommitted changes kept). Nothing is built, installed or written in bulk under `~/Desktop`; the Desktop gets only small review files, diffs and screenshots.
+- When to check: at the end of launch week: no build output or `node_modules` under `~/Desktop` (`find ~/Desktop -name node_modules -o -name dist -type d`).
+- Result: open.
+
+## 24 November 2026, a merge went in without the full build
+
+- Problem: the merge of `main` into `release/launch` (`4339783`) was committed after `check:commit` (the type check) only, not the full `npm run build`. `main` has no strict copy lint, so the ZIP and Oyster posts reached the branch with 19 lint findings (17 long sentences, two hype words, "just" and "best"), and the release build stopped. It showed only hours later, at the next full build. Nothing was published.
+- Change: a merge into `release/launch` is checked with the full `npm run build` (load permitting) before it is committed; if the Mac is busy, the merge waits. The 17 long sentences are approved as published (owner, 24 November); the two hype words get a fix on `main`, for the owner's yes.
+- After launch (owner, 24 November): bring the strict copy lint (`scripts/check-copy.mjs --strict` and `scripts/copy-lint-known.json`) to `main`'s build, so a new post is checked before it reaches the release branch. A local check only: no CI change.
+- When to check: at the next merge of `main` into `release/launch`, and the lint item after launch week.
+- Result: open.

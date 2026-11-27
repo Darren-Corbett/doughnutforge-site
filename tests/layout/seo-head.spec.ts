@@ -5,6 +5,7 @@
 import { expect, test } from "../support/browser";
 import languageData from "../../src/i18n/languages.json" with { type: "json" };
 import english from "../../src/i18n/ui/en";
+import { reached, uiNow } from "../support/release";
 
 // Read as plain strings, so a key added with this test checks before the copy exists
 const en = english as Record<string, string>;
@@ -35,7 +36,7 @@ test("home page: SecurityApplication and Organization structured data", async ({
   const data = await jsonLd(page);
   const app = data.find((d) => d["@type"] === "SoftwareApplication");
   expect(app?.applicationCategory).toBe("SecurityApplication");
-  expect(app).toMatchObject({ name: "Doughnut Forge", url: "https://doughnut-forge.app/", operatingSystem: "iOS, iPadOS, macOS, Windows", inLanguage: "en-GB" });
+  expect(app).toMatchObject({ name: "Doughnut Forge", url: "https://doughnut-forge.app/", operatingSystem: reached("android") ? "iOS, iPadOS, Android, macOS, Windows" : "iOS, iPadOS, macOS, Windows", inLanguage: "en-GB" });
   expect(app?.offers).toBeUndefined();
   const org = data.find((d) => d["@type"] === "Organization");
   expect(org).toMatchObject({
@@ -45,9 +46,11 @@ test("home page: SecurityApplication and Organization structured data", async ({
     logo: "https://doughnut-forge.app/icon-512.png",
   });
   // Only pages Doughnut Forge controls: the store listings of every platform on
-  // sale, mobile first (src/data/stores.ts), with no language parameter, and Medium
+  // sale, mobile first (src/data/stores.ts), with no language parameter, and Medium.
+  // Google Play's listing keeps its app ID, which is in the query.
   expect(org.sameAs).toEqual([
     "https://apps.apple.com/app/id6821344597",
+    ...(reached("android") ? ["https://play.google.com/store/apps/details?id=com.darrencorbett.doughnutforge.mobile"] : []),
     "https://apps.apple.com/app/id6812778888",
     "https://apps.microsoft.com/detail/9P25BS9L8LNB",
     "https://medium.com/@doughnut_forge",
@@ -70,9 +73,9 @@ test("download page and blog posts point at the same Organization", async ({ pag
 test("home page: the summary line sits under the heading in every language", async ({ page }) => {
   for (const lang of languageData.languages) {
     const path = lang.code === "en" ? "/" : `/${lang.path}/`;
-    const own = ((await import(`../../src/i18n/ui/${lang.code}.ts`)).default as Record<string, string>)["home.summary"];
     await page.goto(path);
-    await expect(page.locator("h1 + p"), path).toHaveText((own ?? en["home.summary"])!);
+    // Once a phone store sells 3.0, the free line comes between them (Home only)
+    await expect(page.locator(reached("mobileFree") ? "h1 + p.free-line + p" : "h1 + p"), path).toHaveText(await uiNow(lang.code, "home.summary"));
   }
 });
 
@@ -83,14 +86,15 @@ test("home page: a plain answer to what Doughnut Forge is, first after the hero,
     await page.goto(path);
     const section = page.locator("section.hero + section");
     await expect(section.locator("h2"), path).toHaveText((own["home.what.title"] ?? en["home.what.title"])!);
-    await expect(section.locator("p"), path).toHaveText((own["home.what.text"] ?? en["home.what.text"])!);
+    await expect(section.locator("p"), path).toHaveText(await uiNow(lang.code, "home.what.text"));
   }
 });
 
 test("press kit: the short description is the home page's first sentence", async ({ page }) => {
   await page.goto("/press/");
-  await expect(page.getByText(en["press.about.shortText"]!, { exact: true })).toBeVisible();
-  expect(en["home.what.text"]!.startsWith(en["press.about.shortText"]!)).toBe(true);
+  const short = await uiNow("en", "press.about.shortText");
+  await expect(page.getByText(short, { exact: true })).toBeVisible();
+  expect((await uiNow("en", "home.what.text")).startsWith(short)).toBe(true);
 });
 
 test("features page: four questions answered, no second FAQPage", async ({ page }) => {

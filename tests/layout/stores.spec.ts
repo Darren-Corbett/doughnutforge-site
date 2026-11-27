@@ -3,11 +3,17 @@
 // never the Mac app's, and the English pages no longer call that app "coming soon".
 import { expect, test } from "../support/browser";
 import languageData from "../../src/i18n/languages.json" with { type: "json" };
+import { ui } from "../support/ui";
+import { reached, uiNow } from "../support/release";
+import release from "../../src/data/release.json" with { type: "json" };
+import { pricingSplit } from "../../src/data/pricing";
+import { platforms } from "../../src/data/stores";
 
 const languages = languageData.languages.filter((l) => !process.env.LANGS || process.env.LANGS.split(",").includes(l.path));
 const prefix = (l: (typeof languages)[number]) => (l.code === "en" ? "" : `/${l.path}`);
 const IOS = 'a[href="https://apps.apple.com/app/id6821344597"]';
 const MAC = 'a[href="https://apps.apple.com/app/id6812778888"]';
+const PLAY = 'a[href^="https://play.google.com/store/apps/details?id=com.darrencorbett.doughnutforge.mobile&hl="]';
 
 for (const lang of languages) {
   test(`iPhone and iPad badge ${lang.code}`, async ({ page }) => {
@@ -44,12 +50,18 @@ test("English pages do not call the iPhone and iPad app coming soon", async ({ p
   await expect(page).toHaveTitle(/iPhone/);
 });
 
-// Mobile first: on sale before coming soon, each group in the order iPhone and
+// Mobile first. Home badges: on sale before coming soon, each group in the order iPhone and
 // iPad, Android, Mac, Windows (src/data/stores.ts). Linux is not named until it is coming. This is the order
-// without any script, and what search engines see.
-const ON_SALE = ["ios", "mac", "windows"];
-const COMING = ["android"];
-const STORE_ORDER = [/apps\.apple\.com\/app\/id6821344597/, /apps\.apple\.com\/app\/id6812778888/, /apps\.microsoft\.com/];
+// without any script, and what search engines see. Android is on sale once the
+// Android stage is reached (src/data/release.json).
+const ANDROID = reached("android");
+const ON_SALE = ANDROID ? ["ios", "android", "mac", "windows"] : ["ios", "mac", "windows"];
+const STORE_ORDER = [
+  /apps\.apple\.com\/app\/id6821344597/,
+  ...(ANDROID ? [/play\.google\.com\/store\/apps\/details\?id=com\.darrencorbett\.doughnutforge\.mobile&/] : []),
+  /apps\.apple\.com\/app\/id6812778888/,
+  /apps\.microsoft\.com/,
+];
 
 for (const lang of languages) {
   test(`mobile-first platform order ${lang.code}`, async ({ page }) => {
@@ -58,11 +70,13 @@ for (const lang of languages) {
       const html = await (await page.request.get(`${prefix(lang)}${path}`)).text();
       // The cards only, not the badges inside them
       const order = [...html.matchAll(/<li[^>]*data-platform="(\w+)"/g)].map((m) => m[1]);
-      expect(order, `${path}: card order`).toEqual([...ON_SALE, ...COMING]);
+      // The cards: phones on top, computers below, at every stage (owner, 25 November 2026);
+      // Android's card says "coming" until it is on sale
+      expect(order, `${path}: card order`).toEqual(["ios", "android", "mac", "windows"]);
     }
     const home = await (await page.request.get(`${prefix(lang)}/`)).text();
-    const badges = [...home.matchAll(/<a href="(https:\/\/apps\.[^"]+)"/g)].map((m) => m[1]!);
-    expect(badges.length, "home: badges").toBe(3);
+    const badges = [...home.matchAll(/<a href="(https:\/\/(?:apps\.|play\.google\.com\/)[^"]+)"/g)].map((m) => m[1]!.replaceAll("&amp;", "&"));
+    expect(badges.length, "home: badges").toBe(ON_SALE.length);
     badges.forEach((href, i) => expect(href, `home badge ${i + 1}`).toMatch(STORE_ORDER[i]!));
     // Titles and descriptions name the phone platforms first, in every language
     await page.goto(`${prefix(lang)}/download/`);
@@ -70,21 +84,27 @@ for (const lang of languages) {
     const description = (await page.locator('meta[name="description"]').getAttribute("content"))!;
     expect(title.indexOf("iPhone"), `title: ${title}`).toBeLessThan(title.indexOf("Mac"));
     expect(description.indexOf("iPhone"), `description: ${description}`).toBeLessThan(description.indexOf("Mac"));
-    expect(description, "download description").toContain("Android");
+    expect(description.includes("Google Play"), "download description names Google Play").toBe(ANDROID);
     expect(description, "download description").not.toContain("Linux");
     const ld = JSON.parse((await page.locator('script[type="application/ld+json"]').first().textContent())!);
-    expect([ld].flat().find((d) => d["@type"] === "SoftwareApplication").operatingSystem).toBe("iOS, iPadOS, macOS, Windows");
+    expect([ld].flat().find((d) => d["@type"] === "SoftwareApplication").operatingSystem).toBe(ANDROID ? "iOS, iPadOS, Android, macOS, Windows" : "iOS, iPadOS, macOS, Windows");
     // The FAQ answers are in closed <details>, so the text is read, not what is shown
     await page.goto(`${prefix(lang)}/support/`);
     expect(await page.locator("main").textContent(), "support page").not.toContain("Linux");
+    // Once nothing is coming, no empty "Coming soon" is left anywhere
+    for (const path of ANDROID ? ["/support/", "/press/", "/download/", "/pricing/", "/"] : []) {
+      await page.goto(`${prefix(lang)}${path}`);
+      expect(await page.locator("main").textContent(), path).not.toContain(await ui(lang.code, "status.comingSoon"));
+    }
   });
 }
 
 test("press fact sheet lists phones first", async ({ page }) => {
   await page.goto("/press/");
   const fact = (term: string) => page.locator(".facts div", { has: page.locator("dt", { hasText: term }) }).locator("dd");
-  await expect(fact("Available for")).toHaveText("iPhone and iPad, Mac and Windows");
-  await expect(fact("Coming soon")).toHaveText("Android");
+  await expect(fact("Available for")).toHaveText(ANDROID ? "iPhone and iPad, Android, Mac and Windows" : "iPhone and iPad, Mac and Windows");
+  // "Planned", not "Coming soon", a promise about the future (copy sweep A2-20)
+  await expect(page.locator(".facts dt", { hasText: "Planned" })).toHaveCount(ANDROID ? 0 : 1);
 });
 
 // Copy covers phones and tablets too: no English page says the app works only
@@ -100,10 +120,13 @@ test("English copy does not assume a computer", async ({ page }) => {
     // "On your own computer or phone" covers both
     expect(text, path).not.toMatch(/on your (own )?computer(?! or phone)/i);
     expect(text, path).not.toMatch(/folders[^.]*iPhone|iPhone[^.]*folders/i);
+    expect(text, path).not.toMatch(/folders[^.]*Android|Android[^.]*folders/i);
   }
   await page.goto("/support/");
   await expect(page.locator("main")).toContainText("If I buy it on one platform, do I also get it on another?");
-  await expect(page.locator("main")).toContainText("buying on a computer does not include iPhone and iPad");
+  // From the mobile pricing stage the answer names the platforms from the store data
+  if (!reached("mobileFree")) await expect(page.locator("main")).toContainText(await uiNow("en", "faq.platforms.a"));
+  else await expect(page.locator("main")).toContainText("are paid apps, bought once in their stores, and each is a separate purchase.");
 });
 
 // Cards in a row are uniform: each badge sits at the bottom of its card, so the
@@ -116,8 +139,41 @@ for (const lang of languages) {
       const bottoms = await page
         .locator(".cards .on-sale")
         .evaluateAll((cards) => cards.map((c) => Math.round(c.getBoundingClientRect().bottom - c.querySelector(".buy")!.getBoundingClientRect().bottom)));
-      expect(bottoms.length, `${path}: cards on sale`).toBe(3);
+      expect(bottoms.length, `${path}: cards on sale`).toBe(ON_SALE.length);
       expect(new Set(bottoms).size, `${path}: gap under each badge ${bottoms}`).toBe(1);
     }
   });
 }
+
+// Android is on sale from Google Play: its card carries the Play badge for the
+// Android app, says what it needs on Download, and how it is bought on Pricing,
+// naming the store without "the" ("from Google Play"): free to download once
+// Google Play sells 3.0 (the mobile pricing stage), a one-time purchase before
+for (const lang of ANDROID ? languages : []) {
+  test(`Android card ${lang.code}`, async ({ page }) => {
+    const card = page.locator('.card[data-platform="android"]');
+    await page.goto(`${prefix(lang)}/download/`);
+    await expect(card.locator(`${PLAY} img`)).toHaveCount(1);
+    await expect(card.locator(".status")).toHaveText(await ui(lang.code, "download.requires.android"));
+    await page.goto(`${prefix(lang)}/pricing/`);
+    await expect(card.locator(`${PLAY} img`)).toHaveCount(1);
+    const free = pricingSplit(platforms, release.storesWith3).free.includes("android");
+    await expect(card.locator(".status")).toHaveText(await ui(lang.code, free ? "pricing.free.googlePlay" : "pricing.oneTime.googlePlay"));
+  });
+}
+
+test("English names Google Play without \"the\"", async ({ page }) => {
+  test.skip(!ANDROID, "Google Play is named once Android is on sale");
+  // The forward an hour away, so the /go/ page stays as the visitor sees it
+  await page.route("/go/7427ad/en/", async (route) => {
+    const response = await route.fetch();
+    return route.fulfill({ response, body: (await response.text()).replace('content="0;', 'content="3600;') });
+  });
+  for (const path of ["/pricing/", "/go/7427ad/en/"]) {
+    await page.goto(path);
+    const text = `${await page.title()}\n${await page.locator("body").innerText()}`;
+    expect(text, path).not.toMatch(/the Google Play/);
+  }
+  await page.goto("/go/7427ad/en/");
+  await expect(page.locator('[data-go="line"]')).toHaveText("Tap below to open Google Play.");
+});

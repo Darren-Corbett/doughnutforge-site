@@ -54,7 +54,7 @@ Android then moves to second place (after iPhone and iPad) by itself. What follo
 
 | Place | Today | When Android is live |
 |---|---|---|
-| Download and pricing cards (`PlatformCards.astro`) | Android card, "Coming soon", no link | Google Play badge (with its two fallbacks); on pricing "One-time purchase from Google Play" (after the string fix in 0.2); on download "Needs Android 10 or later." (owner, see 2.3) |
+| Download and pricing cards (`PlatformCards.astro`) | Android card, "Coming soon", no link | Google Play badge (with its two fallbacks); on pricing "Free to download from Google Play, with one in-app purchase, paid once, to encrypt files, photos and videos" (`pricing.free.googlePlay`; owner, 20 November 2026: Android is free from 3.0.0); on download "Needs Android 10 or later, with Android System WebView 111 or later (updated from Google Play)." (owner, see 2.3; WebView line added 19 November 2026, white paper 9.3) |
 | Store badge rows (`StoreLinks.astro`) | "Coming soon: Android." plus "Availability depends on your country or region." | Only the availability sentence. `download.coming` is then unused; keep it for the next platform (Linux) |
 | Support FAQ "Which devices?" (`faq.which.a`) | "Available for iPhone and iPad, Mac and Windows. Coming soon: Android." | **Breaks**: with nothing coming, `SupportPage.astro` fills `{coming}` with an empty list and prints "Coming soon: ." Needs a version of the answer without the second sentence |
 | Press fact sheet (`PressPage.astro`) | "Coming soon: Android" row | **Same problem**: an empty "Coming soon" row. Hide the row when nothing is coming |
@@ -79,17 +79,17 @@ These are true today and become incomplete. Each gets "Android" added (owner: ju
 | Key | English today | Status |
 |---|---|---|
 | `meta.home.title` | "…offline file encryption for iPhone, iPad, Mac and Windows" (also `og:title`) | Ready |
-| `meta.home.description` | "…for iPhone, iPad, Mac and PC. Encrypt files and text for the people you choose…" | **Blocked**: says text can be shared |
+| `meta.home.description` | "…for iPhone, iPad, Mac and PC. Encrypt files and text for the people you choose…" | Ready (text sharing shipped, owner 19 November 2026) |
 | `home.summary` | "Offline file encryption for iPhone, iPad, Mac and Windows." | Ready |
-| `home.lead`, `features.lead` | "…locks your files and text on your iPhone, iPad or computer and lets you share them…" (`features.lead` adds "However you send them, only they can open them.") | **Blocked**: says text can be shared |
-| `meta.features.description`, `blog.cta.text` | "Encrypt files and text on your own iPhone, iPad or computer, share them…" / "Encrypt files on your own iPhone, iPad or computer and share them…" | **Blocked** (`blog.cta.text` names only files, but is kept with its pair; release it on the owner's word if wanted sooner) |
-| `home.what.text` | "…for Mac, iPhone, iPad and Windows. It locks your files and text on your own device, and you share them…" | **Blocked**: says text can be shared |
+| `home.lead`, `features.lead` | "…locks your files and text on your iPhone, iPad or computer and lets you share them…" (`features.lead` adds "However you send them, only they can open them.") | Ready (text sharing shipped, owner 19 November 2026) |
+| `meta.features.description`, `blog.cta.text` | "Encrypt files and text on your own iPhone, iPad or computer, share them…" / "Encrypt files on your own iPhone, iPad or computer and share them…" | Ready (owner 19 November 2026) |
+| `home.what.text` | "…for Mac, iPhone, iPad and Windows. It locks your files and text on your own device, and you share them…" | Ready (text sharing shipped, owner 19 November 2026) |
 | `press.about.shortText` | "…for Mac, iPhone, iPad and Windows." | Ready |
 | `meta.download.title` | "Download Doughnut Forge for iPhone, iPad, Mac and Windows" | Ready |
 | `pricing.where.text` | "Buying on iPhone and iPad does not include Mac or Windows…" | Ready |
 | `faq.platforms.a` | Lists the three stores; add "Google Play for Android" and say Android is a separate purchase too | Ready |
 
-**Blocked** means: sharing encrypted text through Android's share sheet is not merged yet (`app-answers.md` §5, "still changing"). Until the owner confirms it has shipped, these lines keep their current wording, without Android, even on release day. That leaves them incomplete but true. On the owner's word they get Android added like the rest. No line may say "share it however you like" for Android before then.
+**Owner, 19 November 2026:** text sharing shipped in Android 3.0.0 ("Encrypt text: Encrypt a private message for your contacts and share it however you like.", the approved Play listing), so the lines that were Blocked are Ready and gated to the Android stage like the rest. Earlier note: **Blocked** meant: sharing encrypted text through Android's share sheet is not merged yet (`app-answers.md` §5, "still changing"). Until the owner confirms it has shipped, these lines keep their current wording, without Android, even on release day. That leaves them incomplete but true. On the owner's word they get Android added like the rest. No line may say "share it however you like" for Android before then.
 
 Strings that name iPhone and iPad **on purpose** and stay as they are: `features.ios.*` (iOS-only extras), `technical.unlock.ios.label` and `.text`, `technical.limits.passcode.text` (see below), `press.shots.text` (the screenshots are of the iPhone and iPad app), `home.phones.alt*`, `home.phones.text` and `v2.notes.*` (what was new in v2; Android did not exist then), `v2.notes.backups` (part of the v2 notes).
 
@@ -180,7 +180,7 @@ What that means here:
 
 ### 2.3 `/go/` pages and the platform cards with Android
 
-- **Cards:** Android becomes the second card, with the badge at the bottom like the others. On pricing: "One-time purchase from Google Play" (after the 0.2 fix). On download: **"Needs Android 10 or later."** (owner's yes; new key `download.requires.android` in 30 languages, added to `REQUIRES` in `PlatformCards.astro`; source `app-answers.md` §4, minimum Android 10, API 29). The iPhone and iPad card still has no line (design critique #6); that stays as it is.
+- **Cards:** Android becomes the second card, with the badge at the bottom like the others. On pricing: "Free to download from Google Play, with one in-app purchase, paid once, to encrypt files, photos and videos" (`pricing.free.googlePlay`; owner, 20 November 2026). On download: **"Needs Android 10 or later."** (owner's yes; new key `download.requires.android` in 30 languages, added to `REQUIRES` in `PlatformCards.astro`; source `app-answers.md` §4, minimum Android 10, API 29). The iPhone and iPad card still has no line (design critique #6); that stays as it is.
 - **`/go/7427ad/<lang>/`:** built automatically for all 30 languages. It forwards to `https://play.google.com/store/apps/details?id=com.darrencorbett.doughnutforge.mobile&hl=<lang>` (`storeUrl()` already handles `google-play`). Needs the 0.2 string fix ("Open Google Play", "Tap below to open Google Play."). Google Play has no app that a web link always opens: on Android, Chrome usually hands `play.google.com` links to the Play Store app, so the "come back" state matters as it does on iPhone.
 - **Tests:** `tests/blockers/go-pages.spec.ts` already runs on an Android profile; add Google Play to its store list and to `tests/layout/go-pages.spec.ts` (now 120 pages).
 - **Links check:** `npm run test:links` checks each Apple ID against Apple's lookup. Add the same for Play: the listing URL answers 200 with the package name. Play answers 404 for an unpublished app, so this catches a wrong ID or a too-early switch. Local check only, no CI.
@@ -189,7 +189,7 @@ What that means here:
 
 ## 3. Nothing implies the app is sold in the EU or other excluded countries
 
-`app-answers.md` §2 says the plan is to exclude **the EU, Russia and Belarus**, but the Play country list is not set yet. **Unconfirmed until the owner says so.** The site names no countries, so its wording does not depend on the final list. Apple and Microsoft listings are not sold in the EU either. What was checked:
+`app-answers.md` §2 says the plan is to exclude **the EU, Russia and Belarus**, but the Play country list is not set yet. **Owner decision (16 November 2026):** the site names no countries anywhere, and "Availability depends on your country or region." stays for every store, Android included. So the site's wording does not depend on the final list. Apple and Microsoft listings are not sold in the EU either. What was checked:
 
 - **Store links never name a country.** Apple links have no country code; Microsoft and Play links carry only `hl=<language>`, which sets the language, not the storefront. Each store shows a visitor what is available where they are. A German visitor to `/de/` reaches a Play page that says the app is not available in their country. That is the same as Apple and Microsoft today.
 - **"Availability depends on your country or region."** (`download.availability`) is on download and pricing in every language. Keep it.
@@ -212,6 +212,7 @@ No problem found. Nothing to change for this point.
 | 8 | Folders on Android | Cannot encrypt folders, and cannot open a folder made on Mac or Windows | `app-answers.md` §3 |
 | 9 | Requirements line | Yes: "Needs Android 10 or later." | `app-answers.md` §4, owner |
 | 12 | Android differences to state | The restore FAQ (Android backups) and fingerprint or face unlock where unlock is described (1c). Nothing else for now | `app-answers.md` §5, owner |
+| 6 | Country wording | Name no countries anywhere on the site; "Availability depends on your country or region." for every store, Android included. The Play country list no longer affects the site | Owner, 16 November 2026 |
 
 **Still open (the owner answers later):**
 
@@ -221,10 +222,9 @@ No problem found. Nothing to change for this point.
 | 3 | **SHA-256 of the app signing key**, Play Console → App integrity → App signing → *App signing key certificate* (not the upload key) | Only needed if Android autofill ships; autofill off is unconfirmed | `assetlinks.json`, later |
 | 4 | **Price** | Not in `app-answers.md`. (An earlier draft said USD 3.99, from the app repo; dropped as unsourced.) Any launch price, and until when? | `src/data/prices.ts` (record only; pages show no amounts) |
 | 5 | **Release date** | None | When to merge the release branch and push |
-| 6 | **Excluded countries**, confirmed against the Play Console | Planned: EU, Russia, Belarus (`app-answers.md` §2); not set yet | Section 3 (no site wording depends on it) |
 | 10 | **Android screenshots** for the press kit or features page, or keep iPhone and iPad only? | None exist on the site | Press, Features (optional) |
-| 11 | **Google Play badge files**: the Partner Marketing Hub download (it may need a sign-in), and whether it has SVG | Not in the repo | 2.2 |
-| 13 | **Sharing encrypted text** on Android shipped? | Not merged yet (`app-answers.md` §5, still changing) | Unblocks the lines marked Blocked in 1c |
+| 11 | **Google Play badge files**: the Partner Marketing Hub download (it may need a sign-in), and whether it has SVG | Not in the repo. Deferred until the Android app is submitted to the store (owner, 16 November 2026) | 2.2 |
+| 13 | **Sharing encrypted text** on Android shipped? | Yes, shipped in 3.0.0 (owner, 19 November 2026) | The Blocked lines in 1c are Ready |
 | 14 | **Password autofill** off on Android, confirmed? | Being turned off (`app-answers.md` §5, still changing) | Whether `assetlinks.json` stays out (0.1, 2.1) |
 | 15 | Does Android accept the phone's **PIN in place of fingerprint or face**? | Not in `app-answers.md` | Whether `technical.limits.passcode.text` names Android (1c) |
 | 16 | The Android line on restore: "a new phone starts empty: your recovery words bring back your identity, but not your contacts" | Follows from §5 "No Android backup" | `faq.restore.a` wording (1c) |
@@ -240,7 +240,7 @@ No problem found. Nothing to change for this point.
 5. Tests first (1e, 2.3), then the one-line switch in `stores.ts`, `prices.ts`, the roadmap status.
 6. Checks: `check:commit`, `build:deploy` with no warnings, full `test:layout` (WebKit iPhone and 320px), `test:blockers`, `test:links` (needs the live Play listing), `check:reproducible`, Lighthouse on the home page, three widths on Download, Pricing, Home, Support and a `/go/` page in English and one other language (no right-to-left languages on the site).
 7. Release day: merge to `main`, push with the owner's yes, then check live: the Play badge on `/download/` and `/de/download/`, a `/go/7427ad/en/` page, the press fact sheet and the FAQ (no empty "Coming soon"), and that `apple-app-site-association` still answers 200.
-8. On the owner's word that text sharing has shipped: the Blocked lines in 1c, in all 30 languages, with review. May come after release day.
+8. Done (19 November 2026): the formerly Blocked lines in 1c, in all 30 languages, with review, gated to the Android stage.
 9. Later, its own item: `assetlinks.json` and its guards (2.1), only if Android autofill ships.
 
 Out of scope: the app repo, Play Console, the Medium copies, outreach drafts, a Chrome install prompt, App Links.
