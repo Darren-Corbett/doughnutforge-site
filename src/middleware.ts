@@ -26,7 +26,9 @@
 //
 // 5. A name with a spaced hyphen ending, as Finnish writes "App Store -kaupasta" or
 //    "Android -laitteissa": the line must not break before the ending or inside the
-//    name, so the spaces in it become no-break spaces. The words do not change.
+//    name, so the spaces in it become no-break spaces. The words do not change. A name
+//    and ending too long for a phone ("Password Hashing Competition -kilpailun") may
+//    break inside the name, never before the ending (owner, 27 November 2026).
 //
 // Left alone: the <head> (titles, descriptions, structured data), tags and their
 // attributes (link addresses), scripts, styles and SVG drawings, and web and email addresses,
@@ -52,17 +54,21 @@ const KEEP = new RegExp(
 // ending (5 above). The name follows a lowercase word, a number or a comma, so a
 // capitalised word that starts the sentence ("Kertaostos Microsoft Store …") stays free.
 const NAME_ENDING = /(?<=[\p{Ll}\p{N},;:)] )(?:\p{Lu}[\p{L}\p{N}]* ){0,2}\p{Lu}[\p{L}\p{N}]* -\p{L}+/gu;
-const joinNameEndings = (text: string) => text.replace(NAME_ENDING, (match) => match.replaceAll(" ", "\u00a0"));
+const joinNameEndings = (text: string) =>
+  text.replace(NAME_ENDING, (match) => (widthOf(match) <= PHONE ? match.replaceAll(" ", "\u00a0") : match.replace(/ (?=-)/, "\u00a0")));
 
 // Web and email addresses are left free to break at their dots and slashes
 const LOOKS_LIKE_URL = /[/@]/;
-const SHORT = 30;
+// The most average letters that fit a phone's line: a longer kept word or joined name
+// would run off a 320px screen, so it is left free to break at its hyphen or spaces
+// ("post-kwantumhandtekeningschema"; owner, 27 November 2026)
+const PHONE = 26;
 
 const keepWords = (text: string) =>
   text.replace(/[^\s<>]+/g, (token) =>
     LOOKS_LIKE_URL.test(token)
       ? token
-      : token.replace(KEEP, (word) => (word.length <= SHORT ? `<span class="keep-word">${word}</span>` : word)),
+      : token.replace(KEEP, (word) => (word.length <= PHONE ? `<span class="keep-word">${word}</span>` : word)),
   );
 
 const CJK = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u;
@@ -136,7 +142,7 @@ const measureHeadings = (html: string, lang: string) =>
 const HANGUL = /\p{Script=Hangul}/u;
 const keepKoreanWords = (text: string) =>
   text.replace(/[^\s<>]+/g, (token) =>
-    HANGUL.test(token) && /[^\p{L}\p{N}]/u.test(token) && !token.includes("&") && widthOf(token) <= 26
+    HANGUL.test(token) && /[^\p{L}\p{N}]/u.test(token) && !token.includes("&") && widthOf(token) <= PHONE
       ? `<span class="keep-word">${token}</span>`
       : keepWords(token),
   );
