@@ -1,10 +1,10 @@
-// A white paper table wider than the screen scrolls sideways in its own box; it can then
-// be reached and scrolled by keyboard. A table that fits gets no extra tab stop.
-const tables = document.querySelectorAll(".paper table");
+// A white paper table or diagram wider than the screen scrolls sideways in its own box; it
+// can then be reached and scrolled by keyboard. One that fits gets no extra tab stop.
+const boxes = document.querySelectorAll(".paper table, .paper figure.diagram");
 const markScrolling = () => {
-  for (const table of tables) {
-    if (table.scrollWidth > table.clientWidth) table.tabIndex = 0;
-    else table.removeAttribute("tabindex");
+  for (const box of boxes) {
+    if (box.scrollWidth > box.clientWidth) box.tabIndex = 0;
+    else box.removeAttribute("tabindex");
   }
 };
 markScrolling();
