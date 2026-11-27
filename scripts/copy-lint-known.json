@@ -903,5 +903,10 @@
     "rule": "long",
     "text": "If your contact card from before 3.0 was shared, a large enough quantum computer could one day work out every key of that identity, new ones included, and open what was sent to it.",
     "approved": "Darren, 27 Nov 2026: the pre-3.0 quantum item on Technical details, as written, one sentence (34 words)"
+  },
+  {
+    "rule": "long",
+    "text": "On iPhone, iPad and Android, if you turn on Face ID, Touch ID, fingerprint or face unlock, your password is kept on the device, in the iOS Keychain or encrypted under an Android Keystore key.",
+    "approved": "Darren, 27 Nov 2026: privacy policy section 1, his exact approved wording (legal page, 35 words)"
   }
 ]
