@@ -13,7 +13,7 @@
     "effectiveDate": "生效日期：2026年11月",
     "hero": "<strong>Doughnut Forge 应用在您的设备上运行，无需账户，也不使用服务器。</strong>应用不收集任何内容：它不会收集、传输或存储您的任何数据，开发者也无法访问这些数据，但您选择直接发送的信息除外（见第 3 节）。本网站另在第 6 节中说明。",
     "sec1Title": "1. 数据存储与删除",
-    "sec1Desc": "Doughnut Forge 生成的所有加密密钥、<code class=\"k1\">.vltc2</code> 联系人卡片和 <code class=\"k2\">.vlt2</code> 文件仅存储在您的本地设备上。除非您自行导出并分享文件，否则任何信息都不会离开您的设备。卸载应用会删除软件本身，但不会删除您保存在设备其他位置的文件，也不会删除保存在系统凭据管理器（如 macOS 钥匙串或 Windows 凭据管理器）中的密钥。您可以手动删除这些内容。",
+    "sec1Desc": "Doughnut Forge 生成的所有加密密钥、<code class=\"k1\">.vltc2</code> 联系人卡片和 <code class=\"k2\">.vlt2</code> 文件仅存储在您的本地设备上。除非您自行导出并分享文件，否则任何信息都不会离开您的设备。在 iPhone、iPad 和 Android 上，如果您开启 Face ID、Touch ID、指纹解锁或人脸解锁，您的密码会保存在设备上：存放在 iOS 钥匙串中，或使用 Android Keystore 密钥加密。在 Mac 和 Windows 上，您的身份仅存储在应用自身的设置文件中，并使用由您的密码生成的密钥加密。它绝不会被放入钥匙串或凭据管理器。卸载应用会删除软件本身，但不会删除您保存在设备其他位置的文件。您可以手动删除这些内容。",
     "sec2Title": "2. 应用中的分析与遥测",
     "sec2Desc": "Doughnut Forge 应用不包含任何跟踪脚本、分析引擎或崩溃报告工具。如果您从 Apple App Store、Microsoft Store 或 Google Play 下载本应用，Apple、Microsoft 或 Google 可能会向开发者提供汇总统计数据，例如下载次数和崩溃统计。这些报告不包含可识别个人身份的信息。您可以在设备设置中控制诊断数据的共享。",
     "sec2Purchase": "如果您进行应用内购买，Apple 或 Google 会根据其自身的隐私政策保留该购买记录。开发者不会收到您的文件、密钥或联系人。",
