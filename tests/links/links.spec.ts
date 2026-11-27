@@ -127,7 +127,7 @@ test("Microsoft Store links open the app's page", async ({ request }) => {
 // PLAY_PUBLISHED to true (docs/launch/JOINT-LAUNCH.md).
 const PLAY = "https://play.google.com/";
 const PLAY_PACKAGE = "com.darrencorbett.doughnutforge.mobile";
-const PLAY_PUBLISHED = false;
+const PLAY_PUBLISHED = true;
 test("Google Play links open the app's listing", async ({ request }) => {
   const urls = new Set<string>();
   for (const file of files) for (const ref of attrs(readFileSync(file, "utf8")).map(decode)) if (ref.startsWith(PLAY)) urls.add(ref);
