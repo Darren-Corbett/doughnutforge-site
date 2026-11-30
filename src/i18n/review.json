@@ -389,6 +389,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Blocking findings fixed and re-checked: no-break space before the colon in v31.messages and v31.unlocked. Report: ~/forge-work/roadmap-1130/review-A.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -798,6 +804,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -1126,6 +1138,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -1504,6 +1522,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -1899,6 +1923,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-B.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -2246,6 +2276,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-B.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -2600,6 +2636,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Blocking findings fixed and re-checked: v4.split reworded (Del read as Share). Report: ~/forge-work/roadmap-1130/review-A.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -3030,6 +3072,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -3390,6 +3438,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-B.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -3778,6 +3832,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-B.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -4217,6 +4277,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -4638,6 +4704,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -5078,6 +5150,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-B.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -5496,6 +5574,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Blocking findings fixed and re-checked: v32.messages and v32.files: \"в тайне\" instead of \"личным\". Report: ~/forge-work/roadmap-1130/review-B.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -5903,6 +5987,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -6308,6 +6398,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Blocking findings fixed and re-checked: v32.messages and v32.files: \"в таємниці\" instead of \"особистим\". Report: ~/forge-work/roadmap-1130/review-B.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -6673,6 +6769,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -7056,6 +7158,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-B.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -7475,6 +7583,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-B.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -7838,6 +7952,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -8208,6 +8328,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-B.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -8598,6 +8724,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-B.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -9017,6 +9149,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -9388,6 +9526,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -9771,6 +9915,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -10148,6 +10298,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-B.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -10517,6 +10673,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Blocking findings fixed and re-checked: v32.text and v32.keys: คีย์ for keys. Report: ~/forge-work/roadmap-1130/review-B.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   },
@@ -10927,6 +11089,12 @@
         "severity": "note",
         "issue": "23 November 2026: the [PENDING-BUTTON] marker removed; the app's purchase-screen words and the store product name quoted word for word from purchase-screen-words.md, the Buy button whole with … for the price. Reviewed by an independent subagent, sender check run: no blocking findings. Back-translations in ~/Desktop/review/launch-site/v3-held/work/roadmap-v31/review-buttons.md.",
         "backTranslation": "In the app, tap Encrypt file, then “Buy for …”."
+      },
+      {
+        "key": "roadmap.v31.*, roadmap.v32.*, roadmap.v4.split, roadmap.v4.both (14:40 roadmap, 30 Nov)",
+        "severity": "note",
+        "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-B.md.",
+        "backTranslation": "Pieces, and keys that keep changing."
       }
     ]
   }

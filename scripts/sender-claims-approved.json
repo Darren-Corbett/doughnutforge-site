@@ -1,0 +1,185 @@
+{
+  "approved": "Darren, 30 Nov 14:40, fixed wording: the roadmap's contact lines, exactly as listed, in each language as the site shows them. \"Verify a contact\", \"verified contact\", \"really them\" and \"who sent them\" are allowed here only (verifying confirms a contact with a short code). A sender is still never called verified anywhere else.",
+  "keys": [
+    "roadmap.v31.verify",
+    "roadmap.v32.keys",
+    "roadmap.v32.proof",
+    "roadmap.v32.forget"
+  ],
+  "lines": {
+    "en": [
+      "Verify a contact once with a short code you pass on yourself, and know it is really them.",
+      "Messages to a verified contact use keys that keep changing, so someone who records them still cannot read them if your identity keys are taken later.",
+      "In one-to-one conversations with a verified contact, messages prove to the two of you who sent them, and to no one else.",
+      "Have your device forget messages with a verified contact after a time you choose."
+    ],
+    "cs": [
+      "Ověřte kontakt jednou pomocí krátkého kódu, který předáte sami, a budete vědět, že jde opravdu o tuto osobu.",
+      "Zprávy ověřenému kontaktu používají klíče, které se neustále mění, takže je ten, kdo je zaznamená, stejně nepřečte, ani když se později někdo zmocní vašich klíčů identity.",
+      "V rozhovorech jeden na jednoho s ověřeným kontaktem zprávy dokazují vám dvěma, kdo je poslal, a nikomu jinému.",
+      "Nechte zařízení zapomenout zprávy s ověřeným kontaktem po době, kterou si zvolíte."
+    ],
+    "da": [
+      "Verificer en kontakt én gang med en kort kode, som du selv giver videre, og vid, at det virkelig er vedkommende.",
+      "Beskeder til en verificeret kontakt bruger nøgler, der hele tiden skifter, så en, der optager dem, stadig ikke kan læse dem, hvis dine identitetsnøgler senere bliver taget.",
+      "I samtaler mellem to med en verificeret kontakt beviser beskederne over for jer to, hvem der sendte dem, og over for ingen andre.",
+      "Lad din enhed glemme beskeder med en verificeret kontakt efter et tidsrum, du selv vælger."
+    ],
+    "de": [
+      "Verifizieren Sie einen Kontakt einmal mit einem kurzen Code, den Sie selbst weitergeben, und Sie wissen, dass es wirklich diese Person ist.",
+      "Nachrichten an einen verifizierten Kontakt verwenden Schlüssel, die sich ständig ändern, sodass jemand, der sie aufzeichnet, sie auch dann nicht lesen kann, wenn Ihre Identitätsschlüssel später in fremde Hände geraten.",
+      "In Gesprächen zu zweit mit einem verifizierten Kontakt beweisen Nachrichten Ihnen beiden, wer sie gesendet hat, und sonst niemandem.",
+      "Lassen Sie Ihr Gerät Nachrichten mit einem verifizierten Kontakt nach einer von Ihnen gewählten Zeit vergessen."
+    ],
+    "el": [
+      "Επαληθεύστε μια επαφή μία φορά με έναν σύντομο κωδικό που δίνετε εσείς οι ίδιοι, και να είστε σίγουροι ότι είναι πράγματι αυτό το άτομο.",
+      "Τα μηνύματα προς μια επαληθευμένη επαφή χρησιμοποιούν κλειδιά που αλλάζουν συνεχώς, οπότε όποιος τα καταγράφει εξακολουθεί να μην μπορεί να τα διαβάσει, ακόμη κι αν αργότερα κάποιος πάρει τα κλειδιά της ταυτότητάς σας.",
+      "Στις συνομιλίες ένας προς έναν με μια επαληθευμένη επαφή, τα μηνύματα αποδεικνύουν σε εσάς τους δύο ποιος τα έστειλε, και σε κανέναν άλλο.",
+      "Αφήστε τη συσκευή σας να ξεχνά τα μηνύματα με μια επαληθευμένη επαφή μετά από χρόνο που επιλέγετε."
+    ],
+    "es": [
+      "Verifica un contacto una vez con un código corto que le haces llegar por tu cuenta, y ten la certeza de que es realmente esa persona.",
+      "Los mensajes a un contacto verificado usan claves que cambian constantemente, así que quien los registre seguirá sin poder leerlos aunque más adelante alguien se haga con tus claves de identidad.",
+      "En las conversaciones uno a uno con un contacto verificado, los mensajes os demuestran a los dos quién los envió, y a nadie más.",
+      "Haz que tu dispositivo olvide los mensajes con un contacto verificado pasado el tiempo que elijas."
+    ],
+    "es-MX": [
+      "Verifica un contacto una vez con un código corto que le haces llegar por tu cuenta, y ten la certeza de que es realmente esa persona.",
+      "Los mensajes a un contacto verificado usan claves que cambian constantemente, así que quien los registre seguirá sin poder leerlos aunque más adelante alguien se haga con tus claves de identidad.",
+      "En las conversaciones uno a uno con un contacto verificado, los mensajes les demuestran a ustedes dos quién los envió, y a nadie más.",
+      "Haz que tu dispositivo olvide los mensajes con un contacto verificado después del tiempo que elijas."
+    ],
+    "fi": [
+      "Varmenna yhteystieto kerran lyhyellä koodilla, jonka välität itse, ja tiedät, että kyse on todella hänestä.",
+      "Viestit varmennetulle yhteystiedolle käyttävät jatkuvasti vaihtuvia avaimia, joten joku, joka tallentaa ne, ei silti pysty lukemaan niitä, vaikka henkilöllisyytesi avaimet vietäisiin myöhemmin.",
+      "Kahdenkeskisissä keskusteluissa varmennetun yhteystiedon kanssa viestit todistavat teille kahdelle, kuka ne lähetti, eikä kenellekään muulle.",
+      "Anna laitteesi unohtaa viestit varmennetun yhteystiedon kanssa valitsemasi ajan kuluttua."
+    ],
+    "fr": [
+      "Vérifiez un contact une fois avec un code court que vous transmettez vous-même, et ayez la certitude qu’il s’agit bien de cette personne.",
+      "Les messages envoyés à un contact vérifié utilisent des clés qui changent sans cesse, si bien qu’une personne qui les enregistre ne peut toujours pas les lire si vos clés d’identité sont dérobées plus tard.",
+      "Dans les conversations en tête-à-tête avec un contact vérifié, les messages prouvent à vous deux qui les a envoyés, et à personne d’autre.",
+      "Faites oublier à votre appareil les messages échangés avec un contact vérifié après un délai que vous choisissez."
+    ],
+    "hi": [
+      "किसी संपर्क को एक बार एक छोटे कोड से सत्यापित करें, जिसे आप खुद आगे देते हैं, और जानें कि वह सच में वही व्यक्ति है।",
+      "सत्यापित संपर्क को भेजे गए संदेश लगातार बदलती कुंजियों का उपयोग करते हैं, इसलिए उन्हें रिकॉर्ड करने वाला व्यक्ति तब भी उन्हें नहीं पढ़ सकता, अगर बाद में आपकी पहचान कुंजियाँ ले ली जाएँ।",
+      "सत्यापित संपर्क के साथ दो लोगों के बीच की बातचीत में, संदेश आप दोनों को साबित करते हैं कि उन्हें किसने भेजा, और किसी और को नहीं।",
+      "अपने डिवाइस को आपके चुने हुए समय के बाद सत्यापित संपर्क के साथ के संदेश भूलने दें।"
+    ],
+    "hu": [
+      "Ellenőrizz egy kapcsolatot egyszer egy rövid kóddal, amelyet te magad adsz át, és biztos lehetsz benne, hogy tényleg ő az.",
+      "Az ellenőrzött kapcsolatnak küldött üzenetek folyamatosan változó kulcsokat használnak, így aki rögzíti őket, akkor sem tudja elolvasni, ha az identitáskulcsaidat később megszerzik.",
+      "Egy ellenőrzött kapcsolattal folytatott kétszemélyes beszélgetésekben az üzenetek kettőtöknek bizonyítják, ki küldte őket, és senki másnak.",
+      "Hagyd, hogy az eszközöd az általad választott idő után elfelejtse az ellenőrzött kapcsolattal váltott üzeneteket."
+    ],
+    "id": [
+      "Verifikasi kontak sekali dengan kode pendek yang Anda sampaikan sendiri, dan ketahuilah bahwa itu benar-benar orangnya.",
+      "Pesan ke kontak terverifikasi menggunakan kunci yang terus berganti, sehingga orang yang merekamnya tetap tidak dapat membacanya jika kunci identitas Anda diambil di kemudian hari.",
+      "Dalam percakapan empat mata dengan kontak terverifikasi, pesan membuktikan kepada Anda berdua siapa pengirimnya, dan tidak kepada orang lain.",
+      "Biarkan perangkat Anda melupakan pesan dengan kontak terverifikasi setelah waktu yang Anda pilih."
+    ],
+    "it": [
+      "Verifica un contatto una volta con un breve codice che comunichi tu, e avrai la certezza che sia davvero quella persona.",
+      "I messaggi a un contatto verificato usano chiavi che cambiano di continuo, così chi li registra non può comunque leggerli se in seguito le tue chiavi di identità vengono sottratte.",
+      "Nelle conversazioni a due con un contatto verificato, i messaggi dimostrano a voi due chi li ha inviati, e a nessun altro.",
+      "Fai dimenticare al tuo dispositivo i messaggi con un contatto verificato dopo un tempo che scegli tu."
+    ],
+    "ja": [
+      "自分で伝える短いコードで連絡先を一度検証すれば、本当にその人だとわかります。",
+      "検証済みの連絡先へのメッセージは、変わり続ける鍵を使います。そのため、メッセージを記録した人は、後であなたのアイデンティティの鍵が奪われても、読むことができません。",
+      "検証済みの連絡先との1対1の会話では、メッセージが誰から送られたかを、あなたたち2人にだけ証明します。ほかの誰にも証明しません。",
+      "検証済みの連絡先とのメッセージを、選んだ時間が過ぎたらデバイスに忘れさせることができます。"
+    ],
+    "ko": [
+      "직접 전달하는 짧은 코드로 연락처를 한 번 인증하고, 정말 그 사람인지 확인하세요.",
+      "인증된 연락처에게 보내는 메시지는 계속 바뀌는 키를 사용하므로, 메시지를 기록해 둔 사람은 나중에 본인의 신원 키가 탈취되더라도 메시지를 읽을 수 없습니다.",
+      "인증된 연락처와의 1:1 대화에서는 메시지가 누가 보냈는지를 두 사람에게만 증명하며, 다른 누구에게도 증명하지 않습니다.",
+      "인증된 연락처와 주고받은 메시지를 선택한 시간이 지나면 기기에서 잊도록 하세요."
+    ],
+    "ms": [
+      "Sahkan kenalan sekali dengan kod pendek yang anda sampaikan sendiri, dan ketahui bahawa itu benar-benar orangnya.",
+      "Mesej kepada kenalan yang disahkan menggunakan kunci yang sentiasa berubah, jadi sesiapa yang merakamnya tetap tidak dapat membacanya jika kunci identiti anda diambil kemudian.",
+      "Dalam perbualan empat mata dengan kenalan yang disahkan, mesej membuktikan kepada anda berdua siapa yang menghantarnya, dan tidak kepada orang lain.",
+      "Biarkan peranti anda melupakan mesej dengan kenalan yang disahkan selepas tempoh yang anda pilih."
+    ],
+    "nl": [
+      "Verifieer een contact één keer met een korte code die u zelf doorgeeft, en weet dat het echt die persoon is.",
+      "Berichten aan een geverifieerd contact gebruiken sleutels die steeds veranderen, zodat iemand die ze vastlegt ze nog steeds niet kan lezen als uw identiteitssleutels later in verkeerde handen vallen.",
+      "In één-op-ééngesprekken met een geverifieerd contact bewijzen berichten aan u beiden wie ze heeft verstuurd, en aan niemand anders.",
+      "Laat uw apparaat berichten met een geverifieerd contact vergeten na een tijd die u kiest."
+    ],
+    "no": [
+      "Verifiser en kontakt én gang med en kort kode du gir videre selv, og vit at det virkelig er vedkommende.",
+      "Meldinger til en verifisert kontakt bruker nøkler som stadig endres, så den som tar opp meldingene, fortsatt ikke kan lese dem hvis identitetsnøklene dine blir tatt senere.",
+      "I samtaler på tomannshånd med en verifisert kontakt beviser meldingene for dere to hvem som sendte dem, og for ingen andre.",
+      "La enheten din glemme meldinger med en verifisert kontakt etter en tid du velger."
+    ],
+    "pl": [
+      "Zweryfikuj kontakt raz, za pomocą krótkiego kodu, który przekazujesz samodzielnie, i miej pewność, że to naprawdę ta osoba.",
+      "Wiadomości do zweryfikowanego kontaktu używają kluczy, które ciągle się zmieniają, więc ktoś, kto je zapisuje, nadal ich nie przeczyta, nawet jeśli później ktoś przejmie Twoje klucze tożsamości.",
+      "W rozmowach jeden na jeden ze zweryfikowanym kontaktem wiadomości udowadniają Wam dwojgu, kto je wysłał, i nikomu innemu.",
+      "Pozwól, by urządzenie zapomniało wiadomości ze zweryfikowanym kontaktem po wybranym przez Ciebie czasie."
+    ],
+    "pt-BR": [
+      "Verifique um contato uma vez com um código curto que você repassa por conta própria, e tenha certeza de que é realmente essa pessoa.",
+      "Mensagens para um contato verificado usam chaves que mudam o tempo todo, então quem as gravar continua sem conseguir lê-las se suas chaves de identidade caírem em outras mãos mais tarde.",
+      "Em conversas individuais com um contato verificado, as mensagens provam a vocês dois quem as enviou, e a mais ninguém.",
+      "Faça seu dispositivo esquecer as mensagens com um contato verificado depois de um tempo que você escolher."
+    ],
+    "ro": [
+      "Verifică o dată un contact cu un cod scurt pe care îl transmiți chiar tu și vei ști că este într-adevăr persoana respectivă.",
+      "Mesajele către un contact verificat folosesc chei care se schimbă mereu, astfel încât cineva care le înregistrează tot nu le poate citi dacă mai târziu îți sunt luate cheile de identitate.",
+      "În conversațiile unu la unu cu un contact verificat, mesajele vă dovedesc vouă celor doi cine le-a trimis, și nimănui altcuiva.",
+      "Lasă dispozitivul să uite mesajele cu un contact verificat după un timp pe care îl alegi."
+    ],
+    "ru": [
+      "Проверьте контакт один раз с помощью короткого кода, который вы передаёте сами, и знайте, что это действительно этот человек.",
+      "Сообщения проверенному контакту используют ключи, которые постоянно меняются, поэтому тот, кто их записывает, всё равно не сможет их прочитать, даже если ключи вашей личности позже будут похищены.",
+      "В разговорах один на один с проверенным контактом сообщения доказывают вам двоим, кто их отправил, и никому больше.",
+      "Пусть ваше устройство забывает сообщения с проверенным контактом через выбранное вами время."
+    ],
+    "sv": [
+      "Verifiera en kontakt en gång med en kort kod som du själv skickar vidare, och vet att det verkligen är den personen.",
+      "Meddelanden till en verifierad kontakt använder nycklar som hela tiden byts, så den som sparar undan dem ändå inte kan läsa dem om dina identitetsnycklar tas senare.",
+      "I samtal mellan två med en verifierad kontakt bevisar meddelandena för er två vem som skickade dem, och för ingen annan.",
+      "Låt din enhet glömma meddelanden med en verifierad kontakt efter en tid du väljer."
+    ],
+    "th": [
+      "ยืนยันตัวตนของผู้ติดต่อเพียงครั้งเดียวด้วยรหัสสั้นๆ ที่คุณส่งให้เอง แล้วมั่นใจได้ว่าเป็นคนนั้นจริงๆ",
+      "ข้อความถึงผู้ติดต่อที่ยืนยันตัวตนแล้วใช้คีย์ที่เปลี่ยนอยู่เสมอ ดังนั้นคนที่บันทึกข้อความไว้ก็ยังอ่านไม่ได้ แม้ภายหลังคีย์ข้อมูลประจำตัวของคุณจะถูกนำไป",
+      "ในการสนทนาแบบตัวต่อตัวกับผู้ติดต่อที่ยืนยันตัวตนแล้ว ข้อความจะพิสูจน์ให้คุณทั้งสองรู้ว่าใครเป็นผู้ส่ง และไม่พิสูจน์ให้ใครอื่น",
+      "ให้อุปกรณ์ของคุณลืมข้อความกับผู้ติดต่อที่ยืนยันตัวตนแล้วหลังจากเวลาที่คุณเลือก"
+    ],
+    "tr": [
+      "Bir kişiyi, kendiniz ilettiğiniz kısa bir kodla bir kez doğrulayın ve gerçekten o kişi olduğunu bilin.",
+      "Doğrulanmış bir kişiye giden mesajlar sürekli değişen anahtarlar kullanır; böylece onları kaydeden biri, kimlik anahtarlarınız daha sonra ele geçirilse bile yine de okuyamaz.",
+      "Doğrulanmış bir kişiyle bire bir konuşmalarda mesajlar, onları kimin gönderdiğini ikinize kanıtlar, başka kimseye değil.",
+      "Cihazınızın, doğrulanmış bir kişiyle olan mesajları seçtiğiniz bir sürenin ardından unutmasını sağlayın."
+    ],
+    "uk": [
+      "Перевірте контакт один раз за допомогою короткого коду, який ви передаєте самі, і знайте, що це справді ця людина.",
+      "Повідомлення перевіреному контакту використовують ключі, що постійно змінюються, тож той, хто їх записує, однаково не зможе їх прочитати, навіть якщо ключі вашої особистості згодом викрадуть.",
+      "У розмовах віч-на-віч із перевіреним контактом повідомлення доводять вам двом, хто їх надіслав, і нікому більше.",
+      "Нехай ваш пристрій забуває повідомлення з перевіреним контактом через обраний вами час."
+    ],
+    "vi": [
+      "Xác minh một liên hệ một lần bằng một mã ngắn do chính bạn chuyển cho họ, và biết chắc đó thật sự là họ.",
+      "Tin nhắn gửi đến một liên hệ đã xác minh dùng các khóa liên tục thay đổi, nên người ghi lại chúng vẫn không thể đọc được nếu sau này khóa danh tính của bạn bị lấy mất.",
+      "Trong các cuộc trò chuyện một-một với một liên hệ đã xác minh, tin nhắn chứng minh cho hai bạn biết ai đã gửi, và không cho ai khác.",
+      "Để thiết bị của bạn quên các tin nhắn với một liên hệ đã xác minh sau khoảng thời gian bạn chọn."
+    ],
+    "zh-CN": [
+      "用您自己传递的简短代码验证一次联系人，就能确认对方确实是本人。",
+      "发给已验证联系人的消息使用不断变化的密钥，因此即使您的身份密钥日后被盗，记录下这些消息的人仍然无法读取。",
+      "在与已验证联系人的一对一对话中，消息会向你们两人证明是谁发送的，而不会向其他任何人证明。",
+      "让您的设备在您选择的时间过后忘记与已验证联系人之间的消息。"
+    ],
+    "zh-TW": [
+      "用您自己傳遞的簡短代碼驗證一次聯絡人，就能確認對方確實是本人。",
+      "傳給已驗證聯絡人的訊息使用不斷變換的金鑰，因此即使您的身分金鑰日後遭竊，記錄下這些訊息的人仍然無法讀取。",
+      "在與已驗證聯絡人的一對一對話中，訊息會向你們兩人證明是誰傳送的，而不會向其他任何人證明。",
+      "讓您的裝置在您選擇的時間過後忘記與已驗證聯絡人之間的訊息。"
+    ]
+  }
+}

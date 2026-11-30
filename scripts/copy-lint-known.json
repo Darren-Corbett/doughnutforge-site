@@ -908,5 +908,10 @@
     "rule": "long",
     "text": "On iPhone, iPad and Android, if you turn on Face ID, Touch ID, fingerprint or face unlock, your password is kept on the device, in the iOS Keychain or encrypted under an Android Keystore key.",
     "approved": "Darren, 27 Nov 2026: privacy policy section 1, his exact approved wording (legal page, 35 words)"
+  },
+  {
+    "rule": "long",
+    "text": "Messages to a verified contact use keys that keep changing, so someone who records them still cannot read them if your identity keys are taken later.",
+    "approved": "Darren, 30 Nov 14:40, fixed wording"
   }
 ]
