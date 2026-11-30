@@ -28,6 +28,15 @@ Where the site work stands, and what comes next. Read this at the start of every
 
 ---
 
+## Roadmap of 30 November (owner's final lines of 14:40)
+
+- On `release/launch` (`3947251` tests, `a3ac7d1` change), pushed; main not re-merged (waits for the owner's yes on the English page).
+- 3.1 next (four new languages, private messages, verify a contact, a second lock), 3.2 then (pieces and keys that keep changing; the old 3.4 is folded in), later 3.3 (security review, `#security-review` anchor kept), 4.0 (terminal tool, with split and rebuild) and 4.1 (groups).
+- English is the owner's fixed wording. 28 translations reviewed by two independent subagents; reports in `~/forge-work/roadmap-1130/`.
+- High-risk files touched with the owner's yes (30 Nov 14:40): `scripts/check-sender-claims.mjs` sets aside exactly the four contact lines listed per language in `scripts/sender-claims-approved.json`; `scripts/copy-lint-known.json` approves the 26-word changing-keys line.
+
+---
+
 ## Release-day dry run and the 26 November roadmap (26 November 2026)
 
 - **Plan (owner, 26 Nov):** all four stores are released together once approved. The site is one final commit on main with every store on 3.0, Android on sale, and the white paper and new roadmap published, fully checked and not pushed; the owner pushes it once every store page shows 3.0. The checklist, with the store-by-store fallback, is `~/Desktop/review/launch-site/RELEASE-DAY.md`.
