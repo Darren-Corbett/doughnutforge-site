@@ -5,7 +5,10 @@
 // since 3.0 files end in .vlt2 too.
 import { expect, test } from "@playwright/test";
 import languageData from "../../src/i18n/languages.json" with { type: "json" };
+import { readFileSync } from "node:fs";
 import { gated } from "../../src/i18n/gated";
+// The sender check's approved lines (scripts/sender-claims-approved.json), read when the tests run
+const senderApproved: { keys: string[]; lines: Record<string, string[]> } = JSON.parse(readFileSync(new URL("../../scripts/sender-claims-approved.json", import.meta.url), "utf8"));
 
 const codes = languageData.languages.map((l) => l.code);
 const strings = async (code: string): Promise<Record<string, string>> => (await import(`../../src/i18n/ui/${code}.ts`)).default;
@@ -66,24 +69,64 @@ test("the four reworded roadmap headings", async () => {
   expect(ms["roadmap.later"]).toBe("Pada masa hadapan");
 });
 
-// The roadmap of 25 November 2026: summary lines and the new points, in every language
-const ROADMAP_NEW = ["roadmap.v31.text", "roadmap.v31.unlocked", "roadmap.v32.text", "roadmap.v32.fixes", "roadmap.v32.paper", "roadmap.v33.text", "roadmap.v33.make", "roadmap.v33.encrypt", "roadmap.v33.only", "roadmap.v4.text", "roadmap.v4.identity", "roadmap.v4.both", "roadmap.v4.free"];
+// The roadmap of 30 November 2026 (owner, final lines of 14:40): 3.1 next (four languages,
+// private messages, extra protection for the people you trust), 3.2 then (pieces and keys that keep changing; it takes in the old 3.4), and later the security
+// review as 3.3, the terminal tool as 4.0 and groups as 4.1
+const ROADMAP_TITLES = {
+  "roadmap.v31.title": "Doughnut Forge 3.1",
+  "roadmap.v32.title": "Doughnut Forge 3.2",
+  "roadmap.v33.title": "Doughnut Forge 3.3",
+  "roadmap.v4.title": "Doughnut Forge 4.0",
+  "roadmap.v41.title": "Doughnut Forge 4.1",
+};
+const ROADMAP_LINES = {
+  "roadmap.v31.text": "Four new languages, private messages, and extra protection for the people you trust.",
+  "roadmap.v31.rtl": "Arabic, Hebrew, Persian and Urdu on iPhone, iPad and Android, laid out right to left.",
+  "roadmap.v31.messages": "Private messages: write a message, add photos, videos or files, and send it as a small file. Only you and the people you choose can open it.",
+  "roadmap.v31.unlocked": "A message is never saved unlocked: it shows on screen only while it is open.",
+  "roadmap.v31.verify": "Verify a contact once with a short code you pass on yourself, and know it is really them.",
+  "roadmap.v31.layer": "Everything you send them then gets a second lock, automatically, with nothing to manage. It is set up through the app's existing encryption.",
+  "roadmap.v32.text": "Pieces, and keys that keep changing.",
+  "roadmap.v32.messages": "If you choose, send a message as three pieces by different routes. As long as they travel separately, it stays private even if encryption is one day broken.",
+  "roadmap.v32.files": "Split a file into three pieces to keep on different devices. As long as they are kept apart, it stays private in the same way.",
+  "roadmap.v32.keys": "Messages to a verified contact use keys that keep changing, so someone who records them still cannot read them if your identity keys are taken later.",
+  "roadmap.v32.proof": "In one-to-one conversations with a verified contact, messages prove to the two of you who sent them, and to no one else.",
+  "roadmap.v32.forget": "Have your device forget messages with a verified contact after a time you choose.",
+  "roadmap.v33.text": "A release about strength, not new features.",
+  "roadmap.v33.review": "A full security review of the whole app, from the encryption itself to how files arrive, open and are saved, approached the way an attacker would.",
+  "roadmap.v33.fixes": "The fixes it leads to.",
+  "roadmap.v33.paper": "The white paper updated to describe what changed.",
+  "roadmap.v4.text": "For people who work in a terminal.",
+  "roadmap.v4.cli": "Doughnut CLI, a command-line tool for Linux and Mac, using the same encryption and file format.",
+  "roadmap.v4.identity": "Create your identity in the terminal, or restore it from your recovery words.",
+  "roadmap.v4.split": "Split and rebuild your own files in the terminal.",
+  "roadmap.v4.both": "Files and text encrypted in the app open with the tool, and the other way round.",
+  "roadmap.v4.free": "Free to use.",
+  "roadmap.v41.text": "Groups.",
+  "roadmap.v41.make": "Make a group from your contacts and share it with the people in it.",
+  "roadmap.v41.encrypt": "Encrypt a file or message for the whole group at once, or for a group and other contacts together.",
+  "roadmap.v41.only": "Only the people in the group can open what is sent to it.",
+};
+test("the roadmap of 30 November: the owner's English lines", async () => {
+  const en = await strings("en");
+  for (const [key, text] of Object.entries(ROADMAP_LINES)) expect(en[key], key).toBe(text);
+});
 for (const code of codes) {
-  test(`${code}: the roadmap's new lines are there`, async () => {
+  test(`${code}: the roadmap of 30 November is there, with no 3.4 and Doughnut CLI by name`, async () => {
     const s = await strings(code);
-    for (const key of ROADMAP_NEW) expect(s[key]?.trim(), key).toBeTruthy();
-    expect(s["roadmap.v33.title"]).toBe("Doughnut Forge 3.3");
+    for (const key of Object.keys(ROADMAP_LINES)) expect(s[key]?.trim(), key).toBeTruthy();
+    for (const [key, title] of Object.entries(ROADMAP_TITLES)) expect(s[key], key).toBe(title);
+    expect(Object.keys(s).filter((key) => key.startsWith("roadmap.v34.")), "3.4 is part of 3.1").toEqual([]);
+    expect(s["roadmap.v4.cli"]).toContain("Doughnut CLI");
   });
 }
 
-// The roadmap of 26 November 2026: 3.4 in every language, and "Doughnut CLI" is a name, never translated
-const ROADMAP_34 = ["roadmap.v34.text", "roadmap.v34.split", "roadmap.v34.threshold", "roadmap.v34.setup"];
+// The sender check sets aside exactly the approved contact lines, in each
+// language as the site shows them (owner, 30 November 2026)
 for (const code of codes) {
-  test(`${code}: the roadmap has 3.4, and Doughnut CLI by name`, async () => {
+  test(`${code}: the sender check's approved lines are this language's roadmap lines`, async () => {
     const s = await strings(code);
-    for (const key of ROADMAP_34) expect(s[key]?.trim(), key).toBeTruthy();
-    expect(s["roadmap.v34.title"]).toBe("Doughnut Forge 3.4");
-    expect(s["roadmap.v4.cli"]).toContain("Doughnut CLI");
+    expect(senderApproved.lines[code as keyof typeof senderApproved.lines] ?? senderApproved.lines.en).toEqual(senderApproved.keys.map((key) => s[key]));
   });
 }
 
@@ -100,7 +143,6 @@ for (const code of codes) {
 // The white paper is a translated page: every language has its own, with hreflang (owner, 26 November 2026)
 test("the white paper is one of the translated pages", async () => {
   // Read as text: the module imports JSON the test runner cannot load (check-hreflang checks the built pages)
-  const { readFileSync } = await import("node:fs");
   const list = readFileSync("src/i18n/alternates.ts", "utf8").match(/export const translatedPages = \[([\s\S]*?)\];/)![1]!;
   expect(list).toContain('"security/white-paper/"');
 });
@@ -124,7 +166,6 @@ test("en: every security report gets a reply, with no promised time", async () =
   expect(line).not.toMatch(/within \d+ days/);
 });
 test("ru and hi: the app's word for account, everywhere", async () => {
-  const { readFileSync } = await import("node:fs");
   for (const file of ["src/i18n/ui/ru.ts", "src/i18n/before/ru.json"]) {
     const text = readFileSync(file, "utf8");
     expect(text, file).not.toMatch(/аккаунт|учётн/i);
@@ -132,7 +173,6 @@ test("ru and hi: the app's word for account, everywhere", async () => {
   for (const file of ["src/i18n/ui/hi.ts", "src/i18n/before/hi.json", "src/content/legal/privacy/hi.json"]) expect(readFileSync(file, "utf8"), file).not.toContain("अकाउंट");
 });
 test("ja: ビデオ, never 動画", async () => {
-  const { readFileSync } = await import("node:fs");
   for (const file of ["src/i18n/ui/ja.ts", "src/i18n/before/ja.json", "src/content/legal/privacy/ja.json"]) expect(readFileSync(file, "utf8"), file).not.toContain("動画");
 });
 

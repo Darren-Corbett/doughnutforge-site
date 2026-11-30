@@ -105,3 +105,13 @@ test("--strict fails on a finding, but not on one approved in the known list", a
   expect(result.code, result.output).toBe(0);
   expect(result.output).toContain("1 approved");
 });
+
+// The roadmap's 3.2 line on changing keys is the owner's fixed wording (Darren, 30 Nov
+// 14:40): its 26 words are approved as they are; any other long sentence still fails
+test("--strict passes the owner's fixed roadmap line as written, and nothing else like it", async () => {
+  const fixed = "Messages to a verified contact use keys that keep changing, so someone who records them still cannot read them if your identity keys are taken later.";
+  const result = await check({ "roadmap/index.html": page("en-GB", `<ul><li>${fixed}</li></ul>`) }, "--strict");
+  expect(result.code, result.output).toBe(0);
+  const other = "<p>Messages to a contact use keys that keep changing, so someone who records them still cannot read them if your identity keys are taken from you later.</p>";
+  expect((await check({ "index.html": page("en-GB", other) }, "--strict")).code, other).toBe(1);
+});
