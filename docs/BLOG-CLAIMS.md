@@ -544,3 +544,29 @@ Approved by the owner on 1 December 2026, with one change. Sources as for post 1
 | 14.18 | No way back without the password and the recovery words; phone backups do not include the identity | WP 8.2; `faq.restore.a` | 2026-12-01 |
 
 Not claimed: prices, dates in the text, algorithm names, Android's file protection (WP 9.3), "strong" biometrics on Android, outside sources.
+
+## Post 15: What post-quantum encryption means for your files (3.0 launch, held for the "live3" stage)
+
+Written 1 December 2026. The owner asked for an independent review in place of a yes first; an independent subagent checked it against the white paper and the copy rules (4 blocking, 7 should, 4 nits, all fixed) before it was built in. The owner may change or remove it before launch. WP = `src/content/white-paper/en.md`. Every row was checked against its source on 2026-12-01.
+
+| # | Claim | Source | Checked |
+|---|---|---|---|
+| 15.1 | Doughnut Forge locks a file in two steps: the file with its own key, then that key for each person | WP overview ("How") | 2026-12-01 |
+| 15.2 | A large enough quantum computer, if one is ever built, could break the per-person step of methods in wide use; record now, open later | WP 8 (plain words; "In short"); WP 8.1 | 2026-12-01 |
+| 15.3 | Post-quantum methods are newer methods designed to resist future quantum computers; NIST has published standards; a design aim, not a promise | WP overview; WP 1, principle 4; copy-style.md; row E3.8 | 2026-12-01 |
+| 15.4 | The file is locked with a widely used modern cipher; its long key leaves a wide margin, even against the strongest quantum attack known today | WP 3 "In short", 3.1 (Grover's search) | 2026-12-01 |
+| 15.5 | Each person's key is locked with a long-established and a post-quantum method; an attacker must break both, with one limit | WP overview; WP 1, principle 3 | 2026-12-01 |
+| 15.6 | Signed twice; a changed, cut-short or mixed file does not open | WP overview | 2026-12-01 |
+| 15.7 | A hybrid helps if one method has a flaw, except in the old-card limit; not if both do | WP overview; WP 8.2 ("Weaknesses not yet known") | 2026-12-01 |
+| 15.8 | Checked against NIST's published test answers and a second, independently written implementation | WP 11 "In short", 11.1, 11.2 | 2026-12-01 |
+| 15.9 | New files use post-quantum encryption and signatures; recipients need 3.0 or later | `roadmap.v3.format`, `roadmap.v3.older` | 2026-12-01 |
+| 15.10 | Older files open as before with their older protections; never rewritten; encrypting again makes a new-format copy; copies already sent stay as they were | WP 12.1, 12.2; WP 8.2 ("Old formats") | 2026-12-01 |
+| 15.11 | A weakness was found and fixed before release | WP 8 | 2026-12-01 |
+| 15.12 | The old-card limit, word for word; an attacker could also sign as that person | `technical.limits.quantum.text`; WP 8 ("sign as that person") | 2026-12-01 |
+| 15.13 | Swapping new cards brings names back but does not remove the limit; a contact with a shared old card needs a new identity too | WP 12.1; WP 8.2 and overview | 2026-12-01 |
+| 15.14 | A new identity with new recovery words is the only fix; files to the old identity open only with the old one | WP 8 ("Who is affected"); WP 8.2 ("No forward secrecy and no revocation") | 2026-12-01 |
+| 15.15 | Identities made with 3.0 are not affected, nor older ones whose card or contact details never left the device | WP 8 ("Who is affected") | 2026-12-01 |
+| 15.16 | Not protected: a compromised device; the recovery words, or the password with the device (with Face ID or Touch ID on, the device and its passcode); recipients; what is visible outside a file; unknown flaws | WP overview; WP 8.2 | 2026-12-01 |
+| 15.17 | No outside security audit | WP overview ("About this paper") | 2026-12-01 |
+
+Not claimed: algorithm names, how hard the maths is, prices, dates in the text, P = NP, hardening.

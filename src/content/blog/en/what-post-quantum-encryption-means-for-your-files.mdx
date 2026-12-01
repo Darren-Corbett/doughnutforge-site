@@ -1,0 +1,82 @@
+---
+title: What post-quantum encryption means for your files
+description: "Post-quantum encryption, in plain words: what it protects against, what Doughnut Forge 3.0 changes for new and older files, and its limits."
+keyphrase: post-quantum encryption for files
+date: 2026-12-01
+sameDayOrder: 1
+draft: false
+stage: live3
+lang: en
+---
+
+**In short:** post-quantum encryption is designed to resist attacks by quantum computers that may be built in future. In Doughnut Forge 3.0, every new file uses it alongside a long-established method. This post explains what that means for the files you encrypt now, for older files, and where its limits are.
+
+## Why quantum computers matter for encryption
+
+Doughnut Forge locks a file in two steps. The file itself is locked with a key of its own. That key is then locked for each person who may open the file, using their public key.
+
+The second step is the one a large enough quantum computer could break, if one is ever built. Methods in wide use today rely on maths problems that ordinary computers cannot solve in any useful time. A quantum computer could solve some of them.
+
+Nobody can say when, or whether, such a computer will exist. The risk today is that someone records encrypted files now and keeps them, hoping to open them later. [Harvest now, decrypt later](https://doughnut-forge.app/blog/harvest-now-decrypt-later/) explains this in more detail.
+
+## What post-quantum means
+
+Post-quantum methods are newer methods, designed to resist attacks by future quantum computers. The US National Institute of Standards and Technology (NIST) has published standards for them.
+
+"Post-quantum" describes what a method is designed to resist. It is not a promise that nothing can ever break it.
+
+## What Doughnut Forge 3.0 does with it
+
+In Doughnut Forge 3.0, every new file is protected in three ways:
+
+- **The file itself** is locked with a widely used modern cipher. Its long key leaves a wide margin, even against the strongest quantum attack known today.
+- **The key for each person** who can open the file is locked with two methods at once: a long-established one and a post-quantum one. An attacker would have to break both, with one limit, described below.
+- **The whole file is signed twice**, once with each kind of method. A file that has been changed, cut short or mixed with another file does not open.
+
+Using two methods together is called a hybrid. If one method turns out to have a flaw, the other still stands, except in the one limit described below. If a flaw is ever found in both, a hybrid cannot help.
+
+The post-quantum methods are checked against NIST's own published test answers, and against a second, independently written copy of the same methods.
+
+## What it means for your files
+
+**Files you encrypt with 3.0** use post-quantum encryption and signatures. You do not need to do anything different.
+
+**Files made with earlier versions** still open as before. They keep the protection they were made with. The app never rewrites an existing file. If you open an older file and encrypt it again, the new copy uses the new format. Copies that were already sent or saved somewhere stay as they were.
+
+**Everyone you share files with** needs Doughnut Forge 3.0 or later to open the new files.
+
+## One limit, for identities and contact cards from before 3.0
+
+A weakness in earlier versions was found and fixed before 3.0 was released. It means one limit remains for identities made before 3.0.
+
+If your contact card from before 3.0 was shared, a large enough quantum computer could one day work out every key of that identity, new ones included, and open what was sent to it. The same goes for a file sent to a contact the app knows only from an old card. Only a new identity (new recovery words) protects later files. It could also sign files as that person.
+
+What to do depends on what you keep:
+
+- **For everyday files,** update the app and swap new contact cards, so names show again. Compare the contact code when a new card arrives. This does not remove the limit above.
+- **For files that must stay private for many years,** consider making a new identity, with new recovery words, and sharing its new card. Files sent to your old identity open only with the old one, so keep its recovery words safe as well.
+- **For files you send to others,** the same applies to a contact whose old card was shared. Files to them stay exposed until they make a new identity too.
+- **Identities made with 3.0 are not affected.** Nor are older identities whose card or contact details never left the device in any form.
+
+## What post-quantum encryption does not do
+
+Apart from the limit above, it protects files from someone who gets hold of them. It does not protect against:
+
+- **a device that is already compromised**, by malware or by someone who controls it while the app is unlocked;
+- **anyone who has your recovery words**, or your password together with your device. With Face ID or Touch ID on, the device and its passcode are enough;
+- **what people do with a file** once they have opened it;
+- **what can be seen from outside a file**, such as its size and its name on disk;
+- **flaws nobody has found yet** in the methods themselves.
+
+Doughnut Forge has not had an outside security audit.
+
+## Read the white paper
+
+The [Doughnut Forge security white paper](https://doughnut-forge.app/security/white-paper/) sets all of this out. Each section starts in plain words, then gives the full detail and how it is checked. Section 8 describes the weakness that was fixed before release, and who it affects.
+
+For the general idea, without the app, [What quantum-safe encryption means, in plain language](https://doughnut-forge.app/blog/quantum-safe-encryption-explained/) is a gentler start.
+
+## Sources
+
+- Doughnut Forge: [Security white paper](https://doughnut-forge.app/security/white-paper/)
+- NIST: [NIST Releases First 3 Finalized Post-Quantum Encryption Standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards)
