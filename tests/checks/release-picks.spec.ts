@@ -69,7 +69,7 @@ test("the four reworded roadmap headings", async () => {
   expect(ms["roadmap.later"]).toBe("Pada masa hadapan");
 });
 
-// The roadmap of 30 November 2026 (owner, final lines of 14:40; the second-lock line changed 1 December 2026: once your devices are up to date): 3.1 next (four languages,
+// The roadmap of 30 November 2026 (owner, final lines of 14:40; the second-lock line shortened 1 December 2026, owner's agreed wording): 3.1 next (four languages,
 // private messages, extra protection for the people you trust), 3.2 then (pieces and keys that keep changing; it takes in the old 3.4), and later the security
 // review as 3.3, the terminal tool as 4.0 and groups as 4.1
 const ROADMAP_TITLES = {
@@ -85,7 +85,7 @@ const ROADMAP_LINES = {
   "roadmap.v31.messages": "Private messages: write a message, add photos, videos or files, and send it as a small file. Only you and the people you choose can open it.",
   "roadmap.v31.unlocked": "A message is never saved unlocked: it shows on screen only while it is open.",
   "roadmap.v31.verify": "Verify a contact once with a short code you pass on yourself, and know it is really them.",
-  "roadmap.v31.layer": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption.",
+  "roadmap.v31.layer": "Everything you send them then gets a second lock. It is set up through the app's existing encryption.",
   "roadmap.v32.text": "Pieces, and keys that keep changing.",
   "roadmap.v32.messages": "If you choose, send a message as three pieces by different routes. As long as they travel separately, it stays private even if encryption is one day broken.",
   "roadmap.v32.files": "Split a file into three pieces to keep on different devices. As long as they are kept apart, it stays private in the same way.",
