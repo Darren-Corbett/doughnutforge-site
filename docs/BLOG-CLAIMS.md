@@ -487,3 +487,60 @@ Not claimed: whether ZIP encryption hides file names; which method any tool uses
 | 12.D5 | Screenshot: the iPhone Identity screen | `src/assets/app/v2/en/iphone-identity-light.webp`; alt text as in post 4 | repo |
 
 Not claimed: any link to TfL's September 2024 incident; who did it; any number beyond TfL's; the NCSC scam-email address.
+
+## Post 13: What is new in Doughnut Forge 3.0 (3.0 launch, held for the "live3" stage)
+
+Approved by the owner on 1 December 2026, with four changes. Sources: the white paper (`src/content/white-paper/en.md`, abbreviated WP), the site's strings (`src/i18n/ui/en.ts`), and the 3.0 hand-over files in `~/Desktop/review/website-handoff/v3/`. Every row was checked against its source on 2026-12-01.
+
+| # | Claim | Source | Checked |
+|---|---|---|---|
+| 13.1 | Now on Android, as well as iPhone, iPad, Mac and Windows; Android from Google Play | `roadmap.v3.android`; WP overview; `src/data/stores.ts` (google-play) | 2026-12-01 |
+| 13.2 | The same core on every platform; a file made on one opens on the others | WP 9.1, 9.5 | 2026-12-01 |
+| 13.3 | Phones encrypt and open files, photos and videos; folders on Mac and Windows | facts-a2-16-a2-17.md (approved sentence, 21 Nov) | 2026-12-01 |
+| 13.4 | No account, no servers, no cloud storage; keys and encryption on the device; nothing leaves it unless shared | WP overview | 2026-12-01 |
+| 13.5 | The free sentence and the purchase sentence | pricing-and-unlock.md (approved words); `roadmap.v3.free` | 2026-12-01 |
+| 13.6 | Bought in the app through the App Store or Google Play; no subscription; the store shows the price in your currency | pricing-and-unlock.md, "The facts" | 2026-12-01 |
+| 13.7 | The Encrypt file card on the Files screen leads to the purchase | purchase-screen-words.md (the same on Android) | 2026-12-01 |
+| 13.8 | Works on other devices with the same App Store or Google Play account; not between Apple and Google | pricing-and-unlock.md, "The facts" | 2026-12-01 |
+| 13.9 | Mac and Windows are paid apps, bought once in their stores; unchanged in 3.0 | pricing-and-unlock.md; copy-style.md | 2026-12-01 |
+| 13.10 | New files use post-quantum encryption and signatures | `roadmap.v3.format` | 2026-12-01 |
+| 13.11 | Each person's lock uses a long-established and a post-quantum method at once; NIST standards; an attacker must break both | WP overview ("How"); WP 1, principle 3; row E3.8 | 2026-12-01 |
+| 13.12 | Every new file signed twice; signatures cover the whole file; a changed, cut-short or mixed file does not open and nothing is kept | WP overview ("How", "What a person sees") | 2026-12-01 |
+| 13.13 | Sender's name with an up-to-date card; the sender sealed inside | `roadmap.v3.sender`, `roadmap.v3.sealed` | 2026-12-01 |
+| 13.14 | The old-card quantum limit | `technical.limits.quantum.text` (word for word); WP 8.2 | 2026-12-01 |
+| 13.15 | New contact card version; share cards again | `roadmap.v3.cards` | 2026-12-01 |
+| 13.16 | Everyone's contact code changes once | WP 2.3, 12.1 | 2026-12-01 |
+| 13.17 | Recovery words do not change; no new backup | WP 8 ("The recovery words do not change, so nobody makes a new backup"); WP 12.1 | 2026-12-01 |
+| 13.18 | Recipients need 3.0 or later; older files open as before | `roadmap.v3.older` | 2026-12-01 |
+| 13.19 | Until someone updates, their app cannot open the new files; nothing is lost; the files open after updating | WP 12 ("In short"), 12.3 | 2026-12-01 |
+| 13.20 | The white paper: plain words first, then full detail and how it is checked; what it does not protect against; no outside audit | WP front matter `lead`; WP overview ("About this paper") | 2026-12-01 |
+| 13.21 | Next is 3.1: four new languages, private messages, extra protection; plans can change, no dates | `roadmap.v31.text`, `roadmap.lead` | 2026-12-01 |
+
+Not claimed (owner, 1 December 2026): any purchase from before 3.0 on iPhone or iPad (there were no iOS sales before 3.0); "yet" after the missing audit (a security review is planned, not an audit); that opening the app takes longer (not measured on a real iPhone, WP 9.6). Also left out: prices, dates in the text, algorithm names, Android's file protection (WP 9.3), P = NP and hardening.
+
+## Post 14: How to encrypt a file on your phone (3.0 launch, held for the "live3" stage)
+
+Approved by the owner on 1 December 2026, with one change. Sources as for post 13 (WP = `src/content/white-paper/en.md`; strings in `src/i18n/ui/en.ts`; hand-over files in `~/Desktop/review/website-handoff/v3/`; glossary = translation-glossary.md, the app's own strings). Every row was checked against its source on 2026-12-01.
+
+| # | Claim | Source | Checked |
+|---|---|---|---|
+| 14.1 | Someone else who gets the encrypted copy sees nothing useful | WP 8.1 (cannot read the content or the name) | 2026-12-01 |
+| 14.2 | Size, name on disk (by default the original name plus `.vlt2`), dates, where it is kept and how it is sent stay visible; rename a private name | WP 8.2 ("Metadata outside the package"), 8.3 | 2026-12-01 |
+| 14.3 | No protection for a phone someone else controls, or against recipients sharing | WP 8.2 ("A compromised device", "Recipients") | 2026-12-01 |
+| 14.4 | App Store (iOS or iPadOS 17 or later); Google Play (Android 10 or later) | `download.requires.ios`, `download.requires.android`; `src/data/stores.ts` | 2026-12-01 |
+| 14.5 | The free sentence and the purchase sentence | pricing-and-unlock.md (approved words) | 2026-12-01 |
+| 14.6 | One short welcome, one choice; Create my identity; 24 recovery words, the only way to restore or reset; the app asks for two of them | `download.start.text`, `faq.backup.a`, `roadmap.v2.words` | 2026-12-01 |
+| 14.7 | The recovery words PDF is not encrypted: print it, delete it, keep it out of synced folders | `faq.backup.a` | 2026-12-01 |
+| 14.8 | The identity is stored only on the device, protected by the password | `features` identity text (`en.ts`) | 2026-12-01 |
+| 14.9 | Face ID or Touch ID on iPhone and iPad; fingerprint or face unlock on Android | WP 9.2 (no "strong" qualifier: the app currently also accepts weaker biometrics, B6-1, owner 1 Dec) | 2026-12-01 |
+| 14.10 | Files screen, Encrypt file; first the "Encrypt files, photos and videos" screen, "Buy for …" with the store's price; no subscription; Restore purchase on the same account | purchase-screen-words.md; `faq.unlock.a`, `faq.restorePurchase.a` | 2026-12-01 |
+| 14.11 | One file, or one photo or video; folders on Mac and Windows | facts-a2-16-a2-17.md | 2026-12-01 |
+| 14.12 | Who can open this?; you always included; one or several contacts; cards and contact codes | rows 4.10, D5; glossary (You) | 2026-12-01 |
+| 14.13 | Getting ready, Encrypting, Saving file; "Keep the app open until this is finished." | glossary (`mobileSteps.*`, `status.keepOpen`) | 2026-12-01 |
+| 14.14 | The share sheet opens to save or send (iPhone, iPad and Android) | glossary (`secure-file.json:sealModal.sendHint`); row 4.11; facts-a2-16-a2-17.md (one mobile screen on iOS and Android); kept by the owner, 1 Dec | 2026-12-01 |
+| 14.15 | The original stays where it is, unchanged | glossary (`sealModal.originalStays`); WP 8.2 ("Unencrypted copies") | 2026-12-01 |
+| 14.16 | Decrypt file on the Files screen; opening works for files, photos and videos | `home.phones.altFile`; `faq.free.a` | 2026-12-01 |
+| 14.17 | Opened files go into the app's private folder, emptied at every start | WP overview ("What a person sees") | 2026-12-01 |
+| 14.18 | No way back without the password and the recovery words; phone backups do not include the identity | WP 8.2; `faq.restore.a` | 2026-12-01 |
+
+Not claimed: prices, dates in the text, algorithm names, Android's file protection (WP 9.3), "strong" biometrics on Android, outside sources.
