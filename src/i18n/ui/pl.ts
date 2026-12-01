@@ -260,7 +260,7 @@ export default {
   "roadmap.v31.messages": "Prywatne wiadomości: napisz wiadomość, dodaj zdjęcia, filmy lub pliki i wyślij ją jako mały plik. Otworzyć ją możesz tylko Ty i wybrane przez Ciebie osoby.",
   "roadmap.v31.unlocked": "Wiadomość nigdy nie jest zapisywana w postaci odszyfrowanej: widać ją na ekranie tylko wtedy, gdy jest otwarta.",
   "roadmap.v31.verify": "Zweryfikuj kontakt raz, za pomocą krótkiego kodu, który przekazujesz samodzielnie, i miej pewność, że to naprawdę ta osoba.",
-  "roadmap.v31.layer": "Wszystko, co potem wyślesz tej osobie, automatycznie dostaje drugi zamek, bez żadnego zarządzania. Jest on ustawiany za pomocą istniejącego szyfrowania aplikacji.",
+  "roadmap.v31.layer": "Wszystko, co potem wyślesz tej osobie, dostaje drugi zamek, gdy tylko Twoje urządzenia zostaną zaktualizowane. Jest on ustawiany za pomocą istniejącego szyfrowania aplikacji.",
   "roadmap.v32.title": "Doughnut Forge 3.2",
   "roadmap.v32.text": "Części i klucze, które ciągle się zmieniają.",
   "roadmap.v32.messages": "Jeśli chcesz, wyślij wiadomość jako trzy części różnymi drogami. Dopóki podróżują osobno, pozostaje prywatna, nawet jeśli szyfrowanie zostanie kiedyś złamane.",

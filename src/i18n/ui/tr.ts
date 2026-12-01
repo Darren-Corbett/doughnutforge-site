@@ -254,7 +254,7 @@ export default {
   "roadmap.v31.messages": "Özel mesajlar: bir mesaj yazın, fotoğraf, video veya dosya ekleyin ve küçük bir dosya olarak gönderin. Onu yalnızca siz ve seçtiğiniz kişiler açabilir.",
   "roadmap.v31.unlocked": "Bir mesaj hiçbir zaman şifresi çözülmüş olarak kaydedilmez: yalnızca açık olduğu sürece ekranda görünür.",
   "roadmap.v31.verify": "Bir kişiyi, kendiniz ilettiğiniz kısa bir kodla bir kez doğrulayın ve gerçekten o kişi olduğunu bilin.",
-  "roadmap.v31.layer": "Bundan sonra o kişiye gönderdiğiniz her şey, yönetecek hiçbir şey olmadan, otomatik olarak ikinci bir kilit alır. Bu, uygulamanın mevcut şifrelemesi aracılığıyla kurulur.",
+  "roadmap.v31.layer": "Bundan sonra o kişiye gönderdiğiniz her şey, cihazlarınız güncel olduğunda ikinci bir kilit alır. Bu, uygulamanın mevcut şifrelemesi aracılığıyla kurulur.",
   "roadmap.v32.title": "Doughnut Forge 3.2",
   "roadmap.v32.text": "Parçalar ve sürekli değişen anahtarlar.",
   "roadmap.v32.messages": "İsterseniz bir mesajı farklı yollardan üç parça olarak gönderin. Parçalar ayrı ayrı gittiği sürece, şifreleme bir gün kırılsa bile mesaj gizli kalır.",
