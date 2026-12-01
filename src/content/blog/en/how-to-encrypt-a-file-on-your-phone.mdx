@@ -1,0 +1,109 @@
+---
+title: How to encrypt a file on your phone
+description: A calm, step-by-step guide to encrypting a file, photo or video on iPhone, iPad or Android, and what encryption does not hide.
+keyphrase: encrypt a file on your phone
+date: 2026-12-01
+sameDayOrder: 2
+draft: false
+stage: live3
+lang: en
+---
+import Flow from "../../../components/blog/Flow.astro";
+import IdCard from "@lucide/astro/icons/id-card";
+import FileLock from "@lucide/astro/icons/file-lock";
+import Users from "@lucide/astro/icons/users";
+import Send from "@lucide/astro/icons/send";
+
+**In short:** encrypting a file turns it into a locked copy that only the people you choose can open. On a phone it takes a few taps once the app is set up. This guide goes through each step on iPhone, iPad and Android, and explains what encryption does and does not hide.
+
+## What encrypting a file does
+
+An encrypted file is a scrambled copy of the original. Only someone with the right key can turn it back into the file. If anyone else gets hold of the copy, from a cloud folder, an email or a lost USB stick, they see nothing useful.
+
+Encryption does not hide everything. Anyone who has the encrypted file can still see:
+
+- **its size**, roughly how large the original was;
+- **its name on the phone or computer**, which by default is the original name with `.vlt2` at the end;
+- **when it was saved**, and where it is kept or sent.
+
+If a file name gives something away, rename the encrypted copy before you send it. Encryption also cannot protect a phone that someone else already controls. And it cannot stop the people you send a file to from sharing it.
+
+## Before you start
+
+You need:
+
+- **Doughnut Forge.** On iPhone and iPad it comes from the App Store (iOS or iPadOS 17 or later). On Android it comes from Google Play (Android 10 or later).
+- **A pen and paper**, for your recovery words.
+- **A few quiet minutes** for the first setup. After that, each file takes a few taps.
+
+On iPhone, iPad and Android, Doughnut Forge is free to download and use, including text encryption and opening anything sent to you. Encrypting files, photos and videos is a one-time purchase.
+
+<Flow
+  caption="Encrypting a file on a phone: set up once, then three steps for each file."
+  steps={[
+    { icon: IdCard, text: "Create your identity", tone: "violet" },
+    { icon: FileLock, text: "Encrypt file", tone: "blue" },
+    { icon: Users, text: "Choose who can open it", tone: "pink" },
+    { icon: Send, text: "Save or send it", tone: "green" },
+  ]}
+/>
+
+## Step 1: Create your identity
+
+Doughnut Forge starts with one short welcome, then one choice: create your identity, or restore it. Choose **Create my identity**.
+
+Your identity is what lets you open files encrypted for you. The app gives you 24 recovery words. Write them down on paper and keep them somewhere safe. They are the only way to restore your identity or reset a forgotten password. After you write them down, the app asks for two of them, to help you catch a mistake in your copy.
+
+The app can also save the words as a PDF. That PDF is not encrypted, so print it, then delete it. Do not keep it in iCloud Drive, Dropbox or any synced folder.
+
+You also choose a password. Your identity is stored only on this device and protected by that password. On iPhone and iPad, you can turn on Face ID or Touch ID later. On Android, you can use fingerprint or face unlock.
+
+## Step 2: Tap Encrypt file
+
+Open the **Files** screen and tap **Encrypt file**.
+
+The first time, the app shows the screen **Encrypt files, photos and videos**. Its button says "Buy for …", with the price from your store. There is no subscription. If you have already bought it on another device that uses the same App Store or Google Play account, tap **Restore purchase** instead.
+
+## Step 3: Choose the file, photo or video
+
+Pick one file, or one photo or video. On iPhone, iPad and Android you encrypt and open files, photos and videos. Folders are encrypted and opened on Mac and Windows.
+
+## Step 4: Choose who can open it
+
+Under **Who can open this?**, you are always included, so you can open the file yourself. If the file is only for you, leave it at that.
+
+To send the file to someone, select them from your contacts. You can choose one person or several. A contact is added from their contact card, a small file they share with you. Before you rely on a card, compare the contact code with them, in person or on a call. [How to share encrypted files with someone you trust](https://doughnut-forge.app/blog/share-encrypted-files/) explains this step in full.
+
+## Step 5: Keep the app open
+
+The app shows three steps: Getting ready, Encrypting and Saving file. Keep the app open until this is finished. Large videos take longer than small files.
+
+## Step 6: Save or send the encrypted copy
+
+When it is done, the share sheet opens. Choose where to save the encrypted copy, or which app to send it with. Email, a messaging app or a cloud folder all work, because only the people you chose can open the copy.
+
+## Step 7: Decide what to do with the original
+
+The original stays where it is, unchanged. Doughnut Forge does not delete it.
+
+If you want to keep only the encrypted copy, first check that it opens (see below). Then delete the original yourself, in the app where it is kept.
+
+## Opening an encrypted file later
+
+To open an encrypted file, open Doughnut Forge, tap **Decrypt file** on the Files screen and choose the file. Opening works for files, photos and videos sent to you, as well as your own.
+
+The app opens files into its own private folder, and it empties that folder every time it starts. If you want to keep the opened file, save it where you want it.
+
+## Good habits
+
+- **Keep your recovery words on paper, somewhere safe.** Never send them to anyone, for any reason. If you lose both your password and your recovery words, there is no other way back in.
+- **Remember that phone backups do not include your identity.** Restoring a backup of your phone does not bring it back. Your recovery words do.
+- **Only add contact cards you received directly** from the person they belong to, and compare the contact code.
+- **Think about the people you send to.** Once they open a file, what they do with it is up to them.
+
+New to encryption on a computer? [How to encrypt files on a Mac without using the cloud](https://doughnut-forge.app/blog/encrypt-files-on-mac-without-cloud/) covers the Mac. The [download page](https://doughnut-forge.app/download/) lists the store for each platform.
+
+## Sources
+
+- Doughnut Forge: [Security white paper](https://doughnut-forge.app/security/white-paper/)
+- Doughnut Forge: [Support and FAQ](https://doughnut-forge.app/support/)
