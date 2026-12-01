@@ -13,7 +13,8 @@
 // Spanish "verifique el código"), "tamper" words, and a "proves" verb in the
 // same block of text as "who sent"; and a second table for verifying a person
 // (see IDENTITY). Telling people to check or compare the
-// contact code is fine. A page in a language with no table fails, so a new
+// contact code is fine, and so are the owner's approved roadmap contact lines
+// (sender-claims-approved.json). A page in a language with no table fails, so a new
 // language cannot slip through unchecked.
 //
 //   node scripts/check-sender-claims.mjs [--dist <dir>]
@@ -153,12 +154,18 @@ const QUOTED_APP_TEXTS = [
   "復号が停止されたため、アプリはこのフォルダの送信者を確認できませんでした。",
   // ro secure-directory.json decryptModal.unknownSignerDetail (white paper 7.1)
   "Dacă nu te așteptai la asta, verifică cu persoana care l-a trimis înainte să îl deschizi sau să îl folosești.",
-].map((t) => t.normalize("NFC"));
+];
+// "Verify a contact" and "verified contacts" are allowed in the roadmap's contact lines
+// only, exactly as listed in sender-claims-approved.json (owner, 30 November 2026). The
+// same words anywhere else, or a line changed by one word, are still checked.
+const approved = JSON.parse(readFileSync(new URL("sender-claims-approved.json", import.meta.url), "utf8"));
+// Spaces as the page text has them (scripts/page-text.mjs): any run of spaces, no-break ones too, is one space
+const SET_ASIDE = [...QUOTED_APP_TEXTS, ...Object.values(approved.lines).flat()].map((t) => t.normalize("NFC").replace(/\s+/g, " "));
 // The build's typesetting turns ' into ’, so either apostrophe matches here, and only here
-const QUOTED_APP_PATTERNS = QUOTED_APP_TEXTS.map(
+const SET_ASIDE_PATTERNS = SET_ASIDE.map(
   (quoted) => new RegExp(quoted.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/'/g, "['\u2019]"), "g"),
 );
-const withoutQuotedAppTexts = (block) => QUOTED_APP_PATTERNS.reduce((text, pattern) => text.replace(pattern, " "), block);
+const withoutSetAside = (block) => SET_ASIDE_PATTERNS.reduce((text, pattern) => text.replace(pattern, " "), block);
 
 const hits = (re, s) => [...s.matchAll(new RegExp(re, "giu"))].map((m) => m[0]);
 const problems = [];
@@ -176,7 +183,7 @@ for (const file of readdirSync(dist, { recursive: true }).map(String).filter((f)
   }
   // English too, for any English word left on a translated page
   const tables = own === compiled.en ? [own] : [own, compiled.en];
-  for (const block of blocksOf(html).map(withoutQuotedAppTexts)) {
+  for (const block of blocksOf(html).map(withoutSetAside)) {
     const words = new Set();
     for (const t of tables) {
       for (const w of [...hits(t.verified, block), ...hits(t.tamper, block), ...hits(t.identity, block)]) words.add(w);

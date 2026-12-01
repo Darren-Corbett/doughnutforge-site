@@ -9,7 +9,10 @@ import languageData from "../../src/i18n/languages.json" with { type: "json" };
 import { each } from "../support/each";
 import { ui } from "../support/ui";
 import { reached, uiNow } from "../support/release";
+import { readFileSync } from "node:fs";
 import { securityReviewPath } from "../../src/data/roadmap";
+// The sender check's approved lines (scripts/sender-claims-approved.json), read when the tests run
+const senderApproved: { keys: string[]; lines: Record<string, string[]> } = JSON.parse(readFileSync(new URL("../../scripts/sender-claims-approved.json", import.meta.url), "utf8"));
 
 // LANGS narrows the run, as in the other layout tests ("en" for English)
 const languages = languageData.languages.filter((l) => !process.env.LANGS || process.env.LANGS.split(",").includes(l.path));
@@ -17,6 +20,7 @@ const prefix = (l: (typeof languages)[number]) => (l.code === "en" ? "" : `/${l.
 const ADVISORIES = "https://github.com/Darren-Corbett/forge-privacy/security/advisories/new";
 const SECURITY_EMAIL = "support@doughnut-forge.app";
 const SECTIONS = ["shipped", "next", "then", "later"];
+const V31_POINTS = ["roadmap.v31.rtl", "roadmap.v31.messages", "roadmap.v31.unlocked", "roadmap.v31.verify", "roadmap.v31.layer"];
 // Names that stay untranslated on the technical details page, in every language;
 // the new format's names appear once every store sells 3.0
 const TECHNICAL_NAMES = ["AES-256-GCM", "X25519", "ML-KEM-768", ...(reached("all3") ? ["ML-KEM-1024", "ML-DSA-87"] : []), "Ed25519", "HKDF-SHA-256", "Argon2id", "BIP-39", "aes-gcm (RustCrypto)", "BEGIN FORGE ENCLAVE"];
@@ -57,6 +61,14 @@ for (const lang of languages) {
       const next = reached("live3") ? ["roadmap.v31.title"] : [...(reached("android") ? [] : ["roadmap.android.title"]), "roadmap.small.title"];
       await expect(page.locator('[data-roadmap="shipped"] h3')).toHaveText(await Promise.all(shipped.map((k) => ui(lang.code, k))));
       await expect(page.locator('[data-roadmap="next"] h3')).toHaveText(await Promise.all(next.map((k) => ui(lang.code, k))));
+      // The roadmap of 30 November 2026 (owner): 3.2 then; 3.3, 4.0 and 4.1 later; 3.1's points
+      // in the owner's order; the security review keeps its anchor for Security and Technical details
+      if (reached("live3")) {
+        await expect(page.locator('[data-roadmap="then"] h3')).toHaveText([await ui(lang.code, "roadmap.v32.title")]);
+        await expect(page.locator('[data-roadmap="later"] h3')).toHaveText(await Promise.all(["roadmap.v33.title", "roadmap.v4.title", "roadmap.v41.title"].map((k) => ui(lang.code, k))));
+        await expect(page.locator('[data-roadmap="next"] .points li')).toHaveText(await Promise.all(V31_POINTS.map((k) => ui(lang.code, k))));
+        await expect(page.locator('[data-roadmap="later"] #security-review')).toHaveText(await ui(lang.code, "roadmap.v33.review"));
+      }
       // The Doughnut Forge 2 entry lists its highlights
       expect(await page.locator('[data-roadmap="shipped"] .points li').count(), "v2 highlights").toBeGreaterThan(0);
       // No dates, finding codes or version numbers, in any language
@@ -65,7 +77,9 @@ for (const lang of languages) {
       expect(text).not.toMatch(/\d{4}-\d{2}-\d{2}/);
       expect(text).not.toMatch(/\b[CHML]\d+\b/);
       expect(text).not.toMatch(/\d+\.\d+\.\d+/);
-      if (lang.code === "en") expect(text).not.toMatch(/severity|branch|weakness|finding|audited|verified|military/i);
+      // "Verified" only in the owner's approved contact lines (scripts/sender-claims-approved.json)
+      const unapproved = senderApproved.lines.en.reduce((rest, line) => rest.replace(line, ""), text);
+      if (lang.code === "en") expect(unapproved).not.toMatch(/severity|branch|weakness|finding|audited|verified|military/i);
     });
 
     // All three pages exist in every language: hreflang lists them all, and the

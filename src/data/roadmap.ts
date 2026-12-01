@@ -12,13 +12,16 @@ export type RoadmapItem = { status: RoadmapStatus; title: UiKey; text?: UiKey; p
 
 export const roadmapStatuses: RoadmapStatus[] = ["shipped", "next", "then", "later"];
 
-// Once 3.0 is live the roadmap is roadmap.md's: one 3.0 entry (v2, approved by
-// Darren 21 November 2026), then 3.1 next, 3.2 then, and 3.3, 3.4 and 4.0 later, each with
-// a summary line (approved 25 November 2026, replacing the earlier texts; 3.4 added 26 November 2026). Until then the new format and Android ship by stage (src/data/stages.ts).
+// Once 3.0 is live the roadmap is the owner's order of 30 November 2026: one 3.0 entry
+// (v2, approved by Darren 21 November 2026), then 3.1 next (four new languages, private
+// messages and extra protection for the people you trust), 3.2 then (pieces and keys
+// that keep changing; it takes in the old 3.4), and later 3.3 (the security review,
+// formerly 3.2), 4.0 (the terminal tool) and 4.1 (groups, formerly 3.3), each with a
+// summary line. Until then the new format and Android ship by stage (src/data/stages.ts).
 const v3 = reached("live3");
 
 /** Anchors on single points, so other pages can link to them */
-export const pointIds: Partial<Record<UiKey, string>> = { "roadmap.v32.review": "security-review" };
+export const pointIds: Partial<Record<UiKey, string>> = { "roadmap.v33.review": "security-review" };
 
 /** Where the audit line on the Security and Technical details pages links: the security review once it is on the roadmap */
 export const securityReviewPath = v3 ? "roadmap/#security-review" : "roadmap/";
@@ -30,11 +33,21 @@ const V3: RoadmapItem = {
 };
 
 const AFTER_3: RoadmapItem[] = [
-  { status: "next", title: "roadmap.v31.title", text: "roadmap.v31.text", points: ["roadmap.v31.messages", "roadmap.v31.unlocked", "roadmap.v31.rtl"] },
-  { status: "then", title: "roadmap.v32.title", text: "roadmap.v32.text", points: ["roadmap.v32.review", "roadmap.v32.fixes", "roadmap.v32.paper"] },
-  { status: "later", title: "roadmap.v33.title", text: "roadmap.v33.text", points: ["roadmap.v33.make", "roadmap.v33.encrypt", "roadmap.v33.only"] },
-  { status: "later", title: "roadmap.v34.title", text: "roadmap.v34.text", points: ["roadmap.v34.split", "roadmap.v34.threshold", "roadmap.v34.setup"] },
-  { status: "later", title: "roadmap.v4.title", text: "roadmap.v4.text", points: ["roadmap.v4.cli", "roadmap.v4.identity", "roadmap.v4.both", "roadmap.v4.free"] },
+  {
+    status: "next",
+    title: "roadmap.v31.title",
+    text: "roadmap.v31.text",
+    points: ["roadmap.v31.rtl", "roadmap.v31.messages", "roadmap.v31.unlocked", "roadmap.v31.verify", "roadmap.v31.layer"],
+  },
+  {
+    status: "then",
+    title: "roadmap.v32.title",
+    text: "roadmap.v32.text",
+    points: ["roadmap.v32.messages", "roadmap.v32.files", "roadmap.v32.keys", "roadmap.v32.proof", "roadmap.v32.forget"],
+  },
+  { status: "later", title: "roadmap.v33.title", text: "roadmap.v33.text", points: ["roadmap.v33.review", "roadmap.v33.fixes", "roadmap.v33.paper"] },
+  { status: "later", title: "roadmap.v4.title", text: "roadmap.v4.text", points: ["roadmap.v4.cli", "roadmap.v4.identity", "roadmap.v4.split", "roadmap.v4.both", "roadmap.v4.free"] },
+  { status: "later", title: "roadmap.v41.title", text: "roadmap.v41.text", points: ["roadmap.v41.make", "roadmap.v41.encrypt", "roadmap.v41.only"] },
 ];
 
 const BEFORE_3: RoadmapItem[] = [

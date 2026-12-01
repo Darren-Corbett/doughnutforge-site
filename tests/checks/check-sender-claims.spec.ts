@@ -10,6 +10,8 @@ import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { promisify } from "node:util";
+// The sender check's approved lines (scripts/sender-claims-approved.json), read when the tests run
+const senderApproved: { keys: string[]; lines: Record<string, string[]> } = JSON.parse(readFileSync(new URL("../../scripts/sender-claims-approved.json", import.meta.url), "utf8"));
 
 const root = new URL("../../", import.meta.url).pathname;
 const run = promisify(execFile);
@@ -166,6 +168,31 @@ test("passes the quoted Italian warning with a curly apostrophe, as the built pa
   expect(result.output).toContain("no claim");
   expect(result.code).toBe(0);
 });
+
+// "Verify a contact", "verified contact", "really them" and "who sent them" are allowed in
+// the roadmap's contact lines only, in exactly the approved lines, in every language
+// (Darren, 30 Nov 14:40, fixed wording). A sender is still never called verified.
+test("passes the approved roadmap contact lines, in every language", async () => {
+  const pages = Object.fromEntries(
+    Object.entries(senderApproved.lines).map(([lang, lines]) => [`${lang}/index.html`, page(lang, `<ul>${lines.map((line) => `<li>${line}</li>`).join("")}</ul>`)]),
+  );
+  const result = await check(pages);
+  expect(result.output).toContain("no claim");
+  expect(result.code).toBe(0);
+});
+
+const [EN_VERIFY, , EN_PROOF] = senderApproved.lines.en;
+for (const [name, body, word] of [
+  ["the same words in other text", "<p>Files from verified contacts open at once.</p>", "verified"],
+  ["the approved line changed by one word", `<li>${EN_PROOF.replace("a verified contact", "a verified sender")}</li>`, "verified"],
+  ["another claim beside the approved line", `<p>${EN_VERIFY} The sender is verified.</p>`, "verified"],
+  ["the proof words in other text", "<p>Doughnut Forge proves who sent them.</p>", "proves"],
+] as const)
+  test(`fails when ${name}`, async () => {
+    const result = await check({ "index.html": page("en", body) });
+    expect(result.code).not.toBe(0);
+    expect(result.output).toContain(word);
+  });
 
 for (const [name, lang, body, word] of [
   ["it: the same words in other text", "it", `<p>Il mittente: chiedi conferma alla persona prima di aprirlo.</p>`, "conferma"],
