@@ -14,8 +14,8 @@ const posts = readdirSync(blogDir)
   .filter((f) => /^[^_].*\.mdx?$/.test(f))
   .map((f) => ({ slug: f.replace(/\.mdx?$/, ""), fm: frontMatter(f) }));
 
-// The 3.0 launch posts the owner has approved, each held until 3.0 is live
-const LAUNCH_POSTS = ["whats-new-in-doughnut-forge-3-0", "how-to-encrypt-a-file-on-your-phone"];
+// The 3.0 launch posts (the third independently reviewed at the owner's request), each held until 3.0 is live
+const LAUNCH_POSTS = ["whats-new-in-doughnut-forge-3-0", "how-to-encrypt-a-file-on-your-phone", "what-post-quantum-encryption-means-for-your-files"];
 
 test("every approved 3.0 launch post is published and held until 3.0 is live", () => {
   for (const slug of LAUNCH_POSTS) {
