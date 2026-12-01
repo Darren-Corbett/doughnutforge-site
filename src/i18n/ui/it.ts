@@ -242,7 +242,7 @@ export default {
   "roadmap.v31.messages": "Messaggi privati: scrivi un messaggio, aggiungi foto, video o file e invialo come piccolo file. Solo tu e le persone che scegli potete aprirlo.",
   "roadmap.v31.unlocked": "Un messaggio non viene mai salvato decrittografato: appare sullo schermo solo finché è aperto.",
   "roadmap.v31.verify": "Verifica un contatto una volta con un breve codice che comunichi tu, e avrai la certezza che sia davvero quella persona.",
-  "roadmap.v31.layer": "Tutto ciò che invii poi a quel contatto riceve un secondo lucchetto, non appena i tuoi dispositivi sono aggiornati. Viene impostato tramite la crittografia già presente nell’app.",
+  "roadmap.v31.layer": "Tutto ciò che invii poi a quel contatto riceve un secondo lucchetto. Viene impostato tramite la crittografia già presente nell’app.",
   "roadmap.v32.title": "Doughnut Forge 3.2",
   "roadmap.v32.text": "Frammenti, e chiavi che cambiano di continuo.",
   "roadmap.v32.messages": "Se vuoi, invia un messaggio in tre frammenti per strade diverse. Finché viaggiano separati, resta privato anche se un giorno la crittografia venisse violata.",

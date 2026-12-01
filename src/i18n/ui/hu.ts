@@ -263,7 +263,7 @@ export default {
   "roadmap.v31.messages": "Privát üzenetek: írj egy üzenetet, adj hozzá fotókat, videókat vagy fájlokat, és küldd el kis fájlként. Csak te és az általad kiválasztott személyek nyithatjátok meg.",
   "roadmap.v31.unlocked": "Az alkalmazás egy üzenetet sem ment el visszafejtve: csak addig látszik a képernyőn, amíg nyitva van.",
   "roadmap.v31.verify": "Ellenőrizz egy kapcsolatot egyszer egy rövid kóddal, amelyet te magad adsz át, és biztos lehetsz benne, hogy tényleg ő az.",
-  "roadmap.v31.layer": "Ezután minden, amit neki küldesz, kap egy második zárat, amint az eszközeid naprakészek. Ezt az alkalmazás meglévő titkosításán keresztül állítja be.",
+  "roadmap.v31.layer": "Ezután minden, amit neki küldesz, kap egy második zárat. Ezt az alkalmazás meglévő titkosításán keresztül állítja be.",
   "roadmap.v32.title": "Doughnut Forge 3.2",
   "roadmap.v32.text": "Darabok és folyamatosan változó kulcsok.",
   "roadmap.v32.messages": "Ha szeretnéd, küldj el egy üzenetet három darabban, különböző utakon. Amíg külön utaznak, privát marad, még ha a titkosítást egy nap fel is törik.",

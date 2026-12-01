@@ -261,7 +261,7 @@ export default {
   "roadmap.v31.messages": "Tin nhắn riêng tư: viết tin nhắn, thêm ảnh, video hoặc tệp, rồi gửi dưới dạng một tệp nhỏ. Chỉ bạn và những người bạn chọn mới mở được tin nhắn.",
   "roadmap.v31.unlocked": "Tin nhắn không bao giờ được lưu ở dạng đã giải mã: tin nhắn chỉ hiện trên màn hình trong lúc đang mở.",
   "roadmap.v31.verify": "Xác minh một liên hệ một lần bằng một mã ngắn do chính bạn chuyển cho họ, và biết chắc đó thật sự là họ.",
-  "roadmap.v31.layer": "Mọi thứ bạn gửi cho họ sau đó đều có thêm ổ khóa thứ hai, khi các thiết bị của bạn đã được cập nhật. Ổ khóa này được thiết lập qua cơ chế mã hóa sẵn có của ứng dụng.",
+  "roadmap.v31.layer": "Mọi thứ bạn gửi cho họ sau đó đều có thêm ổ khóa thứ hai. Ổ khóa này được thiết lập qua cơ chế mã hóa sẵn có của ứng dụng.",
   "roadmap.v32.title": "Doughnut Forge 3.2",
   "roadmap.v32.text": "Các mảnh, và khóa liên tục thay đổi.",
   "roadmap.v32.messages": "Nếu muốn, bạn có thể gửi tin nhắn thành ba mảnh qua các đường khác nhau. Miễn là chúng đi riêng rẽ, tin nhắn vẫn riêng tư ngay cả khi một ngày nào đó mã hóa bị phá vỡ.",

@@ -262,7 +262,7 @@ export default {
   "roadmap.v31.messages": "Soukromé zprávy: napište zprávu, přidejte fotky, videa nebo soubory a pošlete ji jako malý soubor. Otevřít ji můžete jen vy a lidé, které vyberete.",
   "roadmap.v31.unlocked": "Zpráva se nikdy neukládá dešifrovaná: na obrazovce se zobrazuje, jen dokud je otevřená.",
   "roadmap.v31.verify": "Ověřte kontakt jednou pomocí krátkého kódu, který předáte sami, a budete vědět, že jde opravdu o tuto osobu.",
-  "roadmap.v31.layer": "Vše, co této osobě potom pošlete, dostane druhý zámek, jakmile budou vaše zařízení aktualizovaná. Nastavuje se pomocí stávajícího šifrování aplikace.",
+  "roadmap.v31.layer": "Vše, co této osobě potom pošlete, dostane druhý zámek. Nastavuje se pomocí stávajícího šifrování aplikace.",
   "roadmap.v32.title": "Doughnut Forge 3.2",
   "roadmap.v32.text": "Části a klíče, které se neustále mění.",
   "roadmap.v32.messages": "Pokud chcete, pošlete zprávu jako tři části různými cestami. Dokud putují odděleně, zůstane soukromá, i kdyby šifrování bylo jednou prolomeno.",
