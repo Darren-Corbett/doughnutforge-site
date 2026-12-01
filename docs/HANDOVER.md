@@ -28,6 +28,19 @@ Where the site work stands, and what comes next. Read this at the start of every
 
 ---
 
+## 3.0 launch posts and the final main (1 December 2026)
+
+- **Three launch posts** on `release/launch`, each published but held until 3.0 is live (`stage: live3` in the front matter; `src/data/blog.ts` leaves a post out of pages, the blog list and the feed until its stage is reached; test `tests/layout/launch-posts.spec.ts`):
+  - "What is new in Doughnut Forge 3.0": the owner's yes with four changes (`8eb03c1`).
+  - "How to encrypt a file on your phone": the owner's yes with one change (`8eb03c1`). On Android it says "fingerprint or face unlock" with no "strong" qualifier (the app also accepts weaker biometrics, B6-1).
+  - "What post-quantum encryption means for your files": at the owner's request it was independently reviewed against the white paper and the copy rules instead of getting a yes first (4 blocking, 7 should and 4 nits, all fixed) (`fb2772e`). The owner may change or remove it before launch.
+  - Claims: BLOG-CLAIMS posts 14 to 16. Drafts and review notes are in `~/forge-work/blog-30/`. The front matter date is 1 December 2026.
+- **The audit line** in the VeraCrypt and Cryptomator posts becomes the Security page's line from 3.0 ("Doughnut Forge has not had an independent security audit. A full security review is planned."), as in the harvest post (owner, 1 Dec; `dd9d0e2` tests, `9cbdcf1`). The live posts do not change before launch.
+- **Pricing preview image:** `make-og` redrew the English `public/og/pricing.png`. The old image said "One-time purchase, never a subscription.", but the 3.0 page heading is "No subscription.".
+- **Main:** merge `b7af611` in `~/forge-work/main-wt`. `build:deploy` passed, build ID `8597c88437a40a79`. Not pushed. The only step left is the owner's push after all four stores show 3.0 (`~/Desktop/review/launch-site/RELEASE-DAY.md`, status at the top).
+
+---
+
 ## Roadmap of 30 November (owner's final lines of 14:40)
 
 - On `release/launch` (`3947251` tests, `a3ac7d1` change), pushed. The owner said yes to the English page on 1 December 2026.
