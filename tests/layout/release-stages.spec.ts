@@ -151,7 +151,7 @@ test("3.0 live: the roadmap from roadmap.md", async ({ page }) => {
     "Private messages: write a message, add photos, videos or files, and send it as a small file. Only you and the people you choose can open it.",
     "A message is never saved unlocked: it shows on screen only while it is open.",
     "Verify a contact once with a short code you pass on yourself, and know it is really them.",
-    "Everything you send them then gets a second lock, automatically, with nothing to manage. It is set up through the app's existing encryption.",
+    "Everything you send them then gets a second lock. It is set up through the app's existing encryption.",
   ]);
   await expect(page.locator('[data-roadmap="then"] h2')).toHaveText("Then");
   expect(await page.locator('[data-roadmap="then"] h3').allInnerTexts()).toEqual(["Doughnut Forge 3.2"]);
