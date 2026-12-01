@@ -30,7 +30,9 @@ Where the site work stands, and what comes next. Read this at the start of every
 
 ## Roadmap of 30 November (owner's final lines of 14:40)
 
-- On `release/launch` (`3947251` tests, `a3ac7d1` change), pushed; main not re-merged (waits for the owner's yes on the English page).
+- On `release/launch` (`3947251` tests, `a3ac7d1` change), pushed. The owner said yes to the English page on 1 December 2026.
+- **Main re-merged, not pushed (1 December 2026, 07:51):** merge `b81b10d` in `~/forge-work/main-wt`; `npm run build:deploy` passed (0 errors, 0 warnings, build ID `5a45452346045f17`). Main differs from `release/launch` only by the AI chatbots post, which is already live.
+- **Never push main (owner, 1 December 2026):** it goes live only after all four stores show 3.0, and the owner pushes it. Nothing more until launch.
 - 3.1 next (four new languages, private messages, verify a contact, a second lock), 3.2 then (pieces and keys that keep changing; the old 3.4 is folded in), later 3.3 (security review, `#security-review` anchor kept), 4.0 (terminal tool, with split and rebuild) and 4.1 (groups).
 - English is the owner's fixed wording. 28 translations reviewed by two independent subagents; reports in `~/forge-work/roadmap-1130/`.
 - High-risk files touched with the owner's yes (30 Nov 14:40): `scripts/check-sender-claims.mjs` sets aside exactly the four contact lines listed per language in `scripts/sender-claims-approved.json`; `scripts/copy-lint-known.json` approves the 26-word changing-keys line.
