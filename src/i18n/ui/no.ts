@@ -259,7 +259,7 @@ export default {
   "roadmap.v31.messages": "Private meldinger: skriv en melding, legg til bilder, videoer eller filer, og send den som en liten fil. Bare du og personene du velger, kan åpne den.",
   "roadmap.v31.unlocked": "En melding lagres aldri dekryptert: den vises på skjermen bare mens den er åpen.",
   "roadmap.v31.verify": "Verifiser en kontakt én gang med en kort kode du gir videre selv, og vit at det virkelig er vedkommende.",
-  "roadmap.v31.layer": "Alt du sender til vedkommende etter det, får enda en lås, så snart enhetene dine er oppdatert. Den settes opp gjennom appens eksisterende kryptering.",
+  "roadmap.v31.layer": "Alt du sender til vedkommende etter det, får enda en lås. Den settes opp gjennom appens eksisterende kryptering.",
   "roadmap.v32.title": "Doughnut Forge 3.2",
   "roadmap.v32.text": "Biter, og nøkler som stadig endres.",
   "roadmap.v32.messages": "Hvis du vil, kan du sende en melding som tre biter langs ulike veier. Så lenge de reiser hver for seg, forblir den privat selv om krypteringen en dag blir knekt.",

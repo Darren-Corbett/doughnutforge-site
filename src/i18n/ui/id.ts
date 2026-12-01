@@ -254,7 +254,7 @@ export default {
   "roadmap.v31.messages": "Pesan pribadi: tulis pesan, tambahkan foto, video, atau file, lalu kirimkan sebagai file kecil. Hanya Anda dan orang yang Anda pilih yang dapat membukanya.",
   "roadmap.v31.unlocked": "Pesan tidak pernah disimpan dalam keadaan sudah didekripsi: pesan hanya tampil di layar selama dibuka.",
   "roadmap.v31.verify": "Verifikasi kontak sekali dengan kode pendek yang Anda sampaikan sendiri, dan ketahuilah bahwa itu benar-benar orangnya.",
-  "roadmap.v31.layer": "Semua yang Anda kirim kepadanya setelah itu mendapat gembok kedua, begitu perangkat Anda sudah diperbarui. Gembok ini disiapkan melalui enkripsi aplikasi yang sudah ada.",
+  "roadmap.v31.layer": "Semua yang Anda kirim kepadanya setelah itu mendapat gembok kedua. Gembok ini disiapkan melalui enkripsi aplikasi yang sudah ada.",
   "roadmap.v32.title": "Doughnut Forge 3.2",
   "roadmap.v32.text": "Potongan, dan kunci yang terus berganti.",
   "roadmap.v32.messages": "Jika mau, kirim pesan sebagai tiga potongan melalui jalur yang berbeda. Selama potongan itu dikirim terpisah, pesan tetap pribadi meskipun suatu hari enkripsi berhasil dibobol.",

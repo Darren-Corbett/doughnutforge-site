@@ -259,7 +259,7 @@ export default {
   "roadmap.v31.messages": "Privata meddelanden: skriv ett meddelande, lägg till foton, videor eller filer och skicka det som en liten fil. Bara du och de personer du väljer kan öppna det.",
   "roadmap.v31.unlocked": "Ett meddelande sparas aldrig dekrypterat: det visas på skärmen bara medan det är öppet.",
   "roadmap.v31.verify": "Verifiera en kontakt en gång med en kort kod som du själv skickar vidare, och vet att det verkligen är den personen.",
-  "roadmap.v31.layer": "Allt du sedan skickar till den personen får ett andra lås, så snart dina enheter är uppdaterade. Det ställs in via appens befintliga kryptering.",
+  "roadmap.v31.layer": "Allt du sedan skickar till den personen får ett andra lås. Det ställs in via appens befintliga kryptering.",
   "roadmap.v32.title": "Doughnut Forge 3.2",
   "roadmap.v32.text": "Delar, och nycklar som hela tiden byts.",
   "roadmap.v32.messages": "Om du vill kan du skicka ett meddelande som tre delar längs olika vägar. Så länge de färdas var för sig förblir det privat, även om krypteringen en dag knäcks.",

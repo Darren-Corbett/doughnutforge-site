@@ -263,7 +263,7 @@ export default {
   "roadmap.v31.messages": "Yksityiset viestit: kirjoita viesti, lisää kuvia, videoita tai tiedostoja ja lähetä se pienenä tiedostona. Vain sinä ja valitsemasi henkilöt voivat avata sen.",
   "roadmap.v31.unlocked": "Viestiä ei koskaan tallenneta salaus purettuna: se näkyy näytöllä vain silloin, kun se on auki.",
   "roadmap.v31.verify": "Varmenna yhteystieto kerran lyhyellä koodilla, jonka välität itse, ja tiedät, että kyse on todella hänestä.",
-  "roadmap.v31.layer": "Kaikki, mitä sen jälkeen lähetät hänelle, saa toisen lukon, kun laitteesi ovat ajan tasalla. Se otetaan käyttöön sovelluksen nykyisen salauksen kautta.",
+  "roadmap.v31.layer": "Kaikki, mitä sen jälkeen lähetät hänelle, saa toisen lukon. Se otetaan käyttöön sovelluksen nykyisen salauksen kautta.",
   "roadmap.v32.title": "Doughnut Forge 3.2",
   "roadmap.v32.text": "Osia ja jatkuvasti vaihtuvia avaimia.",
   "roadmap.v32.messages": "Halutessasi voit lähettää viestin kolmena osana eri reittejä. Niin kauan kuin osat kulkevat erikseen, viesti pysyy yksityisenä, vaikka salaus joskus murrettaisiin.",

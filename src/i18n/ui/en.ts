@@ -335,7 +335,7 @@ export default {
   "roadmap.v31.messages": "Private messages: write a message, add photos, videos or files, and send it as a small file. Only you and the people you choose can open it.",
   "roadmap.v31.unlocked": "A message is never saved unlocked: it shows on screen only while it is open.",
   "roadmap.v31.verify": "Verify a contact once with a short code you pass on yourself, and know it is really them.",
-  "roadmap.v31.layer": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption.",
+  "roadmap.v31.layer": "Everything you send them then gets a second lock. It is set up through the app's existing encryption.",
   "roadmap.v32.title": "Doughnut Forge 3.2",
   "roadmap.v32.text": "Pieces, and keys that keep changing.",
   "roadmap.v32.messages": "If you choose, send a message as three pieces by different routes. As long as they travel separately, it stays private even if encryption is one day broken.",

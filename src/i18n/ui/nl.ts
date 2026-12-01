@@ -242,7 +242,7 @@ export default {
   "roadmap.v31.messages": "Privéberichten: schrijf een bericht, voeg foto’s, video’s of bestanden toe en stuur het als klein bestand. Alleen u en de personen die u kiest, kunnen het openen.",
   "roadmap.v31.unlocked": "Een bericht wordt nooit ontsleuteld opgeslagen: het staat alleen op het scherm zolang het open is.",
   "roadmap.v31.verify": "Verifieer een contact één keer met een korte code die u zelf doorgeeft, en weet dat het echt die persoon is.",
-  "roadmap.v31.layer": "Alles wat u die persoon daarna stuurt, krijgt een tweede slot, zodra uw apparaten up-to-date zijn. Het wordt ingesteld via de bestaande versleuteling van de app.",
+  "roadmap.v31.layer": "Alles wat u die persoon daarna stuurt, krijgt een tweede slot. Het wordt ingesteld via de bestaande versleuteling van de app.",
   "roadmap.v32.title": "Doughnut Forge 3.2",
   "roadmap.v32.text": "Stukken, en sleutels die steeds veranderen.",
   "roadmap.v32.messages": "Als u wilt, stuurt u een bericht in drie stukken via verschillende wegen. Zolang ze apart reizen, blijft het privé, zelfs als versleuteling ooit wordt gekraakt.",

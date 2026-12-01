@@ -261,7 +261,7 @@ export default {
   "roadmap.v31.messages": "Mesej peribadi: tulis mesej, tambahkan foto, video atau fail, dan hantarkannya sebagai fail kecil. Hanya anda dan orang yang anda pilih boleh membukanya.",
   "roadmap.v31.unlocked": "Mesej tidak pernah disimpan dalam bentuk dinyahsulit: ia dipaparkan pada skrin hanya semasa ia dibuka.",
   "roadmap.v31.verify": "Sahkan kenalan sekali dengan kod pendek yang anda sampaikan sendiri, dan ketahui bahawa itu benar-benar orangnya.",
-  "roadmap.v31.layer": "Semua yang anda hantar kepadanya selepas itu mendapat mangga kedua, sebaik sahaja peranti anda dikemas kini. Ia disediakan melalui penyulitan sedia ada aplikasi.",
+  "roadmap.v31.layer": "Semua yang anda hantar kepadanya selepas itu mendapat mangga kedua. Ia disediakan melalui penyulitan sedia ada aplikasi.",
   "roadmap.v32.title": "Doughnut Forge 3.2",
   "roadmap.v32.text": "Kepingan, dan kunci yang sentiasa berubah.",
   "roadmap.v32.messages": "Jika anda mahu, hantar mesej sebagai tiga kepingan melalui laluan berbeza. Selagi kepingan itu dihantar berasingan, mesej kekal peribadi walaupun penyulitan dipecahkan suatu hari nanti.",

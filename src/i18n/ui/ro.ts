@@ -254,7 +254,7 @@ export default {
   "roadmap.v31.messages": "Mesaje private: scrie un mesaj, adaugă fotografii, videoclipuri sau fișiere și trimite-l ca fișier mic. Doar tu și persoanele pe care le alegi îl puteți deschide.",
   "roadmap.v31.unlocked": "Un mesaj nu este salvat niciodată decriptat: apare pe ecran doar cât timp este deschis.",
   "roadmap.v31.verify": "Verifică o dată un contact cu un cod scurt pe care îl transmiți chiar tu și vei ști că este într-adevăr persoana respectivă.",
-  "roadmap.v31.layer": "Tot ce îi trimiți apoi primește un al doilea lacăt, imediat ce dispozitivele tale sunt actualizate. Este configurat prin criptarea existentă a aplicației.",
+  "roadmap.v31.layer": "Tot ce îi trimiți apoi primește un al doilea lacăt. Este configurat prin criptarea existentă a aplicației.",
   "roadmap.v32.title": "Doughnut Forge 3.2",
   "roadmap.v32.text": "Bucăți și chei care se schimbă mereu.",
   "roadmap.v32.messages": "Dacă vrei, trimite un mesaj în trei bucăți, pe căi diferite. Cât timp călătoresc separat, rămâne privat chiar dacă într-o zi criptarea este spartă.",
