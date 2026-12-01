@@ -395,6 +395,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Blocking findings fixed and re-checked: no-break space before the colon in v31.messages and v31.unlocked. Report: ~/forge-work/roadmap-1130/review-A.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -810,6 +816,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -1144,6 +1156,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -1528,6 +1546,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -1929,6 +1953,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-B.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -2282,6 +2312,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-B.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -2642,6 +2678,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Blocking findings fixed and re-checked: v4.split reworded (Del read as Share). Report: ~/forge-work/roadmap-1130/review-A.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -3078,6 +3120,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -3444,6 +3492,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-B.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -3838,6 +3892,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-B.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Blocking finding fixed and re-checked: 'Twoje' capitalised, as on the rest of the site. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -4283,6 +4343,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -4710,6 +4776,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -5156,6 +5228,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-B.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -5580,6 +5658,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Blocking findings fixed and re-checked: v32.messages and v32.files: \"в тайне\" instead of \"личным\". Report: ~/forge-work/roadmap-1130/review-B.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -5993,6 +6077,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -6404,6 +6494,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Blocking findings fixed and re-checked: v32.messages and v32.files: \"в таємниці\" instead of \"особистим\". Report: ~/forge-work/roadmap-1130/review-B.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -6775,6 +6871,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -7164,6 +7266,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-B.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -7589,6 +7697,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-B.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -7958,6 +8072,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Blocking finding fixed and re-checked: 'なれば' (if) changed to 'なると' (once). Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -8334,6 +8454,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-B.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -8730,6 +8856,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-B.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -9155,6 +9287,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -9532,6 +9670,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -9921,6 +10065,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review A), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-A.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -10304,6 +10454,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-B.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -10679,6 +10835,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Blocking findings fixed and re-checked: v32.text and v32.keys: คีย์ for keys. Report: ~/forge-work/roadmap-1130/review-B.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Blocking findings fixed and re-checked: OS-only 'เวอร์ชันล่าสุด' changed to 'อัปเดตแล้ว'; the clause joined to the first sentence. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   },
@@ -11095,6 +11257,12 @@
         "severity": "note",
         "issue": "Reviewed 30 November 2026 by an independent subagent (roadmap-1440 review B), with back-translations, glossary, address form and the sender rule: no blocking findings left. Report: ~/forge-work/roadmap-1130/review-B.md.",
         "backTranslation": "Pieces, and keys that keep changing."
+      },
+      {
+        "key": "roadmap.v31.layer (1 Dec)",
+        "severity": "note",
+        "issue": "1 December 2026: the owner's new English line (\"once your devices are up to date\"; 'automatically, with nothing to manage' removed). Reviewed by independent subagents with back-translations: 'up to date' keeps both meanings (the app updated, the devices brought up to date) and 'once' reads as 'as soon as'; no blocking findings left. Report: ~/forge-work/roadmap-1130/layer-1201/review.md.",
+        "backTranslation": "Everything you send them then gets a second lock, once your devices are up to date. It is set up through the app's existing encryption."
       }
     ]
   }
