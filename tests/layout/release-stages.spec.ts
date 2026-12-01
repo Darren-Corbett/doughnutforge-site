@@ -472,3 +472,18 @@ test("harvest post: the audit line from 3.0", async ({ page }) => {
     await expect(main).not.toContainText("A full security review is planned");
   }
 });
+
+// The comparison posts' audit line follows the Security page from 3.0, as the harvest post does (owner, 1 December 2026)
+for (const slug of ["doughnut-forge-vs-veracrypt", "doughnut-forge-vs-cryptomator"]) {
+  test(`${slug}: the audit line from 3.0`, async ({ page }) => {
+    await page.goto(`/blog/${slug}/`);
+    const main = page.locator("main");
+    if (v3()) {
+      await expect(main).toContainText("Doughnut Forge has not had an independent security audit. A full security review is planned.");
+      await expect(main).not.toContainText("independent security audit yet");
+    } else {
+      await expect(main).toContainText("It has had no independent security audit yet.");
+      await expect(main).not.toContainText("A full security review is planned");
+    }
+  });
+}
