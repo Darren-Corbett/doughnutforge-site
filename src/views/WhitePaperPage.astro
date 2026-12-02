@@ -7,7 +7,7 @@
 import { getEntry, render } from "astro:content";
 import PageHero from "../components/PageHero.astro";
 import Prose from "../components/Prose.astro";
-import type { Language } from "../i18n";
+import { useStrings, type Language } from "../i18n";
 import Base from "../layouts/Base.astro";
 
 interface Props {
@@ -16,32 +16,52 @@ interface Props {
 const { lang } = Astro.props;
 const paper = await getEntry("whitePaper", lang.code);
 if (!paper) throw new Error(`No white paper in src/content/white-paper/${lang.code}.md`);
-const { Content } = await render(paper);
+const { Content, headings } = await render(paper);
+const { t } = useStrings(lang.code);
+// The contents list beside the text on wide screens: the paper's sections
+const sections = headings.filter((h) => h.depth === 2);
 const base = lang.code === "en" ? "" : `/${lang.path}`;
 const pdf = `${base}/security/white-paper/doughnut-forge-white-paper-${lang.code}.pdf`;
 ---
 
 <Base lang={lang} title={paper.data.title} description={paper.data.description}>
-  <PageHero title={paper.data.title} lead={paper.data.lead} />
-  <div class="section">
-    {
-      paper.data.reference && (
-        <p class="reference">
-          {paper.data.reference}{" "}
-          <a href="/security/white-paper/" hreflang="en" lang="en">
-            English
-          </a>
-        </p>
-      )
-    }
-    <p class="pdf"><a href={pdf}>{paper.data.pdf}</a></p>
-    <div class="paper">
-      <Prose sheet="wide">
-        <Content />
-      </Prose>
+  <PageHero title={paper.data.title} lead={paper.data.lead} column="reading-column has-contents" />
+  <div class="section reading-column has-contents">
+    <div class="layout">
+      <nav class="contents" aria-labelledby="paper-contents">
+        <p id="paper-contents" class="contents-title">{t("technical.toc")}</p>
+        <ol>
+          {
+            sections.map((h) => (
+              <li>
+                <a href={`#${h.slug}`}>{h.text}</a>
+              </li>
+            ))
+          }
+        </ol>
+      </nav>
+      <div>
+        {
+          paper.data.reference && (
+            <p class="reference">
+              {paper.data.reference}{" "}
+              <a href="/security/white-paper/" hreflang="en" lang="en">
+                English
+              </a>
+            </p>
+          )
+        }
+        <p class="pdf"><a href={pdf}>{paper.data.pdf}</a></p>
+        <div class="paper">
+          <Prose sheet="reading">
+            <Content />
+          </Prose>
+        </div>
+      </div>
     </div>
   </div>
   <script is:inline src="/scripts/white-paper-tables.js" defer></script>
+  <script is:inline src="/scripts/white-paper-contents.js" defer></script>
 </Base>
 
 <style>
@@ -109,7 +129,72 @@ const pdf = `${base}/security/white-paper/doughnut-forge-white-paper-${lang.code
     max-width: 100%;
     height: auto;
   }
+  /* From 1200px a sticky contents list sits beside the text, and the two are
+     centred together (owner, 2 December 2026). Narrower, the list is not shown:
+     the paper's own Overview leads into the sections. */
+  .contents {
+    display: none;
+  }
+  @media (min-width: 1200px) {
+    .layout {
+      display: grid;
+      grid-template-columns: 15rem minmax(0, 45rem);
+      column-gap: 48px;
+    }
+    .contents {
+      display: block;
+      position: sticky;
+      top: 24px;
+      align-self: start;
+      max-height: calc(100vh - 48px);
+      overflow-y: auto;
+      font-size: 15px;
+      line-height: 1.4;
+    }
+    .contents-title {
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 8px;
+    }
+    .contents a {
+      display: block;
+      padding: 6px 0;
+      color: #475569;
+      font-weight: 600;
+    }
+    .contents a:hover {
+      color: var(--ink-blue);
+      text-decoration: underline;
+    }
+    /* The section being read (white-paper-contents.js): blue ink and a bar beside it */
+    .contents a[aria-current] {
+      color: var(--ink-blue);
+      font-weight: 800;
+      border-inline-start: 3px solid;
+      padding-inline-start: 10px;
+    }
+  }
+  @media (min-width: 1200px) and (prefers-color-scheme: dark) {
+    .contents-title {
+      color: #fff;
+    }
+    .contents a {
+      color: #cbd5e1;
+    }
+  }
+  /* Wide screens: tables fill the text column (cells wrap, so they fit it), and
+     code-block diagrams keep space from the text above and below (owner, 2 December 2026) */
+  @media (min-width: 1024px) {
+    .paper :global(table) {
+      display: table;
+      width: 100%;
+    }
+    .paper :global(pre) {
+      margin-block: 20px;
+    }
+  }
   @media print {
+    .contents,
     .pdf {
       display: none;
     }

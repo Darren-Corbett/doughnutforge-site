@@ -206,7 +206,7 @@
 
   .section {
     container-type: inline-size;
-    max-width: 72rem;
+    max-width: var(--column, 72rem);
     margin-inline: auto;
     padding: 56px 16px;
   }
@@ -312,6 +312,20 @@
   @media (min-width: 768px) {
     .section {
       padding: 80px 24px;
+    }
+  }
+  /* Long reading pages (blog posts, the white paper): on wide screens the title
+     and the text share one centred column of 720px. The 48px is the band's and
+     the section's side padding (owner, 2 December 2026) */
+  @media (min-width: 1024px) {
+    .reading-column {
+      --column: calc(45rem + 48px);
+    }
+  }
+  /* The white paper adds a 15rem contents list and a 48px gap from 1200px */
+  @media (min-width: 1200px) {
+    .reading-column.has-contents {
+      --column: calc(60rem + 96px);
     }
   }
 

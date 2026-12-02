@@ -59,15 +59,15 @@ const article = {
   article={{ published: date, modified: updated }}
   feed={!draft}
 >
-  <PageHero title={title}>
+  <PageHero title={title} column="reading-column">
     <a slot="above" class="back" href={localePath(lang.code, "blog/")}>{t("blog.title")}</a>
     <p class="byline">
       <time datetime={date.toISOString().slice(0, 10)}>{dateText}</time>
       {draft && <span class="draft">{t("blog.draft")}</span>}
     </p>
   </PageHero>
-  <div class="section">
-    <Prose sheet="wide">
+  <div class="section reading-column">
+    <Prose sheet="reading">
       <slot />
     </Prose>
     <aside class="cta" aria-labelledby="post-cta">
@@ -113,6 +113,11 @@ const article = {
   @media (prefers-color-scheme: dark) {
     .cta {
       border: 2px solid #38444d;
+    }
+  }
+  @media (min-width: 1024px) {
+    .cta {
+      max-width: none;
     }
   }
   .cta h2 {

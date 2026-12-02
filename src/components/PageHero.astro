@@ -6,16 +6,19 @@ interface Props {
   /** A short second line in the blue ink, like the home page tagline */
   tagline?: string;
   lead?: string;
+  /** Classes that set the band's column, such as "reading-column", so the title
+      lines up with the text below */
+  column?: string;
   /** Marks the title and lead for the privacy wording check (data-policy) */
   policyKeys?: { title: string; lead: string };
   /** Title and lead hold trusted HTML (the privacy policy's entities) */
   html?: boolean;
 }
-const { title, tagline, lead, policyKeys, html = false } = Astro.props;
+const { title, tagline, lead, column, policyKeys, html = false } = Astro.props;
 ---
 
 <section class="page-hero" aria-labelledby="page-title">
-  <div class="inner">
+  <div class:list={["inner", column]}>
     {Astro.slots.has("above") && <div class="above"><slot name="above" /></div>}
     {
       html ? (
@@ -39,7 +42,7 @@ const { title, tagline, lead, policyKeys, html = false } = Astro.props;
   }
   .inner {
     container-type: inline-size;
-    max-width: 72rem;
+    max-width: var(--column, 72rem);
     margin-inline: auto;
     padding: 36px 16px 44px;
   }
