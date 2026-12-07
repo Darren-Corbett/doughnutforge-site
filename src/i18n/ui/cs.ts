@@ -54,7 +54,7 @@ export default {
   "download.coming": "Plánováno: {platforms}.",
   "download.availability": "Dostupnost závisí na vaší zemi nebo oblasti.",
   "hello.title": "Někdo, koho znáte, vám poslal svou kontaktní kartu",
-  "hello.card": "Díky této kartě můžete této osobě posílat soubory, které otevře jen ona.",
+  "hello.card": "Díky této kartě můžete této osobě posílat soubory, které může otevřít jen ona.",
   "hello.next": "Stáhněte si aplikaci a pak v ní tuto kartu otevřete.",
   "button.getApp": "Získat Doughnut Forge",
   "status.comingSoon": "Plánováno",

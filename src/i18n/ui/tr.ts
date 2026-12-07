@@ -51,7 +51,7 @@ export default {
   "download.coming": "Planlanıyor: {platforms}.",
   "download.availability": "Kullanılabilirlik ülkenize veya bölgenize göre değişir.",
   "hello.title": "Tanıdığınız biri size kişi kartını gönderdi",
-  "hello.card": "Bu kartla ona, yalnızca onun açabileceği dosyalar gönderebilirsiniz.",
+  "hello.card": "Bu kartla ona yalnızca onun açabileceği dosyalar gönderebilirsiniz.",
   "hello.next": "Uygulamayı indirin, sonra bu kartı uygulamada açın.",
   "button.getApp": "Doughnut Forge'u edinin",
   "status.comingSoon": "Planlanıyor",

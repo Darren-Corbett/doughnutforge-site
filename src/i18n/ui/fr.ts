@@ -49,7 +49,7 @@ export default {
   "download.coming": "Prévu : {platforms}.",
   "download.availability": "La disponibilité dépend de votre pays ou de votre région.",
   "hello.title": "Une personne que vous connaissez vous a envoyé sa carte de contact",
-  "hello.card": "Avec cette carte, vous pouvez lui envoyer des fichiers que personne d’autre ne peut ouvrir.",
+  "hello.card": "Avec cette carte, vous pouvez lui envoyer des fichiers que seule cette personne peut ouvrir.",
   "hello.next": "Installez l’app, puis ouvrez cette carte dedans.",
   "button.getApp": "Obtenir Doughnut Forge",
   "status.comingSoon": "Prévu",
