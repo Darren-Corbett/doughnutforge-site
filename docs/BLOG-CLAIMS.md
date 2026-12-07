@@ -628,3 +628,28 @@ Not claimed: algorithm names, how hard the maths is, prices, dates in the text, 
 | 17.D1 | No claim about Doughnut Forge in the text; the closing box only; links to the hackers post (not repeating its phishing part) | `blog.cta.*`; backlog limits | repo |
 
 Not claimed: the NCSC's email reporting address in the text; how many scams use AI; any figures; Action Fraud (renamed Report Fraud on the NCSC's pages).
+
+## Post 18: How to talk to your parents about online scams (draft)
+`src/content/blog/en/how-to-talk-to-your-parents-about-scams.mdx`, phrase "how to protect elderly parents from scams". Backlog row S-AI7 (series "AI and your personal data"). Drafted 7 December 2026, `draft: true` until the owner's yes; every source opened live on that day (Take Five's page opened in full this time). Links to S-AI2 and S-AI3 are added once they are live (backlog limit). Sources: AU = [Age UK: Scams and fraud](https://www.ageuk.org.uk/information-advice/money-legal/scams-fraud/); AP = [Age UK: Phone scams](https://www.ageuk.org.uk/information-advice/money-legal/scams-fraud/phone-scams/) (last updated 5 November 2026); AV = [Age UK: Support for scam victims](https://www.ageuk.org.uk/information-advice/money-legal/scams-fraud/support-for-scam-victims/) (last updated 3 November 2026); TF = [Take Five to Stop Fraud](https://www.takefive-stopfraud.org.uk/); RT, RE, RC as in post 17.
+
+| # | Claim in the post | Source | Checked |
+|---|---|---|---|
+| 18.1 | "anyone can be scammed" | AV (exact) | 2026-12-07 |
+| 18.2 | "Take a moment to stop and think before parting with your money or information." | TF (exact) | 2026-12-07 |
+| 18.3 | "It's OK to pause, hang up and call the person back on a number you already have for them." | AP (exact) | 2026-12-07 |
+| 18.4 | Call back on a different phone or wait 10 to 15 minutes; "scammers can keep your phone line open even after you've hung up" | AP (exact) | 2026-12-07 |
+| 18.5 | Banks and police never ask for your PIN, to hand your card to a courier, or to move money; "A genuine organisation will never ask you for these details over the phone." | AP ("Your bank would never do this"; "The police would never ask you to take part in an investigation like this"; exact quote) | 2026-12-07 |
+| 18.6 | Use the official website or the number on the back of the card, not the message; reach your bank on 159 | AP ("calling the centralised number 159" or the number on the back of your card); SS (post 17) | 2026-12-07 |
+| 18.7 | Being "rude" "might be the safest thing you can do" | TF (exact) | 2026-12-07 |
+| 18.8 | "some phones have call-blocking features to stop unwanted calls" | AP (exact) | 2026-12-07 |
+| 18.9 | The Telephone Preference Service is free and cuts cold calls; it "won't necessarily block all scammers" | AP (exact) | 2026-12-07 |
+| 18.10 | Forward scam texts to 7726 (most UK phone companies, free); report scam emails on the NCSC's page | RT; RE | 2026-12-07 |
+| 18.11 | "nothing to feel embarrassed about"; talking about it helps | AV ("It's nothing to feel embarrassed about"; "it's important to reach out and talk about what's happened") | 2026-12-07 |
+| 18.12 | Contact your bank "immediately" if you think you have been scammed | TF ("Contact your bank immediately if you think you've been scammed") | 2026-12-07 |
+| 18.13 | Report Fraud at reportfraud.police.uk or 0300 123 2040 (England, Wales and Northern Ireland); Police Scotland on 101 | TF; AV; RC | 2026-12-07 |
+| 18.14 | Age UK Advice Line 0800 678 1602, 8am to 7pm, every day of the year | AU; AV ("open 8am-7pm, 365 days a year") | 2026-12-07 |
+| 18.15 | Victim Support: free, confidential support in England and Wales | AV ("24/7 free and confidential support to victims and witnesses of crime in England and Wales") | 2026-12-07 |
+| R18.1 | *Reasoning:* the conversation advice (two-way, short and often, the trick not the person, "ring me first"), the FAQ answers, and acting quickly | general advice, consistent with AV and TF | 2026-12-07 |
+| 18.D1 | No claim about Doughnut Forge in the text; the closing box only; links to the hackers post | `blog.cta.*`; backlog row S-AI7 | repo |
+
+Not claimed: who is targeted most; any figures; any product or service beyond the free ones named.
