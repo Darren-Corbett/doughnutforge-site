@@ -18,7 +18,7 @@ import Send from "@lucide/astro/icons/send";
 
 **VeraCrypt** makes encrypted volumes. A volume can be a container, which is a normal file that can sit on any storage, or a whole disk, USB drive or memory stick. On Windows it can also encrypt the drive the computer starts from. You mount a volume with its password, and you can also use keyfiles or a PIM (an extra number you enter with it). Nothing can be decrypted without the correct password or key.
 
-**Doughnut Forge** locks one file or one note at a time. When you encrypt it, you choose who can open it, from your contacts. Each of them opens it with their own identity, so there is no file password to send. You can then keep the locked file on your device, put it in a cloud folder, or send it by email, in a messaging app or on a USB stick.
+**Doughnut Forge** locks <Stage until="v31">one file or one note at a time</Stage><Stage from="v31">one file or one message at a time</Stage>. When you encrypt it, you choose who can open it, from your contacts. Each of them opens it with their own identity, so there is no file password to send. You can then keep the locked file on your device, put it in a cloud folder, or send it by email, in a messaging app or on a USB stick.
 
 <Compare
   caption="VeraCrypt encrypts a drive or a container you mount. Doughnut Forge encrypts a file for chosen people, wherever it goes."
@@ -49,7 +49,7 @@ import Send from "@lucide/astro/icons/send";
 
 ## Where Doughnut Forge is the better choice
 
-- **You want to send a file to particular people.** You choose who can open each file or note, and each of them opens it with their own identity. To share a VeraCrypt container, each person mounts it on their own computer, so each of them needs its password.
+- **You want to send a file to particular people.** You choose who can open <Stage until="v31">each file or note</Stage><Stage from="v31">each file or message</Stage>, and each of them opens it with their own identity. To share a VeraCrypt container, each person mounts it on their own computer, so each of them needs its password.
 - **You want to send it any way you like.** A locked file can go by email, in a messaging app, in a cloud folder or on a USB stick. Only the people you chose can open it. They need Doughnut Forge to open it.
 - **You use an iPhone or iPad.** VeraCrypt has no official mobile app. Doughnut Forge is available for iPhone and iPad<Stage from="android">, Android</Stage>, Mac and Windows<Stage until="android">, and an Android version is planned</Stage>. On <Stage until="android">iPhone and iPad</Stage><Stage from="android">iPhone, iPad and Android</Stage> it encrypts <Stage until="mobileFree">files and text</Stage><Stage from="mobileFree">text, and files with the one in-app purchase</Stage>. Whole folders can be encrypted on a computer.
 - **You want no account and no servers.** Doughnut Forge needs no account and has no servers. It works entirely on your device, even without an internet connection.

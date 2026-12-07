@@ -45,5 +45,8 @@
   "home.phones.title": "Baharu dalam Doughnut Forge 2.",
   "home.phones.text": "Rupa baharu, permulaan yang lebih mudah, dan cara untuk masuk semula jika anda terlupa kata laluan. Pada iPhone, iPad, Mac dan Windows.",
   "security.audit.text": "Doughnut Forge belum menjalani audit keselamatan bebas. Satu audit telah dirancang.",
-  "security.audit.title": "Belum diaudit"
+  "security.audit.title": "Belum diaudit",
+  "technical.text.title": "Menyalin mesej tersulit sebagai teks",
+  "technical.text.intro": "Mesej yang disulitkan ialah teks biasa: Base64 standard di antara baris BEGIN FORGE ENCLAVE dan baris END FORGE ENCLAVE. Ia boleh ditampal ke dalam e-mel, sembang atau hantaran.",
+  "home.specimen.cipherLabel": "Nota yang sama, disulitkan: aksara rawak yang tidak boleh dibaca."
 }

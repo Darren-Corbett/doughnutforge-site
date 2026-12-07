@@ -45,5 +45,8 @@
   "home.phones.title": "Doughnut Forge 2'deki yenilikler.",
   "home.phones.text": "Yeni bir görünüm, daha kolay bir başlangıç ve parolanızı unutursanız geri dönmenin bir yolu. iPhone, iPad, Mac ve Windows'ta.",
   "security.audit.text": "Doughnut Forge henüz bağımsız bir güvenlik denetiminden geçmedi. Bir denetim planlanıyor.",
-  "security.audit.title": "Henüz denetlenmedi"
+  "security.audit.title": "Henüz denetlenmedi",
+  "technical.text.title": "Şifreli bir mesajı metin olarak kopyalama",
+  "technical.text.intro": "Şifreli bir mesaj düz metindir: bir BEGIN FORGE ENCLAVE satırı ile bir END FORGE ENCLAVE satırı arasında standart Base64. Bir e-postaya, sohbete veya gönderiye yapıştırılabilir.",
+  "home.specimen.cipherLabel": "Aynı notun şifrelenmiş hâli: okunamayan rastgele karakterler."
 }

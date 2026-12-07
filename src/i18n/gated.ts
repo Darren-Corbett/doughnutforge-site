@@ -103,4 +103,9 @@ export const gated: Partial<Record<UiKey, Stage>> = {
   "hello.title": "hello",
   "hello.card": "hello",
   "hello.next": "hello",
+
+  // 3.1: messages are sent as files; copied text from an earlier version still opens; "message", not "note" (Darren, 7 December 2026)
+  "technical.text.title": "v31",
+  "technical.text.intro": "v31",
+  "home.specimen.cipherLabel": "v31",
 };

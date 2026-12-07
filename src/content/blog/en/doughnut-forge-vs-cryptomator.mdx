@@ -18,7 +18,7 @@ import Send from "@lucide/astro/icons/send";
 
 **Cryptomator** makes a vault: an encrypted folder that you keep inside a folder your cloud service syncs, such as Dropbox, Google Drive or OneDrive. You unlock the vault with its password, and it appears as a drive you work in like a USB stick. What syncs to the cloud stays encrypted, including the file names, and the folder structure is hidden.
 
-**Doughnut Forge** locks one file or one note at a time. When you encrypt it, you choose who can open it, from your contacts. Each of them opens it with their own identity, so there is no file password to send. You can then keep the locked file on your device, put it in a cloud folder, or send it by email, in a messaging app or on a USB stick.
+**Doughnut Forge** locks <Stage until="v31">one file or one note at a time</Stage><Stage from="v31">one file or one message at a time</Stage>. When you encrypt it, you choose who can open it, from your contacts. Each of them opens it with their own identity, so there is no file password to send. You can then keep the locked file on your device, put it in a cloud folder, or send it by email, in a messaging app or on a USB stick.
 
 <Compare
   caption="Cryptomator encrypts a folder you sync. Doughnut Forge encrypts a file for chosen people, wherever it goes."
@@ -49,7 +49,7 @@ import Send from "@lucide/astro/icons/send";
 
 ## Where Doughnut Forge is the better choice
 
-- **You want to send a file to particular people.** You choose who can open each file or note, and each of them opens it with their own identity. There is no file password to send or keep in step.
+- **You want to send a file to particular people.** You choose who can open <Stage until="v31">each file or note</Stage><Stage from="v31">each file or message</Stage>, and each of them opens it with their own identity. There is no file password to send or keep in step.
 - **You want to send it any way you like.** A locked file can go by email, in a messaging app, in a cloud folder or on a USB stick. Only the people you chose can open it. They need Doughnut Forge to open it.
 - **You want an app made for iPhone and iPad.** Doughnut Forge is available for iPhone and iPad<Stage from="android">, Android</Stage>, Mac and Windows<Stage until="android">, and an Android version is planned</Stage>. On <Stage until="android">iPhone and iPad</Stage><Stage from="android">iPhone, iPad and Android</Stage> it encrypts <Stage until="mobileFree">files and text</Stage><Stage from="mobileFree">text, and files with the one in-app purchase</Stage>. Whole folders can be encrypted on a computer.
 - **You want no account and no servers.** Doughnut Forge needs no account and has no servers. It works entirely on your device, even without an internet connection.
@@ -75,6 +75,6 @@ import Send from "@lucide/astro/icons/send";
 
 ## You can use both
 
-They do not compete for the same job. You could keep a Cryptomator vault for the folder you sync, and use Doughnut Forge when a single file or note has to reach someone else. To see how sending works, read [How to share encrypted files with someone you trust](/blog/share-encrypted-files/).
+They do not compete for the same job. You could keep a Cryptomator vault for the folder you sync, and use Doughnut Forge when <Stage until="v31">a single file or note</Stage><Stage from="v31">a single file or message</Stage> has to reach someone else. To see how sending works, read [How to share encrypted files with someone you trust](/blog/share-encrypted-files/).
 
 Product names are trademarks of their owners.

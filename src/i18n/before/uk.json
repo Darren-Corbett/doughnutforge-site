@@ -45,5 +45,8 @@
   "home.phones.title": "Нове в Doughnut Forge 2.",
   "home.phones.text": "Новий вигляд, простіший початок і спосіб повернутися, якщо ви забули пароль. На iPhone, iPad, Mac і Windows.",
   "security.audit.text": "Doughnut Forge ще не проходив незалежного аудиту безпеки. Його заплановано.",
-  "security.audit.title": "Аудиту ще не було"
+  "security.audit.title": "Аудиту ще не було",
+  "technical.text.title": "Копіювання зашифрованого повідомлення як тексту",
+  "technical.text.intro": "Зашифроване повідомлення — це звичайний текст: стандартний Base64 між рядком BEGIN FORGE ENCLAVE і рядком END FORGE ENCLAVE. Його можна вставити в електронний лист, чат або допис.",
+  "home.specimen.cipherLabel": "Та сама нотатка в зашифрованому вигляді: нечитабельні випадкові символи."
 }

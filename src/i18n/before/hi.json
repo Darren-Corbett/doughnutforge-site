@@ -45,5 +45,8 @@
   "home.phones.title": "Doughnut Forge 2 में नया।",
   "home.phones.text": "नया रूप, आसान शुरुआत, और पासवर्ड भूल जाने पर वापस आने का एक तरीका। iPhone, iPad, Mac और Windows पर।",
   "security.audit.text": "Doughnut Forge का अभी तक कोई स्वतंत्र सुरक्षा ऑडिट नहीं हुआ है। एक ऑडिट की योजना है।",
-  "security.audit.title": "अभी ऑडिट नहीं हुआ"
+  "security.audit.title": "अभी ऑडिट नहीं हुआ",
+  "technical.text.title": "एन्क्रिप्ट किए गए संदेश को टेक्स्ट के रूप में कॉपी करना",
+  "technical.text.intro": "एन्क्रिप्ट किया गया संदेश सादा टेक्स्ट होता है: BEGIN FORGE ENCLAVE लाइन और END FORGE ENCLAVE लाइन के बीच मानक Base64। इसे किसी ईमेल, चैट या पोस्ट में पेस्ट किया जा सकता है।",
+  "home.specimen.cipherLabel": "वही नोट, एन्क्रिप्ट किया हुआ: बेतरतीब अक्षर जिन्हें पढ़ा नहीं जा सकता।"
 }

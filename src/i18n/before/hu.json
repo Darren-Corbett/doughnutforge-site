@@ -45,5 +45,8 @@
   "home.phones.title": "Újdonságok a Doughnut Forge 2-ben.",
   "home.phones.text": "Új megjelenés, könnyebb kezdés, és visszaút, ha elfelejted a jelszavadat. iPhone-on, iPaden, Macen és Windowson.",
   "security.audit.text": "A Doughnut Forge még nem esett át független biztonsági auditon. Ez a tervek között szerepel.",
-  "security.audit.title": "Még nem auditált"
+  "security.audit.title": "Még nem auditált",
+  "technical.text.title": "Titkosított üzenet másolása szövegként",
+  "technical.text.intro": "A titkosított üzenet egyszerű szöveg: szabványos Base64 egy BEGIN FORGE ENCLAVE sor és egy END FORGE ENCLAVE sor között. Beilleszthető e-mailbe, csevegésbe vagy bejegyzésbe.",
+  "home.specimen.cipherLabel": "Ugyanaz a jegyzet titkosítva: olvashatatlan, véletlenszerű karakterek."
 }

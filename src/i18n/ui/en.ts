@@ -37,7 +37,7 @@ export default {
   "home.specimen.stranger": "What anyone else sees",
   "home.specimen.contact": "What your contact sees",
   "home.specimen.note": "Hi Sam, the spare key is in the blue pot by the back door. The alarm code is 4071. See you on Friday.",
-  "home.specimen.cipherLabel": "The same note, encrypted: unreadable random characters.",
+  "home.specimen.cipherLabel": "The same message, encrypted: unreadable random characters.",
   "home.specimen.caption": "An illustration: real encrypted files hold far more characters than this.",
 
   "home.phones.title": "Simple from the start.",
@@ -503,9 +503,9 @@ export default {
   "technical.visible.format.label": "That it is a Doughnut Forge file, and its format version:",
   "technical.visible.format.text": "visible.",
   "technical.visible.older": "Every .vlt2 file made by an earlier version still opens in the current version.",
-  "technical.text.title": "Copying an encrypted message as text",
+  "technical.text.title": "Messages copied as text by an earlier version",
   "technical.text.intro":
-    "An encrypted message is plain text: standard Base64 between a BEGIN FORGE ENCLAVE line and an END FORGE ENCLAVE line. It can be pasted into an email, a chat or a post.",
+    "Messages are sent as files. A message copied as text by an earlier version is plain text: standard Base64 between a BEGIN FORGE ENCLAVE line and an END FORGE ENCLAVE line. It still opens with “Open a copied message”.",
   "technical.text.wrap.label": "Line wrapping is fine.",
   "technical.text.wrap.text": "Spaces and line breaks are ignored when the message is opened.",
   "technical.text.around.label": "Extra text around it is fine.",

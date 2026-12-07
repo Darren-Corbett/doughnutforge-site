@@ -45,5 +45,8 @@
   "home.phones.title": "Nowości w Doughnut Forge 2.",
   "home.phones.text": "Nowy wygląd, łatwiejszy start i sposób na powrót, gdy zapomnisz hasła. Na iPhonie, iPadzie, Macu i Windows.",
   "security.audit.text": "Niezależny audyt bezpieczeństwa Doughnut Forge jeszcze się nie odbył. Jest planowany.",
-  "security.audit.title": "Jeszcze bez audytu"
+  "security.audit.title": "Jeszcze bez audytu",
+  "technical.text.title": "Kopiowanie zaszyfrowanej wiadomości jako tekstu",
+  "technical.text.intro": "Zaszyfrowana wiadomość to zwykły tekst: standardowy Base64 między wierszem BEGIN FORGE ENCLAVE a wierszem END FORGE ENCLAVE. Można ją wkleić do e-maila, czatu lub posta.",
+  "home.specimen.cipherLabel": "Ta sama notatka po zaszyfrowaniu: nieczytelne, losowe znaki."
 }

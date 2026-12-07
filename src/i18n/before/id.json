@@ -45,5 +45,8 @@
   "home.phones.title": "Baru di Doughnut Forge 2.",
   "home.phones.text": "Tampilan baru, awal yang lebih mudah, dan cara untuk masuk kembali jika Anda lupa kata sandi. Di iPhone, iPad, Mac, dan Windows.",
   "security.audit.text": "Doughnut Forge belum menjalani audit keamanan independen. Audit sudah direncanakan.",
-  "security.audit.title": "Belum diaudit"
+  "security.audit.title": "Belum diaudit",
+  "technical.text.title": "Menyalin pesan terenkripsi sebagai teks",
+  "technical.text.intro": "Pesan terenkripsi adalah teks biasa: Base64 standar di antara baris BEGIN FORGE ENCLAVE dan baris END FORGE ENCLAVE. Pesan ini dapat ditempelkan ke email, obrolan, atau postingan.",
+  "home.specimen.cipherLabel": "Catatan yang sama, terenkripsi: karakter acak yang tidak dapat dibaca."
 }

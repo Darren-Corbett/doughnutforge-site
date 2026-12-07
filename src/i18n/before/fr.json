@@ -45,5 +45,8 @@
   "home.phones.title": "Nouveautés de Doughnut Forge 2.",
   "home.phones.text": "Une nouvelle apparence, un démarrage plus simple et un moyen de rentrer si vous oubliez votre mot de passe. Sur iPhone, iPad, Mac et Windows.",
   "security.audit.text": "Doughnut Forge n'a pas encore fait l'objet d'un audit de sécurité indépendant. Un audit est prévu.",
-  "security.audit.title": "Pas encore audité"
+  "security.audit.title": "Pas encore audité",
+  "technical.text.title": "Copier un message chiffré sous forme de texte",
+  "technical.text.intro": "Un message chiffré est du texte brut : du Base64 standard entre une ligne BEGIN FORGE ENCLAVE et une ligne END FORGE ENCLAVE. Il peut être collé dans un e-mail, une conversation ou une publication.",
+  "home.specimen.cipherLabel": "La même note, chiffrée : des caractères aléatoires illisibles."
 }

@@ -45,5 +45,8 @@
   "home.phones.title": "Nieuw in Doughnut Forge 2.",
   "home.phones.text": "Een nieuw uiterlijk, een makkelijkere start en een weg terug als u uw wachtwoord vergeet. Op iPhone, iPad, Mac en Windows.",
   "security.audit.text": "Doughnut Forge heeft nog geen onafhankelijke beveiligingsaudit gehad. Er is er een gepland.",
-  "security.audit.title": "Nog niet geaudit"
+  "security.audit.title": "Nog niet geaudit",
+  "technical.text.title": "Een versleuteld bericht als tekst kopiëren",
+  "technical.text.intro": "Een versleuteld bericht is platte tekst: standaard Base64 tussen een regel BEGIN FORGE ENCLAVE en een regel END FORGE ENCLAVE. Het kan in een e-mail, een chat of een post worden geplakt.",
+  "home.specimen.cipherLabel": "Dezelfde notitie, versleuteld: onleesbare, willekeurige tekens."
 }

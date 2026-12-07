@@ -45,5 +45,8 @@
   "home.phones.title": "Nyt i Doughnut Forge 2.",
   "home.phones.text": "Et nyt udseende, en nemmere start og en vej tilbage, hvis du glemmer din adgangskode. På iPhone, iPad, Mac og Windows.",
   "security.audit.text": "Doughnut Forge har endnu ikke været igennem en uafhængig sikkerhedsaudit. En audit er planlagt.",
-  "security.audit.title": "Endnu ikke auditeret"
+  "security.audit.title": "Endnu ikke auditeret",
+  "technical.text.title": "Kopiering af en krypteret besked som tekst",
+  "technical.text.intro": "En krypteret besked er almindelig tekst: standard-Base64 mellem en BEGIN FORGE ENCLAVE-linje og en END FORGE ENCLAVE-linje. Den kan indsættes i en e-mail, en chat eller et opslag.",
+  "home.specimen.cipherLabel": "Den samme note, krypteret: ulæselige, tilfældige tegn."
 }

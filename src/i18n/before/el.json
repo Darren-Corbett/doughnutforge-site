@@ -45,5 +45,8 @@
   "home.phones.title": "Νέα στο Doughnut Forge 2.",
   "home.phones.text": "Νέα εμφάνιση, πιο εύκολο ξεκίνημα και ένας τρόπος να μπείτε ξανά αν ξεχάσετε τον κωδικό σας. Σε iPhone, iPad, Mac και Windows.",
   "security.audit.text": "Το Doughnut Forge δεν έχει περάσει ακόμη από ανεξάρτητο έλεγχο ασφάλειας. Ένας τέτοιος έλεγχος σχεδιάζεται.",
-  "security.audit.title": "Δεν έχει ελεγχθεί ακόμη"
+  "security.audit.title": "Δεν έχει ελεγχθεί ακόμη",
+  "technical.text.title": "Αντιγραφή κρυπτογραφημένου μηνύματος ως κείμενο",
+  "technical.text.intro": "Ένα κρυπτογραφημένο μήνυμα είναι απλό κείμενο: τυπικό Base64 ανάμεσα σε μια γραμμή BEGIN FORGE ENCLAVE και μια γραμμή END FORGE ENCLAVE. Μπορεί να επικολληθεί σε ένα email, μια συνομιλία ή μια ανάρτηση.",
+  "home.specimen.cipherLabel": "Η ίδια σημείωση κρυπτογραφημένη: μη αναγνώσιμοι τυχαίοι χαρακτήρες."
 }

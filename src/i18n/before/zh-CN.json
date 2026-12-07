@@ -45,5 +45,8 @@
   "home.phones.title": "Doughnut Forge 2 新功能。",
   "home.phones.text": "全新外观，更轻松的开始，忘记密码时也有办法重新进入。适用于 iPhone、iPad、Mac 和 Windows。",
   "security.audit.text": "Doughnut Forge 尚未经过独立安全审计。审计已在计划中。",
-  "security.audit.title": "尚未经过审计"
+  "security.audit.title": "尚未经过审计",
+  "technical.text.title": "将加密消息复制为文本",
+  "technical.text.intro": "加密消息是纯文本：位于 BEGIN FORGE ENCLAVE 行和 END FORGE ENCLAVE 行之间的标准 Base64。它可以粘贴到电子邮件、聊天或帖子中。",
+  "home.specimen.cipherLabel": "同一条笔记加密后的样子：无法阅读的随机字符。"
 }

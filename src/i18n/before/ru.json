@@ -45,5 +45,8 @@
   "home.phones.title": "Новое в Doughnut Forge 2.",
   "home.phones.text": "Новый вид, более простое начало и способ вернуться, если вы забыли пароль. На iPhone, iPad, Mac и Windows.",
   "security.audit.text": "Независимого аудита безопасности Doughnut Forge пока не было. Он запланирован.",
-  "security.audit.title": "Аудита пока не было"
+  "security.audit.title": "Аудита пока не было",
+  "technical.text.title": "Копирование зашифрованного сообщения как текста",
+  "technical.text.intro": "Зашифрованное сообщение — это обычный текст: стандартный Base64 между строкой BEGIN FORGE ENCLAVE и строкой END FORGE ENCLAVE. Его можно вставить в электронное письмо, чат или публикацию.",
+  "home.specimen.cipherLabel": "Та же заметка в зашифрованном виде: нечитаемые случайные символы."
 }

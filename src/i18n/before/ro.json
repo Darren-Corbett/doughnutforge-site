@@ -45,5 +45,8 @@
   "home.phones.title": "Nou în Doughnut Forge 2.",
   "home.phones.text": "Un aspect nou, un început mai ușor și o cale de întoarcere dacă îți uiți parola. Pe iPhone, iPad, Mac și Windows.",
   "security.audit.text": "Doughnut Forge nu a trecut încă printr-un audit de securitate independent. Unul este planificat.",
-  "security.audit.title": "Încă fără audit"
+  "security.audit.title": "Încă fără audit",
+  "technical.text.title": "Copierea unui mesaj criptat ca text",
+  "technical.text.intro": "Un mesaj criptat este text simplu: Base64 standard între o linie BEGIN FORGE ENCLAVE și o linie END FORGE ENCLAVE. Poate fi lipit într-un e-mail, un chat sau o postare.",
+  "home.specimen.cipherLabel": "Aceeași notă, criptată: caractere aleatorii, imposibil de citit."
 }

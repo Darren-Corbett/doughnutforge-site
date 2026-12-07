@@ -45,5 +45,8 @@
   "home.phones.title": "Neu in Doughnut Forge 2.",
   "home.phones.text": "Ein neues Aussehen, ein leichterer Einstieg und ein Weg zurück, wenn Sie Ihr Passwort vergessen. Auf iPhone, iPad, Mac und Windows.",
   "security.audit.text": "Doughnut Forge wurde noch keinem unabhängigen Sicherheitsaudit unterzogen. Ein Audit ist geplant.",
-  "security.audit.title": "Noch kein Audit"
+  "security.audit.title": "Noch kein Audit",
+  "technical.text.title": "Eine verschlüsselte Nachricht als Text kopieren",
+  "technical.text.intro": "Eine verschlüsselte Nachricht ist reiner Text: Standard-Base64 zwischen einer Zeile BEGIN FORGE ENCLAVE und einer Zeile END FORGE ENCLAVE. Sie lässt sich in eine E-Mail, einen Chat oder einen Beitrag einfügen.",
+  "home.specimen.cipherLabel": "Dieselbe Notiz, verschlüsselt: unlesbare, zufällige Zeichen."
 }

@@ -45,5 +45,8 @@
   "home.phones.title": "Novedades de Doughnut Forge 2.",
   "home.phones.text": "Un nuevo aspecto, un inicio más sencillo y una forma de volver a entrar si olvidas tu contraseña. En iPhone, iPad, Mac y Windows.",
   "security.audit.text": "Doughnut Forge todavía no ha pasado una auditoría de seguridad independiente. Hay una prevista.",
-  "security.audit.title": "Aún sin auditar"
+  "security.audit.title": "Aún sin auditar",
+  "technical.text.title": "Copiar un mensaje cifrado como texto",
+  "technical.text.intro": "Un mensaje cifrado es texto sin formato: Base64 estándar entre una línea BEGIN FORGE ENCLAVE y una línea END FORGE ENCLAVE. Se puede pegar en un correo electrónico, un chat o una publicación.",
+  "home.specimen.cipherLabel": "La misma nota, cifrada: caracteres aleatorios ilegibles."
 }

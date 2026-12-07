@@ -45,5 +45,8 @@
   "home.phones.title": "Uutta Doughnut Forge 2:ssa.",
   "home.phones.text": "Uusi ulkoasu, helpompi alku ja keino päästä takaisin, jos unohdat salasanasi. iPhonelle, iPadille, Macille ja Windowsille.",
   "security.audit.text": "Doughnut Forgelle ei ole vielä tehty riippumatonta tietoturva-auditointia. Sellainen on suunnitteilla.",
-  "security.audit.title": "Ei vielä auditoitu"
+  "security.audit.title": "Ei vielä auditoitu",
+  "technical.text.title": "Salatun viestin kopioiminen tekstinä",
+  "technical.text.intro": "Salattu viesti on pelkkää tekstiä: tavallista Base64-koodausta BEGIN FORGE ENCLAVE -rivin ja END FORGE ENCLAVE -rivin välissä. Sen voi liittää sähköpostiin, chattiin tai julkaisuun.",
+  "home.specimen.cipherLabel": "Sama muistiinpano salattuna: lukukelvottomia satunnaisia merkkejä."
 }
