@@ -9,7 +9,13 @@
 // Every language's PDF, English included, is made the same way from its page text
 // (Darren, 25 November 2026: no PDF is handed over any more).
 //
-//   node scripts/make-white-paper-pdf.mjs [--lang de]
+// Test PDFs of the 3.1 paper (step 10): --source reads the texts from another folder
+// (only to choose the languages; the PDF is still the built page), and --out writes
+// the PDFs there, leaving public/, dist/ and src/data/white-paper-pdfs.json alone.
+// Right-to-left pages print right to left as the page reads; code, file names and
+// keys stay left to right (src/styles/global.css), and the outline follows the headings.
+//
+//   node scripts/make-white-paper-pdf.mjs [--lang de] [--source <folder>] [--out <folder>]
 import { chromium } from "@playwright/test";
 import { spawn } from "node:child_process";
 import { createHash } from "node:crypto";
@@ -18,19 +24,19 @@ import { join } from "node:path";
 import { parseArgs } from "node:util";
 
 const root = new URL("..", import.meta.url).pathname;
-const TEXTS = join(root, "src/content/white-paper");
+const { lang: only, source, out } = parseArgs({ options: { lang: { type: "string" }, source: { type: "string" }, out: { type: "string" } } }).values;
+const TEXTS = source ?? join(root, "src/content/white-paper");
 const RECORD = join(root, "src/data/white-paper-pdfs.json");
 const PORT = 4341;
 const sha = (data) => createHash("sha256").update(data).digest("hex");
 
 const { languages } = JSON.parse(readFileSync(join(root, "src/i18n/languages.json"), "utf8"));
-const { lang: only } = parseArgs({ options: { lang: { type: "string" } } }).values;
 
 const codes = readdirSync(TEXTS)
   .filter((f) => f.endsWith(".md"))
   .map((f) => f.slice(0, -3))
   .filter((code) => !only || code === only);
-if (codes.length === 0) throw new Error(`No white paper text for ${only ?? "any language"} in src/content/white-paper/`);
+if (codes.length === 0) throw new Error(`No white paper text for ${only ?? "any language"} in ${source ?? "src/content/white-paper/"}`);
 
 const server = spawn("npx", ["astro", "preview", "--port", String(PORT), "--ignore-lock"], { cwd: root, stdio: "ignore" });
 // Never touches the macOS keychain (owner, 21 November 2026)
@@ -53,6 +59,12 @@ try {
     await page.evaluate(() => document.fonts.ready);
     const pdf = await page.pdf({ format: "A4", margin: { top: "18mm", bottom: "18mm", left: "16mm", right: "16mm" }, printBackground: true, tagged: true, outline: true });
     const name = `doughnut-forge-white-paper-${code}.pdf`;
+    if (out) {
+      mkdirSync(out, { recursive: true });
+      writeFileSync(join(out, name), pdf);
+      console.log(`wrote ${join(out, name)} (${Math.round(pdf.length / 1024)} KB, a test PDF)`);
+      continue;
+    }
     for (const dir of [join(root, "public", path), join(root, "dist", path)]) {
       mkdirSync(dir, { recursive: true });
       writeFileSync(join(dir, name), pdf);
@@ -60,8 +72,11 @@ try {
     record[code] = { source: sha(readFileSync(join(TEXTS, `${code}.md`), "utf8")), pdf: sha(pdf) };
     console.log(`wrote public${path}${name} (${Math.round(pdf.length / 1024)} KB)`);
   }
-  const sorted = Object.fromEntries(Object.keys(record).sort().map((code) => [code, record[code]]));
-  writeFileSync(RECORD, `${JSON.stringify(sorted, null, 2)}\n`);
+  // Test PDFs (--out) leave the record alone
+  if (!out) {
+    const sorted = Object.fromEntries(Object.keys(record).sort().map((code) => [code, record[code]]));
+    writeFileSync(RECORD, `${JSON.stringify(sorted, null, 2)}\n`);
+  }
 } finally {
   await browser.close();
   server.kill();
