@@ -17,7 +17,8 @@ test("it draws every character of the Urdu strings", async () => {
   const { loadFonts, missingGlyphs } = await import(`${root}scripts/og-fonts.mjs`);
   const fonts = loadFonts(`${root}src/assets/fonts`);
   const ui = (await import(`${root}src/i18n/ui/ur.ts`)).default as Record<string, string>;
-  const text = Object.values(ui).join(" ").replace(/[A-Za-z0-9]/g, "");
+  // Latin letters, digits and ASCII signs (%, @) fall back to the system font
+  const text = Object.values(ui).join(" ").replace(/[\x00-\x7F]/g, "");
   expect(missingGlyphs(fonts, ["Noto Nastaliq Urdu"], text)).toEqual([]);
 });
 
