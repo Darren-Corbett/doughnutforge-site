@@ -7,6 +7,8 @@ import Footer from "../components/Footer.astro";
 import Header from "../components/Header.astro";
 import SEO from "../components/SEO.astro";
 import { platforms } from "../data/stores";
+// Urdu pages use the app's own Nastaliq font (scripts/make-urdu-font.mjs, licence in public/fonts/)
+import urduFont from "../assets/fonts/noto-nastaliq-urdu-subset.ttf?url";
 import { alternatesFor } from "../i18n/alternates";
 import { isReviewed, splitPath, translatedPages, useStrings, type Language } from "../i18n";
 
@@ -61,6 +63,17 @@ const ogImage =
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
+    {
+      lang.code === "ur" && (
+        <>
+          <link rel="preload" href={urduFont} as="font" type="font/ttf" crossorigin />
+          <style
+            is:inline
+            set:html={`@font-face{font-family:"Noto Nastaliq Urdu";src:url(${urduFont}) format("truetype");font-display:swap}:root{--font-sans:"Noto Nastaliq Urdu",system-ui,sans-serif}body{line-height: 2}`}
+          />
+        </>
+      )
+    }
     <FreshCheck />
     {counted && <PageCount />}
     <SEO
