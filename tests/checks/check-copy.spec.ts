@@ -108,6 +108,15 @@ test("--strict fails on a finding, but not on one approved in the known list", a
 
 // The roadmap's 3.2 line on changing keys is the owner's fixed wording (Darren, 30 Nov
 // 14:40): its 26 words are approved as they are; any other long sentence still fails
+// The 3.2 proof line on release day keeps its "can't" (Darren, 3 Dec: final roadmap
+// text); the same contraction anywhere else still fails
+test("--strict passes the 3.2 proof line's contraction, and no other", async () => {
+  const proof = "Messages between you and a checked contact prove to the two of you who sent them, and can\u2019t be used to prove it to anyone else.";
+  const result = await check({ "roadmap/index.html": page("en-GB", `<ul><li>${proof}</li></ul>`) }, "--strict");
+  expect(result.code, result.output).toBe(0);
+  expect((await check({ "index.html": page("en-GB", "<p>The app can\u2019t read your files.</p>") }, "--strict")).code).toBe(1);
+});
+
 test("--strict passes the owner's fixed roadmap line as written, and nothing else like it", async () => {
   const fixed = "Messages to a verified contact use keys that keep changing, so someone who records them still cannot read them if your identity keys are taken later.";
   const result = await check({ "roadmap/index.html": page("en-GB", `<ul><li>${fixed}</li></ul>`) }, "--strict");

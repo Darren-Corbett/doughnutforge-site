@@ -20,7 +20,7 @@ const prefix = (l: (typeof languages)[number]) => (l.code === "en" ? "" : `/${l.
 const ADVISORIES = "https://github.com/Darren-Corbett/forge-privacy/security/advisories/new";
 const SECURITY_EMAIL = "support@doughnut-forge.app";
 const SECTIONS = ["shipped", "next", "then", "later"];
-const V31_POINTS = ["roadmap.v31.rtl", "roadmap.v31.messages", "roadmap.v31.unlocked", "roadmap.v31.verify", "roadmap.v31.layer"];
+const V31_POINTS = ["roadmap.v31.rtl", "roadmap.v31.messages", "roadmap.v31.unlocked", "roadmap.v31.check", "roadmap.v31.layer"];
 // Names that stay untranslated on the technical details page, in every language;
 // the new format's names appear once every store sells 3.0
 const TECHNICAL_NAMES = ["AES-256-GCM", "X25519", "ML-KEM-768", ...(reached("all3") ? ["ML-KEM-1024", "ML-DSA-87"] : []), "Ed25519", "HKDF-SHA-256", "Argon2id", "BIP-39", "aes-gcm (RustCrypto)", "BEGIN FORGE ENCLAVE"];
@@ -55,19 +55,25 @@ for (const lang of languages) {
       // smaller improvements. Nothing describes internal security work (owner,
       // 10 November 2026).
       // Once 3.0 is live, one Doughnut Forge 3.0 entry takes the place of both (src/data/roadmap.ts)
+      // On release day 3.1 joins them, newest first (v31)
       const shipped = reached("live3")
-        ? ["roadmap.v3.title", "roadmap.v2.title"]
+        ? [...(reached("v31") ? ["roadmap.v31.title"] : []), "roadmap.v3.title", "roadmap.v2.title"]
         : [...(reached("all3") ? ["roadmap.format.title"] : []), ...(reached("android") ? ["roadmap.android.title"] : []), "roadmap.v2.title"];
-      const next = reached("live3") ? ["roadmap.v31.title"] : [...(reached("android") ? [] : ["roadmap.android.title"]), "roadmap.small.title"];
+      const next = reached("live3") ? [reached("v31") ? "roadmap.v32.title" : "roadmap.v31.title"] : [...(reached("android") ? [] : ["roadmap.android.title"]), "roadmap.small.title"];
       await expect(page.locator('[data-roadmap="shipped"] h3')).toHaveText(await Promise.all(shipped.map((k) => ui(lang.code, k))));
       await expect(page.locator('[data-roadmap="next"] h3')).toHaveText(await Promise.all(next.map((k) => ui(lang.code, k))));
       // The roadmap of 30 November 2026 (owner): 3.2 then; 3.3, 4.0 and 4.1 later; 3.1's points
       // in the owner's order; the security review keeps its anchor for Security and Technical details
+      // On release day (v31): 3.1 shipped, 3.2 next, the new 3.3 then, and 3.4 (the security review), 4.0 and 4.1 later
       if (reached("live3")) {
-        await expect(page.locator('[data-roadmap="then"] h3')).toHaveText([await ui(lang.code, "roadmap.v32.title")]);
-        await expect(page.locator('[data-roadmap="later"] h3')).toHaveText(await Promise.all(["roadmap.v33.title", "roadmap.v4.title", "roadmap.v41.title"].map((k) => ui(lang.code, k))));
-        await expect(page.locator('[data-roadmap="next"] .points li')).toHaveText(await Promise.all(V31_POINTS.map((k) => ui(lang.code, k))));
-        await expect(page.locator('[data-roadmap="later"] #security-review')).toHaveText(await ui(lang.code, "roadmap.v33.review"));
+        const v31 = reached("v31");
+        const then = v31 ? "roadmap.v33.title" : "roadmap.v32.title";
+        const later = [v31 ? "roadmap.v34.title" : "roadmap.v33.title", "roadmap.v4.title", "roadmap.v41.title"];
+        await expect(page.locator('[data-roadmap="then"] h3')).toHaveText([await uiNow(lang.code, then)]);
+        await expect(page.locator('[data-roadmap="later"] h3')).toHaveText(await Promise.all(later.map((k) => uiNow(lang.code, k))));
+        const v31Points = page.locator(`[data-roadmap="${v31 ? "shipped" : "next"}"] > .items > li`, { has: page.locator("h3", { hasText: await ui(lang.code, "roadmap.v31.title") }) }).locator(".points li");
+        await expect(v31Points).toHaveText(await Promise.all(V31_POINTS.map((k) => uiNow(lang.code, k))));
+        await expect(page.locator('[data-roadmap="later"] #security-review')).toHaveText(await uiNow(lang.code, "roadmap.v34.review"));
       }
       // The Doughnut Forge 2 entry lists its highlights
       expect(await page.locator('[data-roadmap="shipped"] .points li').count(), "v2 highlights").toBeGreaterThan(0);

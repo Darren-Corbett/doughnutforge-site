@@ -11,19 +11,22 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { promisify } from "node:util";
 // The sender check's approved lines (scripts/sender-claims-approved.json), read when the tests run
-const senderApproved: { keys: string[]; lines: Record<string, string[]> } = JSON.parse(readFileSync(new URL("../../scripts/sender-claims-approved.json", import.meta.url), "utf8"));
+const senderApproved: { keys: string[]; lines: Record<string, string[]>; v31: { lines: Record<string, string[]> } } = JSON.parse(readFileSync(new URL("../../scripts/sender-claims-approved.json", import.meta.url), "utf8"));
 
 const root = new URL("../../", import.meta.url).pathname;
 const run = promisify(execFile);
 
-const check = async (files: Record<string, string>) => {
+// The 3.1 switch (src/data/release.json) decides which roadmap lines are set aside
+const check = async (files: Record<string, string>, release: { v31: boolean } = { v31: false }) => {
   const dist = mkdtempSync(join(tmpdir(), "dist-"));
   for (const [path, body] of Object.entries(files)) {
     mkdirSync(join(dist, path, ".."), { recursive: true });
     writeFileSync(join(dist, path), body);
   }
+  const releaseFile = join(dist, "..", `release-${Date.now()}-${Math.random()}.json`);
+  writeFileSync(releaseFile, JSON.stringify(release));
   try {
-    const { stdout, stderr } = await run(process.execPath, [`${root}scripts/check-sender-claims.mjs`, "--dist", dist]);
+    const { stdout, stderr } = await run(process.execPath, [`${root}scripts/check-sender-claims.mjs`, "--dist", dist, "--release", releaseFile]);
     return { code: 0, output: stdout + stderr };
   } catch (e) {
     const err = e as { code?: number; stdout?: string; stderr?: string };
@@ -179,6 +182,30 @@ test("passes the approved roadmap contact lines, in every language", async () =>
   const result = await check(pages);
   expect(result.output).toContain("no claim");
   expect(result.code).toBe(0);
+});
+
+// From release day (v31) the roadmap's contact lines are Darren's of 3 December 2026:
+// "checked", not "verified". "Verify a contact", "verified contact" and "really them" leave
+// the allowance then; "who sent them" stays, for the 3.2 proof line only.
+test("from v31, passes the 3.1 and 3.2 contact lines, in every language", async () => {
+  const pages = Object.fromEntries(
+    Object.entries(senderApproved.v31.lines).map(([lang, lines]) => [`${lang}/index.html`, page(lang, `<ul>${lines.map((line) => `<li>${line}</li>`).join("")}</ul>`)]),
+  );
+  const result = await check(pages, { v31: true });
+  expect(result.output).toContain("no claim");
+  expect(result.code).toBe(0);
+});
+
+test("from v31, the lines of 30 November are no longer set aside", async () => {
+  const result = await check({ "roadmap/index.html": page("en-GB", `<ul><li>${senderApproved.lines.en[0]}</li></ul>`) }, { v31: true });
+  expect(result.code).not.toBe(0);
+  expect(result.output).toContain("Verify");
+});
+
+test("from v31, the proof words are set aside in the 3.2 proof line only", async () => {
+  const result = await check({ "index.html": page("en-GB", "<p>Messages between you and a contact prove who sent them.</p>") }, { v31: true });
+  expect(result.code).not.toBe(0);
+  expect(result.output).toContain("prove");
 });
 
 const [EN_VERIFY, , EN_PROOF] = senderApproved.lines.en;

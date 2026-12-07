@@ -139,6 +139,8 @@ test("3.0 live: the roadmap from roadmap.md", async ({ page }) => {
     "Contact cards have a new version. Ask your contacts to share their card with you again, and share your new card with them.",
     "Everyone you share files with needs Doughnut Forge 3.0 or later to open them. Older files still open as before.",
   ]);
+  // From release day the roadmap is the one in "3.1 released: the roadmap for release day" below
+  if (reached("v31")) return;
   // Next 3.1, Then 3.2, Later 3.3, 4.0 and 4.1, each with a summary line (owner, final lines of 30 November 2026, 14:40)
   const release = async (status: string, title: string, summary: string, points: string[]) => {
     const item = entry(status, title.replace(".", "\\."));
@@ -186,6 +188,50 @@ test("3.0 live: the roadmap from roadmap.md", async ({ page }) => {
   await expect(page.locator("#security-review")).toHaveText(
     "A full security review of the whole app, from the encryption itself to how files arrive, open and are saved, approached the way an attacker would.",
   );
+});
+
+// The roadmap on release day (v31), word for word: Darren's final lines of 3 December
+// (3.1 and 3.2) and 6 December (3.3); the old 3.3, the security review, becomes 3.4 with
+// its words unchanged and keeps its #security-review anchor; 4.0 and 4.1 unchanged
+test("3.1 released: the roadmap for release day", async ({ page }) => {
+  test.skip(!reached("v31"), "the roadmap changes on release day");
+  await page.goto("/roadmap/");
+  const entry = (status: string, title: string) => page.locator(`[data-roadmap="${status}"] > .items > li`, { has: page.locator("h3", { hasText: new RegExp(`^${title.replace(".", "\\.")}$`) }) });
+  const release = async (status: string, title: string, summary: string, points: string[]) => {
+    const item = entry(status, title);
+    await expect(item.locator(":scope > p")).toHaveText(summary);
+    await expect(item.locator(".points li")).toHaveText(points);
+  };
+  expect(await page.locator('[data-roadmap="shipped"] h3').allInnerTexts()).toEqual(["Doughnut Forge 3.1", "Doughnut Forge 3.0", "Doughnut Forge 2"]);
+  await release("shipped", "Doughnut Forge 3.1", "Four new languages, private messages, and extra protection for the people you trust.", [
+    "Arabic, Hebrew, Persian and Urdu on iPhone, iPad and Android, laid out right to left.",
+    "Private messages: write a message, add photos, videos or files, and send it as a small file. Only you and the people you choose can open it.",
+    "A message is never saved unlocked: it shows on screen only while it is open.",
+    "Check a contact with a short code you pass on yourself.",
+    "Once you have both typed each other’s code, what you send each other gets extra protection, set up automatically.",
+  ]);
+  expect(await page.locator('[data-roadmap="next"] h3').allInnerTexts()).toEqual(["Doughnut Forge 3.2"]);
+  await release("next", "Doughnut Forge 3.2", "More ways to keep your messages private.", [
+    "If you choose, send a message as three pieces, each a different way, say email, WhatsApp and a USB stick. As long as no one gets two of them, it stays private, even if encryption is broken one day.",
+    "Split a file into three pieces to keep in different places. As long as no one gets two of them, it stays private in the same way.",
+    "Once you and a checked contact have both sent something, your messages use keys that change and are then thrown away. A copy someone saves stays private, even if they get your recovery words later.",
+    "Messages between you and a checked contact prove to the two of you who sent them, and can’t be used to prove it to anyone else.",
+    "Choose a time after which your device forgets your messages with a contact.",
+  ]);
+  expect(await page.locator('[data-roadmap="then"] h3').allInnerTexts()).toEqual(["Doughnut Forge 3.3"]);
+  await release("then", "Doughnut Forge 3.3", "Your conversations in one place, and messages that arrive by themselves through storage you choose.", [
+    "All your conversations in one list, so you can carry on where you left off. They stay locked on your device.",
+    "If you choose, pick a storage place you already use, and messages from your contacts appear in the app by themselves. Doughnut Forge still runs no servers.",
+    "Use a cloud you already have, or keep them on your own drive or server, where no company sees who you talk to.",
+    "Sending through the share sheet stays the default.",
+  ]);
+  expect(await page.locator('[data-roadmap="later"] h3').allInnerTexts()).toEqual(["Doughnut Forge 3.4", "Doughnut Forge 4.0", "Doughnut Forge 4.1"]);
+  await release("later", "Doughnut Forge 3.4", "A release about strength, not new features.", [
+    "A full security review of the whole app, from the encryption itself to how files arrive, open and are saved, approached the way an attacker would.",
+    "The fixes it leads to.",
+    "The white paper updated to describe what changed.",
+  ]);
+  await expect(page.locator("#security-review")).toHaveText("A full security review of the whole app, from the encryption itself to how files arrive, open and are saved, approached the way an attacker would.");
 });
 
 // The audit line on the Security and Technical details pages links to the plan:

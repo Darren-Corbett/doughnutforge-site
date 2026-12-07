@@ -8,7 +8,7 @@ import { siteLanguages } from "../../src/i18n/site-languages";
 import { readFileSync } from "node:fs";
 import { gated } from "../../src/i18n/gated";
 // The sender check's approved lines (scripts/sender-claims-approved.json), read when the tests run
-const senderApproved: { keys: string[]; lines: Record<string, string[]> } = JSON.parse(readFileSync(new URL("../../scripts/sender-claims-approved.json", import.meta.url), "utf8"));
+const senderApproved: { keys: string[]; lines: Record<string, string[]>; v31: { lines: Record<string, string[]> } } = JSON.parse(readFileSync(new URL("../../scripts/sender-claims-approved.json", import.meta.url), "utf8"));
 
 const codes = siteLanguages.map((l) => l.code);
 const strings = async (code: string): Promise<Record<string, string>> => (await import(`../../src/i18n/ui/${code}.ts`)).default;
@@ -76,6 +76,7 @@ const ROADMAP_TITLES = {
   "roadmap.v31.title": "Doughnut Forge 3.1",
   "roadmap.v32.title": "Doughnut Forge 3.2",
   "roadmap.v33.title": "Doughnut Forge 3.3",
+  "roadmap.v34.title": "Doughnut Forge 3.4",
   "roadmap.v4.title": "Doughnut Forge 4.0",
   "roadmap.v41.title": "Doughnut Forge 4.1",
 };
@@ -84,18 +85,23 @@ const ROADMAP_LINES = {
   "roadmap.v31.rtl": "Arabic, Hebrew, Persian and Urdu on iPhone, iPad and Android, laid out right to left.",
   "roadmap.v31.messages": "Private messages: write a message, add photos, videos or files, and send it as a small file. Only you and the people you choose can open it.",
   "roadmap.v31.unlocked": "A message is never saved unlocked: it shows on screen only while it is open.",
-  "roadmap.v31.verify": "Verify a contact once with a short code you pass on yourself, and know it is really them.",
-  "roadmap.v31.layer": "Everything you send them then gets a second lock. It is set up through the app's existing encryption.",
-  "roadmap.v32.text": "Pieces, and keys that keep changing.",
-  "roadmap.v32.messages": "If you choose, send a message as three pieces by different routes. As long as they travel separately, it stays private even if encryption is one day broken.",
-  "roadmap.v32.files": "Split a file into three pieces to keep on different devices. As long as they are kept apart, it stays private in the same way.",
-  "roadmap.v32.keys": "Messages to a verified contact use keys that keep changing, so someone who records them still cannot read them if your identity keys are taken later.",
-  "roadmap.v32.proof": "In one-to-one conversations with a verified contact, messages prove to the two of you who sent them, and to no one else.",
-  "roadmap.v32.forget": "Have your device forget messages with a verified contact after a time you choose.",
-  "roadmap.v33.text": "A release about strength, not new features.",
-  "roadmap.v33.review": "A full security review of the whole app, from the encryption itself to how files arrive, open and are saved, approached the way an attacker would.",
-  "roadmap.v33.fixes": "The fixes it leads to.",
-  "roadmap.v33.paper": "The white paper updated to describe what changed.",
+  "roadmap.v31.check": "Check a contact with a short code you pass on yourself.",
+  "roadmap.v31.layer": "Once you have both typed each other's code, what you send each other gets extra protection, set up automatically.",
+  "roadmap.v32.text": "More ways to keep your messages private.",
+  "roadmap.v32.messages": "If you choose, send a message as three pieces, each a different way, say email, WhatsApp and a USB stick. As long as no one gets two of them, it stays private, even if encryption is broken one day.",
+  "roadmap.v32.files": "Split a file into three pieces to keep in different places. As long as no one gets two of them, it stays private in the same way.",
+  "roadmap.v32.keys": "Once you and a checked contact have both sent something, your messages use keys that change and are then thrown away. A copy someone saves stays private, even if they get your recovery words later.",
+  "roadmap.v32.proof": "Messages between you and a checked contact prove to the two of you who sent them, and can't be used to prove it to anyone else.",
+  "roadmap.v32.forget": "Choose a time after which your device forgets your messages with a contact.",
+  "roadmap.v33.text": "Your conversations in one place, and messages that arrive by themselves through storage you choose.",
+  "roadmap.v33.list": "All your conversations in one list, so you can carry on where you left off. They stay locked on your device.",
+  "roadmap.v33.storage": "If you choose, pick a storage place you already use, and messages from your contacts appear in the app by themselves. Doughnut Forge still runs no servers.",
+  "roadmap.v33.cloud": "Use a cloud you already have, or keep them on your own drive or server, where no company sees who you talk to.",
+  "roadmap.v33.shareSheet": "Sending through the share sheet stays the default.",
+  "roadmap.v34.text": "A release about strength, not new features.",
+  "roadmap.v34.review": "A full security review of the whole app, from the encryption itself to how files arrive, open and are saved, approached the way an attacker would.",
+  "roadmap.v34.fixes": "The fixes it leads to.",
+  "roadmap.v34.paper": "The white paper updated to describe what changed.",
   "roadmap.v4.text": "For people who work in a terminal.",
   "roadmap.v4.cli": "Doughnut CLI, a command-line tool for Linux and Mac, using the same encryption and file format.",
   "roadmap.v4.identity": "Create your identity in the terminal, or restore it from your recovery words.",
@@ -107,16 +113,39 @@ const ROADMAP_LINES = {
   "roadmap.v41.encrypt": "Encrypt a file or message for the whole group at once, or for a group and other contacts together.",
   "roadmap.v41.only": "Only the people in the group can open what is sent to it.",
 };
-test("the roadmap of 30 November: the owner's English lines", async () => {
+test("the roadmap for release day: the owner's English lines", async () => {
   const en = await strings("en");
   for (const [key, text] of Object.entries(ROADMAP_LINES)) expect(en[key], key).toBe(text);
+  expect(en["roadmap.v31.verify"], "renamed to roadmap.v31.check").toBeUndefined();
+});
+
+// Nothing on the roadmap changes before release day (Darren, 5 December 2026): each
+// changed line is held until v31 and the live site keeps the roadmap of 30 November
+const LIVE_LINES = {
+  "roadmap.v31.check": "Verify a contact once with a short code you pass on yourself, and know it is really them.",
+  "roadmap.v31.layer": "Everything you send them then gets a second lock. It is set up through the app's existing encryption.",
+  "roadmap.v32.text": "Pieces, and keys that keep changing.",
+  "roadmap.v32.messages": "If you choose, send a message as three pieces by different routes. As long as they travel separately, it stays private even if encryption is one day broken.",
+  "roadmap.v32.files": "Split a file into three pieces to keep on different devices. As long as they are kept apart, it stays private in the same way.",
+  "roadmap.v32.keys": "Messages to a verified contact use keys that keep changing, so someone who records them still cannot read them if your identity keys are taken later.",
+  "roadmap.v32.proof": "In one-to-one conversations with a verified contact, messages prove to the two of you who sent them, and to no one else.",
+  "roadmap.v32.forget": "Have your device forget messages with a verified contact after a time you choose.",
+  "roadmap.v33.text": "A release about strength, not new features.",
+};
+test("until release day the roadmap keeps the lines of 30 November, held until v31", async () => {
+  const stages = gated as Record<string, string>;
+  const before = JSON.parse(readFileSync(new URL("../../src/i18n/before/en.json", import.meta.url), "utf8")) as Record<string, string>;
+  for (const [key, text] of Object.entries(LIVE_LINES)) {
+    expect(stages[key], key).toBe("v31");
+    expect(before[key], key).toBe(text);
+  }
+  for (const key of ["roadmap.v33.list", "roadmap.v33.storage", "roadmap.v33.cloud", "roadmap.v33.shareSheet", "roadmap.v34.title", "roadmap.v34.text"]) expect(stages[key], key).toBe("v31");
 });
 for (const code of codes) {
-  test(`${code}: the roadmap of 30 November is there, with no 3.4 and Doughnut CLI by name`, async () => {
+  test(`${code}: the roadmap for release day is there, with Doughnut CLI by name`, async () => {
     const s = await strings(code);
     for (const key of Object.keys(ROADMAP_LINES)) expect(s[key]?.trim(), key).toBeTruthy();
     for (const [key, title] of Object.entries(ROADMAP_TITLES)) expect(s[key], key).toBe(title);
-    expect(Object.keys(s).filter((key) => key.startsWith("roadmap.v34.")), "3.4 is part of 3.1").toEqual([]);
     expect(s["roadmap.v4.cli"]).toContain("Doughnut CLI");
   });
 }
@@ -126,7 +155,10 @@ for (const code of codes) {
 for (const code of codes) {
   test(`${code}: the sender check's approved lines are this language's roadmap lines`, async () => {
     const s = await strings(code);
-    expect(senderApproved.lines[code as keyof typeof senderApproved.lines] ?? senderApproved.lines.en).toEqual(senderApproved.keys.map((key) => s[key]));
+    const before = JSON.parse(readFileSync(new URL(`../../src/i18n/before/${code}.json`, import.meta.url), "utf8")) as Record<string, string>;
+    // Until v31 the live lines, as before/ keeps them; from v31 the lines of 3 December
+    expect(senderApproved.lines[code] ?? senderApproved.lines.en, "live").toEqual(senderApproved.keys.map((key) => before[key] ?? s[key]));
+    expect(senderApproved.v31.lines[code] ?? senderApproved.v31.lines.en, "v31").toEqual(senderApproved.keys.map((key) => s[key]));
   });
 }
 
