@@ -12,6 +12,7 @@
 
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { pathToFileURL } from "node:url";
 
 const SITE = new URL("..", import.meta.url).pathname;
 const dist = join(SITE, "dist");
@@ -120,8 +121,11 @@ for (const [lang, policy] of Object.entries(policies)) {
 // The privacy page must show every part of the policy
 const privacyPages = pages.filter((p) => /(^|\/)privacy\/index\.html$/.test(p));
 if (privacyPages.length === 0) problems.push("No privacy page was built");
-// Every policy file has its page: privacy/ for English, <folder>/privacy/ for the rest
-for (const lang of Object.keys(policies)) {
+// Every policy file of a language the site builds has its page: privacy/ for English,
+// <folder>/privacy/ for the rest. Arabic, Hebrew, Persian and Urdu are built from v31.
+const { siteLanguages } = await import(pathToFileURL(join(SITE, "src/i18n/site-languages.ts")).href);
+const built = new Set(siteLanguages.map((l) => l.path));
+for (const lang of Object.keys(policies).filter((l) => built.has(l))) {
   const page = lang === "en" ? "privacy/index.html" : `${lang}/privacy/index.html`;
   if (!privacyPages.includes(page)) problems.push(`The ${lang} policy has no page at ${page}`);
 }
