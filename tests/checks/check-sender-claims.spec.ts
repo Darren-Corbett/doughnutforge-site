@@ -197,15 +197,17 @@ test("from v31, passes the 3.1 and 3.2 contact lines, in every language", async 
 });
 
 test("from v31, the lines of 30 November are no longer set aside", async () => {
-  const result = await check({ "roadmap/index.html": page("en-GB", `<ul><li>${senderApproved.lines.en[0]}</li></ul>`) }, { v31: true });
+  const old = senderApproved.lines.en.find((line) => line.includes("verified contact"))!;
+  expect((await check({ "roadmap/index.html": page("en-GB", `<ul><li>${old}</li></ul>`) }, { v31: false })).code).toBe(0);
+  const result = await check({ "roadmap/index.html": page("en-GB", `<ul><li>${old}</li></ul>`) }, { v31: true });
   expect(result.code).not.toBe(0);
-  expect(result.output).toContain("Verify");
+  expect(result.output).toContain("verified");
 });
 
 test("from v31, the proof words are set aside in the 3.2 proof line only", async () => {
-  const result = await check({ "index.html": page("en-GB", "<p>Messages between you and a contact prove who sent them.</p>") }, { v31: true });
+  const result = await check({ "index.html": page("en-GB", "<p>The app proves who sent them.</p>") }, { v31: true });
   expect(result.code).not.toBe(0);
-  expect(result.output).toContain("prove");
+  expect(result.output).toContain("proves");
 });
 
 const [EN_VERIFY, , EN_PROOF] = senderApproved.lines.en;

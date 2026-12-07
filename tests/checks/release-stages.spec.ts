@@ -72,7 +72,7 @@ test("every gated key is an English key with a known stage", () => {
   expect(keys.length).toBeGreaterThan(0);
   for (const [key, stage] of Object.entries(gated as Record<string, string>)) {
     expect(Object.keys(english), key).toContain(key);
-    expect(["android", "mobileFree", "first3", "all3", "live3"], key).toContain(stage);
+    expect(["android", "mobileFree", "first3", "all3", "live3", "v31", "hello"], key).toContain(stage);
   }
 });
 
@@ -83,7 +83,8 @@ test("every language keeps the earlier text of the same gated keys", () => {
   const keys = Object.keys(read("en")).sort();
   expect(keys.length).toBeGreaterThan(0);
   for (const key of keys) expect(Object.keys(gated as Record<string, string>), key).toContain(key);
-  for (const lang of languageData.languages.filter((l) => existsSync(`src/i18n/ui/${l.code}.ts`))) {
+  // Arabic, Hebrew, Persian and Urdu start at v31, so they have no earlier text to keep
+  for (const lang of siteLanguages.filter((l) => existsSync(`src/i18n/ui/${l.code}.ts`))) {
     const own = read(lang.code);
     expect(Object.keys(own).sort(), lang.code).toEqual(keys);
     for (const key of keys) expect(own[key]!.trim(), `${lang.code} ${key}`).not.toBe("");

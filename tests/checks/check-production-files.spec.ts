@@ -36,6 +36,11 @@ const site = async ({ stamped = true, countPages = COUNT_PAGES as string | null 
   writeFileSync(join(dist, ".nojekyll"), "");
   if (countPages !== null) writeFileSync(join(dist, "count-pages.json"), countPages);
   writeFileSync(join(dist, "index.html"), `<!doctype html><html><head><meta name="build-id" content="${PLACEHOLDER}"></head><body></body></html>`);
+  // security.txt names the white paper once it is published, so the site has its page
+  if (readFileSync(`${root}public/.well-known/security.txt`, "utf8").includes("security/white-paper")) {
+    mkdirSync(join(dist, "security/white-paper"), { recursive: true });
+    writeFileSync(join(dist, "security/white-paper/index.html"), `<!doctype html><html><head><meta name="build-id" content="${PLACEHOLDER}"></head><body></body></html>`);
+  }
   if (stamped) expect((await exec("build-id.mjs", dist)).code).toBe(0);
   return dist;
 };
