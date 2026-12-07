@@ -28,7 +28,8 @@ const slots = (text) => [...text.matchAll(/\{(\w+)\}/g)].map((m) => m[1]).sort()
 
 const en = await load("en");
 const keys = Object.keys(en).filter((k) => !englishOnly(k));
-const { languages } = JSON.parse(readFileSync(join(SITE, "src/i18n/languages.json"), "utf8"));
+// The languages the site builds (Arabic, Hebrew, Persian and Urdu from 3.1)
+const { siteLanguages: languages } = await import(pathToFileURL(join(SITE, "src/i18n/site-languages.ts")).href);
 const same = JSON.parse(readFileSync(join(SITE, "src/i18n/same-as-english.json"), "utf8"));
 
 const problems = [];

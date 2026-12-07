@@ -1,4 +1,4 @@
-import languageData from "./languages.json";
+import { siteLanguages } from "./site-languages";
 import review from "./review.json";
 import enUi from "./ui/en";
 import enApp from "./app/en.json";
@@ -6,7 +6,7 @@ import enStore from "./store/en.json";
 import { reached } from "../data/stages";
 import { gated } from "./gated";
 
-export type Language = (typeof languageData.languages)[number];
+export type Language = (typeof siteLanguages)[number];
 export type UiKey = keyof typeof enUi;
 export type AppKey = Exclude<keyof typeof enApp, "_source">;
 export type StoreCopy = typeof enStore;
@@ -19,7 +19,7 @@ type EnglishOnlyKey = Extract<UiKey, `blog.${string}` | `meta.blog.${string}` | 
 export type TranslatedKey = Exclude<UiKey, EnglishOnlyKey>;
 export type Translation = Record<TranslatedKey, string>;
 
-export const languages: Language[] = languageData.languages;
+export const languages: Language[] = siteLanguages;
 export const defaultLanguage = languages.find((l) => l.code === "en")!;
 
 // Every language has a file in ui/, app/ and store/ with the same keys as English

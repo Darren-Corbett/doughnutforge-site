@@ -30,7 +30,8 @@ const SITE = new URL("..", import.meta.url).pathname;
 const args = process.argv.slice(2);
 const arg = (name, fallback) => (args.includes(name) ? args[args.indexOf(name) + 1] : fallback);
 const ICON = join(SITE, "src/assets/brand/app-icon.png");
-const { languages } = JSON.parse(readFileSync(join(SITE, "src/i18n/languages.json"), "utf8"));
+// The languages the site builds (Arabic, Hebrew, Persian and Urdu from 3.1)
+const { siteLanguages: languages } = await import(pathToFileURL(join(SITE, "src/i18n/site-languages.ts")).href);
 const langArg = arg("--langs", "en");
 // "translations" is every language but English, whose images are committed
 const langs =

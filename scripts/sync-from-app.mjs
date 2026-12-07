@@ -48,8 +48,7 @@ const languages = [...languagesTs.matchAll(entry)]
     hreflang: HREFLANG[code] ?? code,
     name,
     region,
-    // No RTL language is enabled in the app today; set here when one is.
-    dir: ["ar", "fa", "he"].includes(code.split("-")[0]) ? "rtl" : "ltr",
+    dir: ["ar", "fa", "he", "ur"].includes(code.split("-")[0]) ? "rtl" : "ltr",
   }));
 
 writeJson("src/i18n/languages.json", {

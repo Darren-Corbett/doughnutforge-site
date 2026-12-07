@@ -6,15 +6,16 @@
 //   first3   the first store sells 3.0: the FAQs on new contact codes and older apps
 //   all3     every store on sale sells 3.0: the new format's copy and the white paper
 //   live3    3.0 is live: all3, and Android is on sale (the roadmap's 3.0, 3.1, 3.2 and 4.0)
+//   v31      3.1 is released: set by hand on release day ("v31" in release.json)
 // Until a stage is reached, its strings keep their earlier text (src/i18n/gated.ts).
 import release from "./release.json" with { type: "json" };
 import { pricingSplit } from "./pricing";
 import { platforms } from "./stores";
 
-export type Stage = "android" | "mobileFree" | "first3" | "all3" | "live3";
+export type Stage = "android" | "mobileFree" | "first3" | "all3" | "live3" | "v31";
 
 /** Whether a stage is reached, for a list of platforms and the stores that sell 3.0 */
-export const stageReached = (stage: Stage, list: readonly { id: string; status: string }[], storesWith3: readonly string[]) => {
+export const stageReached = (stage: Exclude<Stage, "v31">, list: readonly { id: string; status: string }[], storesWith3: readonly string[]) => {
   const onSale = list.filter((p) => p.status === "available").map((p) => p.id);
   if (stage === "android") return onSale.includes("android");
   if (stage === "mobileFree") return pricingSplit(list, storesWith3).free.length > 0;
@@ -24,4 +25,4 @@ export const stageReached = (stage: Stage, list: readonly { id: string; status: 
 };
 
 /** Whether the site has reached a stage */
-export const reached = (stage: Stage) => stageReached(stage, platforms, release.storesWith3);
+export const reached = (stage: Stage) => (stage === "v31" ? release.v31 : stageReached(stage, platforms, release.storesWith3));

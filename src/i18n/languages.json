@@ -1,5 +1,5 @@
 {
-  "_source": "doughnut-forge 0.4.42 (1229e88) src/constants/languages.ts",
+  "_source": "doughnut-forge 3.1.0 (5ec98d7b6) src/constants/languages.ts",
   "languages": [
     {
       "code": "en",
@@ -162,6 +162,30 @@
       "dir": "ltr"
     },
     {
+      "code": "ar",
+      "path": "ar",
+      "hreflang": "ar",
+      "name": "العربية",
+      "region": "Middle East & Africa",
+      "dir": "rtl"
+    },
+    {
+      "code": "fa",
+      "path": "fa",
+      "hreflang": "fa",
+      "name": "فارسی",
+      "region": "Middle East & Africa",
+      "dir": "rtl"
+    },
+    {
+      "code": "he",
+      "path": "he",
+      "hreflang": "he",
+      "name": "עברית",
+      "region": "Middle East & Africa",
+      "dir": "rtl"
+    },
+    {
       "code": "tr",
       "path": "tr",
       "hreflang": "tr",
@@ -208,6 +232,14 @@
       "name": "हिन्दी",
       "region": "Asia-Pacific",
       "dir": "ltr"
+    },
+    {
+      "code": "ur",
+      "path": "ur",
+      "hreflang": "ur",
+      "name": "اردو",
+      "region": "Asia-Pacific",
+      "dir": "rtl"
     },
     {
       "code": "id",

@@ -5,6 +5,7 @@
 //   - nothing about any person: no @handle, and no user, login or avatar field
 //   - slugs are unique, and every item has its built page
 //   - a list with no items has no page, in any language
+import { pathToFileURL } from "node:url";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -13,7 +14,8 @@ const file = process.env.ISSUES_FILE ?? join(SITE, "src/data/issues.json");
 const data = JSON.parse(readFileSync(file, "utf8"));
 const LISTS = { answered: "support/answered/", known: "support/known-issues/" };
 const FIELDS = ["answer", "number", "question", "slug", "title", "url"].join();
-const { languages } = JSON.parse(readFileSync(join(SITE, "src/i18n/languages.json"), "utf8"));
+// The languages the site builds (Arabic, Hebrew, Persian and Urdu from 3.1)
+const { siteLanguages: languages } = await import(pathToFileURL(join(SITE, "src/i18n/site-languages.ts")).href);
 
 const problems = [];
 if (Object.keys(data).sort().join() !== "answered,known") problems.push(`${file}: expected exactly "answered" and "known"`);

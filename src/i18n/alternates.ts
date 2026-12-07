@@ -1,6 +1,6 @@
 // hreflang: the same page in every language that may be indexed. Shared by the
 // <head> (SEO.astro) and the sitemap (astro.config.mjs), so the two always agree.
-import languageData from "./languages.json";
+import { siteLanguages } from "./site-languages";
 import review from "./review.json";
 import { issueLists, shownLists } from "../data/issues";
 
@@ -43,7 +43,7 @@ export const alternatesFor = (code: string, page: string): Alternate[] => {
   if (!reviewed(code) || !translatedPages.includes(page)) return [];
   const href = (path: string) => `${SITE}/${path ? `${path}/` : ""}${page}`;
   const list: Alternate[] = [];
-  for (const l of languageData.languages.filter((l) => reviewed(l.code))) {
+  for (const l of siteLanguages.filter((l) => reviewed(l.code))) {
     const path = l.code === "en" ? "" : l.path;
     list.push({ hreflang: l.hreflang, href: href(path) });
     const extra = EXTRA_HREFLANG[l.code];

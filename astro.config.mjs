@@ -4,7 +4,7 @@ import { defineConfig } from "astro/config";
 import mdx from "@astrojs/mdx";
 import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
-import languageData from "./src/i18n/languages.json" with { type: "json" };
+import { siteLanguages } from "./src/i18n/site-languages.ts";
 import review from "./src/i18n/review.json" with { type: "json" };
 import { alternatesFor } from "./src/i18n/alternates.ts";
 import { assetFileNames } from "./scripts/asset-names.mjs";
@@ -12,7 +12,7 @@ import { storeTaps } from "./src/data/counter.ts";
 
 // Every app language gets its own URL tree from the start, so URLs never change
 // when a language goes live. English (UK) is the default and lives at "/".
-const locales = languageData.languages.map((l) => (l.code === l.path ? l.code : { path: l.path, codes: [l.code] }));
+const locales = siteLanguages.map((l) => (l.code === l.path ? l.code : { path: l.path, codes: [l.code] }));
 
 // Astro types locales as literal tuples; this list comes from JSON, so the type is asserted here.
 /** @type {any} */
@@ -35,7 +35,7 @@ const postDates = new Map(
         .filter(({ text }) => /^draft:\s*false\s*$/m.test(text))
         .map(({ f, text }) => {
           const [lang, file] = f.split("/");
-          const path = languageData.languages.find((l) => l.code === lang)?.path ?? lang;
+          const path = siteLanguages.find((l) => l.code === lang)?.path ?? lang;
           const date = (/^updated:\s*(\S+)/m.exec(text) ?? /^date:\s*(\S+)/m.exec(text))?.[1];
           return [`${lang === "en" ? "" : `/${path}`}/blog/${file.replace(/\.mdx?$/, "")}/`, date];
         })
@@ -56,7 +56,7 @@ const lastmodFor = (/** @type {string} */ path) =>
 /** @param {string} pathname */
 const splitPath = (pathname) => {
   const [first = "", ...rest] = pathname.replace(/^\/+/, "").split("/");
-  const lang = languageData.languages.find((l) => l.code !== "en" && l.path === first);
+  const lang = siteLanguages.find((l) => l.code !== "en" && l.path === first);
   return lang ? { code: lang.code, page: rest.join("/") } : { code: "en", page: pathname.replace(/^\/+/, "") };
 };
 // Draft translations are built but not indexed (src/i18n/review.json)
