@@ -42,6 +42,13 @@ for (const file of readdirSync(join(i18n, "before")).filter((f) => f.endsWith(".
   }
 }
 
+// Every language keeps its own earlier text for every held key English keeps
+const enBefore = Object.keys(json(join(i18n, "before", "en.json"))).filter((key) => key in gated);
+for (const file of readdirSync(join(i18n, "before")).filter((f) => f.endsWith(".json") && f !== "en.json")) {
+  const own = json(join(i18n, "before", file));
+  for (const key of enBefore) if (!(key in own)) problems.push(`${file.slice(0, -5)} ${key}: no earlier text in src/i18n/before/${file}, so the page would show the wrong words until the "${gated[key]}" stage`);
+}
+
 for (const entry of listed) problems.push(`${entry}: listed in src/i18n/held-same.json, but not a held string: remove the entry`);
 
 if (problems.length) {

@@ -1,1 +1,10 @@
-{}
+{
+  "th": {
+    "home.lead": "Thai uses ข้อความ for both text and messages, so this line does not change at v31 (step 7a, 7 December 2026)",
+    "features.lead": "Thai uses ข้อความ for both text and messages, so this line does not change at v31 (step 7a, 7 December 2026)",
+    "features.cta.text": "Thai uses ข้อความ for both text and messages, so this line does not change at v31 (step 7a, 7 December 2026)",
+    "meta.home.description": "Thai uses ข้อความ for both text and messages, so this line does not change at v31 (step 7a, 7 December 2026)",
+    "meta.features.title": "Thai uses ข้อความ for both text and messages, so this line does not change at v31 (step 7a, 7 December 2026)",
+    "meta.features.description": "Thai uses ข้อความ for both text and messages, so this line does not change at v31 (step 7a, 7 December 2026)"
+  }
+}
