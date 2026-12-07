@@ -63,6 +63,19 @@ for (const lang of langs) {
     problems.push(`${path}/${name} is not the PDF of the current ${lang}.md: run node scripts/make-white-paper-pdf.mjs --lang ${lang}`);
 }
 
+// Earlier versions (from 3.1): each archived PDF is the earlier file, byte for byte
+const ARCHIVE = join(root, "src/data/white-paper-archive.json");
+const archive = existsSync(ARCHIVE) ? JSON.parse(readFileSync(ARCHIVE, "utf8")) : {};
+for (const [version, files] of Object.entries(archive))
+  for (const [lang, fingerprint] of Object.entries(files)) {
+    const path = lang === "en" ? "security/white-paper" : `${lang.toLowerCase()}/security/white-paper`;
+    const name = `doughnut-forge-white-paper-${version}-${lang}.pdf`;
+    const file = join(dist, path, name);
+    if (!existsSync(file)) problems.push(`${path}/${name} is missing (archived ${version} PDF)`);
+    else if (createHash("sha256").update(readFileSync(file)).digest("hex") !== fingerprint)
+      problems.push(`${path}/${name} is not the archived ${version} PDF (its fingerprint changed)`);
+  }
+
 if (problems.length) {
   console.error(`check-white-paper:\n  ${problems.join("\n  ")}`);
   process.exit(1);
