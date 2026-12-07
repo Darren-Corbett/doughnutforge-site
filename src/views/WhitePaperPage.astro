@@ -67,7 +67,7 @@ const earlier = reached("v31")
               <ul role="list">
                 {earlier.map((e) => (
                   <li>
-                    <a href={e.href}>{fill(t("whitePaper.earlier.link"), { version: e.version })}</a>
+                    <a href={e.href}><bdi>{fill(t("whitePaper.earlier.link"), { version: e.version })}</bdi></a>
                   </li>
                 ))}
               </ul>
