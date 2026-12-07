@@ -18,3 +18,11 @@ test("right to left mirrors the sample's hide and show animations", () => {
   expect(style).toMatch(/\[dir="rtl"\][^{]*\.layer-plain[^{]*\{\s*animation-name:\s*hide-plain-rtl/);
   expect(style).toMatch(/\[dir="rtl"\][^{]*\.layer-cipher[^{]*\{\s*animation-name:\s*show-cipher-rtl/);
 });
+
+// Inside right-to-left text, code, file names, keys, versions and code blocks stay
+// left to right and are kept apart from the text around them (step 8); in
+// left-to-right pages the rule changes nothing
+test("code and code blocks stay left to right, isolated, on every page", () => {
+  const css = readFileSync(new URL("../../src/styles/global.css", import.meta.url), "utf8");
+  expect(css).toMatch(/:where\(code, kbd, samp, pre\)\s*\{[^}]*direction:\s*ltr;[^}]*unicode-bidi:\s*isolate;/);
+});
