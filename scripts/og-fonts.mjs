@@ -21,6 +21,11 @@ export const FAMILIES = {
   ko: ["Noto Sans CJK KR", "Noto Sans"],
   th: ["Noto Sans Thai", "Noto Sans"],
   hi: ["Noto Sans Devanagari", "Noto Sans"],
+  // From 3.1: right-to-left scripts; Urdu in the app's own Nastaliq
+  ar: ["Noto Sans Arabic", "Noto Sans"],
+  fa: ["Noto Sans Arabic", "Noto Sans"],
+  he: ["Noto Sans Hebrew", "Noto Sans"],
+  ur: ["Noto Nastaliq Urdu", "Noto Sans"],
 };
 export const LATIN = ["Noto Sans"];
 export const familiesFor = (lang) => FAMILIES[lang] ?? LATIN;
