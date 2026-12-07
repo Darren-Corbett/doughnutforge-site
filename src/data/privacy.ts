@@ -4,13 +4,19 @@
 // build if a page differs from it by a single character or link.
 import { reached, type Stage } from "./stages";
 
-type Policy = { links: Record<string, string>; strings: Record<PolicyKey, string>; held?: Partial<Record<PolicyKey, Stage>> };
+type Policy = {
+  links: Record<string, string>;
+  strings: Record<PolicyKey, string>;
+  held?: Partial<Record<PolicyKey, Stage>>;
+  retired?: Partial<Record<PolicyKey, Stage>>;
+};
 export type PolicyKey =
   | "title"
   | "effectiveDate"
   | "hero"
   | "sec1Title"
   | "sec1Desc"
+  | "sec1DescV31"
   | "sec1Permissions"
   | "sec2Title"
   | "sec2Desc"
@@ -35,12 +41,17 @@ export type PolicyKey =
 const files = import.meta.glob<Policy>("../content/legal/privacy/*.json", { eager: true, import: "default" });
 
 /**
- * Parts of the policy held back until a launch stage (en.json "held"): the page
+ * Parts of the policy not shown now: held back until a launch stage (en.json "held"),
+ * or retired once one is reached ("retired", replaced by a held part). The page
  * leaves them out and marks them, and scripts/check-privacy-wording.mjs accepts
  * only those as missing
  */
-export const heldParts = (): PolicyKey[] =>
-  (Object.entries(files["../content/legal/privacy/en.json"]?.held ?? {}) as [PolicyKey, Stage][]).filter(([, stage]) => !reached(stage)).map(([key]) => key);
+export const heldParts = (): PolicyKey[] => {
+  const en = files["../content/legal/privacy/en.json"];
+  const keys = (map: Policy["held"], shown: (stage: Stage) => boolean) =>
+    (Object.entries(map ?? {}) as [PolicyKey, Stage][]).filter(([, stage]) => !shown(stage)).map(([key]) => key);
+  return [...keys(en?.held, reached), ...keys(en?.retired, (stage) => !reached(stage))];
+};
 
 /** The policy in one language, with links made into <a> tags. Every site language has its own file. */
 export const getPolicy = (lang: string) => {

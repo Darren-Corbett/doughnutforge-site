@@ -18,7 +18,8 @@ const held = heldParts();
 // Sections 1 to 5 are one paragraph each; section 1 adds what the app asks
 // permission for from 3.1, and section 2 the in-app purchase line once a phone
 // store sells it; section 6, the website, has several
-const extra: Partial<Record<number, PolicyKey[]>> = { 1: ["sec1Permissions"], 2: ["sec2Purchase"] };
+// Section 1's paragraph becomes sec1DescV31 at v31 (it adds message files)
+const extra: Partial<Record<number, PolicyKey[]>> = { 1: ["sec1DescV31", "sec1Permissions"], 2: ["sec2Purchase"] };
 const sections: { title: PolicyKey; texts: PolicyKey[] }[] = [
   ...[1, 2, 3, 4, 5].map((n) => ({
     title: `sec${n}Title` as PolicyKey,
