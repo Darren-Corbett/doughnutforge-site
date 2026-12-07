@@ -11472,5 +11472,22 @@
         "issue": "'Offline' is ללא אינטרנט in titles (what Hebrew speakers search for), not אופליין."
       }
     ]
+  },
+  "fa": {
+    "status": "reviewed",
+    "reviewedBy": "subagent (independent of the drafter)",
+    "reviewedAt": "2026-12-07",
+    "findings": [
+      {
+        "key": "faq.unlock.a",
+        "severity": "note",
+        "issue": "The App Store has no Persian, so the purchase is named by its English store name «Encrypt files»; check what Google Play shows in Persian."
+      },
+      {
+        "key": "(digits)",
+        "severity": "note",
+        "issue": "Persian digits throughout, as the app, including version numbers («Doughnut Forge ۳٫۰», «Windows ۱۱»)."
+      }
+    ]
   }
 }
