@@ -113,7 +113,8 @@ if (args.strict) {
     process.exit(1);
   }
   console.log(mumHead);
-} else {
+} else if (!args.summary) {
+  // --summary keeps to one line; npm run lint:copy lists the mum test's hits
   console.log(mumHead);
   for (const m of [...mum, ...mumRoadmap.map((r) => `(roadmap, list only) ${r}`)]) console.log(`  ${m}`);
 }
