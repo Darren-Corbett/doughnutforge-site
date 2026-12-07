@@ -10,7 +10,7 @@ const dir = new URL("../../docs/forge-privacy/.github/ISSUE_TEMPLATE/", import.m
 const read = (file: string) => parse(readFileSync(`${dir}${file}`, "utf8"));
 
 const WARNING =
-  "**Never attach vault files, identity files, your backup phrase (recovery words), passwords or passphrases, or screenshots that show them.**";
+  "**Never attach your encrypted files, your recovery words, your password, or screenshots that show any of them.**";
 const PLATFORMS = ["Mac", "Windows", "iPhone", "iPad"];
 const PERSONAL = /name|e-?mail|phone|address|contact|account/i;
 const FORMS = { "bug_report.yml": "bug", "question.yml": "question", "feature_idea.yml": "enhancement" };
