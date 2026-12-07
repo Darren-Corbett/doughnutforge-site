@@ -460,11 +460,20 @@ test("Home: what is next, once the new roadmap is live", async ({ page }) => {
   if (!v3()) return;
   await expect(next).toHaveText("Next");
   const block = page.locator("section", { has: next });
-  await expect(block.locator("h3")).toHaveText("Doughnut Forge 3.1");
-  await expect(block.locator("li")).toHaveText([
-    "Arabic, Hebrew, Persian and Urdu on iPhone, iPad and Android, laid out right to left.",
-    "Private messages: write a message, add photos, videos or files, and send it as a small file. Only you and the people you choose can open it.",
-  ]);
+  // On release day the block shows 3.2's agreed summary and its five lines (Darren, 7 December 2026)
+  if (reached("v31")) {
+    await expect(block.locator("h3")).toHaveText("Doughnut Forge 3.2");
+    await expect(block.locator(".next-summary")).toHaveText("More ways to keep your messages private.");
+    await expect(block.locator("li")).toHaveCount(5);
+    await expect(block.locator("li").first()).toContainText("send a message as three pieces");
+  } else {
+    await expect(block.locator("h3")).toHaveText("Doughnut Forge 3.1");
+    await expect(block.locator(".next-summary")).toHaveCount(0);
+    await expect(block.locator("li")).toHaveText([
+      "Arabic, Hebrew, Persian and Urdu on iPhone, iPad and Android, laid out right to left.",
+      "Private messages: write a message, add photos, videos or files, and send it as a small file. Only you and the people you choose can open it.",
+    ]);
+  }
   // The security review stays on the roadmap page only (owner, 25 November 2026)
   await expect(block).not.toContainText("A full security review");
   await expect(block.locator('a[href="/roadmap/"]')).toHaveText("See the roadmap");
