@@ -1,7 +1,77 @@
 [
-  { "text": "spare key", "reason": "The home page specimen is a real-looking note (\"the spare key is in the blue pot\"), not a word about the app.", "approved": "Darren, 3 Dec 2026" },
-  { "text": "keyboard shortcuts", "reason": "Mac and Windows menus: everyday words for keys on a keyboard, not encryption keys.", "approved": "Darren, 3 Dec 2026" },
-  { "text": "fingerprint or face unlock", "reason": "The words the phone itself uses; fine by the rule (\"fingerprint unlock\" is fine).", "approved": "Darren, 3 Dec 2026" },
-  { "text": "What does post-quantum encryption mean?", "reason": "The FAQ question people search for; its answer explains the term plainly.", "approved": "Darren, 3 Dec 2026" },
-  { "text": "faq.quantum.a", "reason": "The answer to \"What does post-quantum encryption mean?\" (the whole string, by key).", "approved": "Darren, 3 Dec 2026" }
+  {
+    "text": "spare key",
+    "reason": "The home page specimen is a real-looking note (\"the spare key is in the blue pot\"), not a word about the app.",
+    "approved": "Darren, 3 Dec 2026"
+  },
+  {
+    "text": "keyboard shortcuts",
+    "reason": "Mac and Windows menus: everyday words for keys on a keyboard, not encryption keys.",
+    "approved": "Darren, 3 Dec 2026"
+  },
+  {
+    "text": "fingerprint or face unlock",
+    "reason": "The words the phone itself uses; fine by the rule (\"fingerprint unlock\" is fine).",
+    "approved": "Darren, 3 Dec 2026"
+  },
+  {
+    "text": "What does post-quantum encryption mean?",
+    "reason": "The FAQ question people search for; its answer explains the term plainly.",
+    "approved": "Darren, 3 Dec 2026"
+  },
+  {
+    "text": "faq.quantum.a",
+    "reason": "The answer to \"What does post-quantum encryption mean?\" (the whole string, by key).",
+    "approved": "Darren, 3 Dec 2026"
+  },
+  {
+    "text": "security.report.include",
+    "reason": "Addressed to security researchers reporting a problem; they need the exact words (private keys).",
+    "approved": "Darren, 7 Dec 2026"
+  },
+  {
+    "text": "meta.technical.title",
+    "reason": "The technical page's title: technical readers search for these words.",
+    "approved": "Darren, 7 Dec 2026"
+  },
+  {
+    "text": "meta.technical.description",
+    "reason": "The technical page's description: technical readers search for these words.",
+    "approved": "Darren, 7 Dec 2026"
+  },
+  {
+    "text": "2-step verification",
+    "reason": "Quoting the NCSC's own name for it, in the Oyster post's advice and sources.",
+    "approved": "Darren, 7 Dec 2026"
+  },
+  {
+    "text": "Kim Key",
+    "reason": "An author's name in the sources of should-i-delete-apps-for-privacy.",
+    "approved": "Darren, 7 Dec 2026"
+  },
+  {
+    "text": "Keep the key with you",
+    "reason": "Quoting the ICO's advice on encryption keys, in protect-personal-files-from-data-breaches.",
+    "approved": "Darren, 7 Dec 2026"
+  },
+  {
+    "text": "store the key in the same cloud storage",
+    "reason": "Quoting the ICO's advice on encryption keys, in protect-personal-files-from-data-breaches.",
+    "approved": "Darren, 7 Dec 2026"
+  },
+  {
+    "text": "with the key in your hands",
+    "reason": "protect-personal-files-from-data-breaches: the general idea of holding the key yourself.",
+    "approved": "Darren, 7 Dec 2026"
+  },
+  {
+    "text": "may hold a key that could help recover files",
+    "reason": "The NAS's own encryption, in synology-nas-ransomware.",
+    "approved": "Darren, 7 Dec 2026"
+  },
+  {
+    "text": "access tokens and keys",
+    "reason": "The NAS's own access keys, in synology-nas-ransomware.",
+    "approved": "Darren, 7 Dec 2026"
+  }
 ]

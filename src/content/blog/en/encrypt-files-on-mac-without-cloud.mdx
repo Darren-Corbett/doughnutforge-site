@@ -6,6 +6,7 @@ date: 2026-10-23
 draft: false
 lang: en
 ---
+import Stage from "../../../components/blog/Stage.astro";
 import Flow from "../../../components/blog/Flow.astro";
 import FolderPlus from "@lucide/astro/icons/folder-plus";
 import FileLock from "@lucide/astro/icons/file-lock";
@@ -44,7 +45,7 @@ Doughnut Forge encrypts files, folders and text on your Mac. It needs no account
 
 When you first open the app, you see one short welcome, then one choice: create your identity, or restore it. When you create it, the app gives you **24 recovery words**. Write them down and keep them somewhere safe: they are the way back to your identity if you ever need it. After you write them down, the app asks for two of them, to help you catch a mistake in your copy. Your identity is stored only on this Mac and protected by your password.
 
-If you forget your password, choose **Trouble unlocking?** on the lock screen and set a new one with your recovery words. If you lose both the password and the recovery words, your identity and your encrypted files cannot be recovered. No one can unlock them for you, because your password and keys are never stored on a server.
+If you forget your password, choose **Trouble unlocking?** on the lock screen and set a new one with your recovery words. If you lose both the password and the recovery words, your identity and your encrypted files cannot be recovered. <Stage until="v31">No one can unlock them for you, because your password and keys are never stored on a server.</Stage><Stage from="v31">No one can unlock them for you, because your password and recovery words are never stored on a server.</Stage>
 
 ### Encrypt a file or folder
 
