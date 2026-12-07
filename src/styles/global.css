@@ -366,3 +366,11 @@ html:is(:lang(th), :lang(hi)) :is(h1, h2, h3, .tagline, .statement, .row-name) {
 html:is(:lang(ja), :lang(zh), :lang(ko)) :is(h1, h2, h3, .tagline, .statement, .row-name) {
   line-height: 1.25 !important;
 }
+
+/* Right to left (3.1): code, file names, keys, versions and code blocks read left to
+   right inside Arabic, Hebrew, Persian and Urdu text, kept apart from the words
+   around them. Left-to-right pages look the same. */
+:where(code, kbd, samp, pre) {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
