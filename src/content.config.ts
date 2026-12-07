@@ -35,6 +35,8 @@ const blog = defineCollection({
       draft: z.boolean().default(true),
       /** Held until this release stage is reached (src/data/stages.ts): the 3.0 launch posts go live with the launch */
       stage: z.enum(["android", "mobileFree", "first3", "all3", "live3"]).optional(),
+      /** Out of the mum test's word check (scripts/mum-test.mjs), always with a reason: "exempt: <reason>" */
+      mumTest: z.string().regex(/^exempt: \S/).optional(),
       image: image().optional(),
       imageAlt: z.string().optional(),
       lang: z.string(),

@@ -8,9 +8,14 @@
 // on the site that day is approved as it is in scripts/copy-lint-known.json, and
 // any new finding fails the build until it is fixed or the owner approves it.
 //
+// It also runs the mum test (scripts/mum-test.mjs) on the English as it will read at
+// 3.1: a report until the v31 switch is on, then any open hit fails --strict.
+//
 //   node scripts/check-copy.mjs [--dist <dir>] [--summary] [--strict]
 import { readdirSync, readFileSync } from "node:fs";
+import { pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
+import { inScopeKey, openHits, postText } from "./mum-test.mjs";
 import { blocksOf, langOf } from "./page-text.mjs";
 
 const root = new URL("..", import.meta.url).pathname;
@@ -78,6 +83,40 @@ const all = [...findings.values()];
 const open = all.filter((f) => !f.approved);
 const plural = (n, s) => `${n} ${s}${n === 1 ? "" : "s"}`;
 const head = `check-copy: ${plural(open.length, "finding")} on ${plural(pages, "English page")}${all.length > open.length ? `, ${all.length - open.length} approved` : ""}`;
+
+// The mum test, on the source: every in-scope string and every post not marked exempt
+const mumKnown = JSON.parse(readFileSync(`${root}scripts/mum-test-known.json`, "utf8"));
+const v31 = JSON.parse(readFileSync(`${root}src/data/release.json`, "utf8")).v31 === true;
+const enUi = (await import(pathToFileURL(`${root}src/i18n/ui/en.ts`).href)).default;
+const mum = [];
+const mumRoadmap = [];
+for (const [key, text] of Object.entries(enUi)) {
+  if (mumKnown.some((k) => k.text === key)) continue;
+  const hits = openHits(text, mumKnown);
+  if (hits.length) (key.startsWith("roadmap.") ? mumRoadmap : inScopeKey(key) ? mum : []).push(`${key}: "${hits.join('", "')}" in "${text}"`);
+}
+const postsDir = `${root}src/content/blog/en/`;
+for (const file of readdirSync(postsDir).filter((f) => /\.mdx?$/.test(f)).sort()) {
+  const { exempt, text } = postText(readFileSync(`${postsDir}${file}`, "utf8"));
+  if (exempt) continue;
+  for (const block of text.split(/\n\s*\n/)) {
+    const hits = openHits(block, mumKnown);
+    if (hits.length) mum.push(`blog/${file}: "${hits.join('", "')}" in "${block.trim().slice(0, 160)}"`);
+  }
+}
+const mumHead = `check-copy: mum test, ${plural(mum.length, "open hit")}${v31 ? "" : " (report only until v31)"}; ${plural(mumRoadmap.length, "roadmap hit")} listed for the owner`;
+
+if (args.strict) {
+  if (v31 && mum.length) {
+    console.error(`${mumHead}. Fix these, or ask the owner to approve them in scripts/mum-test-known.json:`);
+    for (const m of mum) console.error(`  ${m}`);
+    process.exit(1);
+  }
+  console.log(mumHead);
+} else {
+  console.log(mumHead);
+  for (const m of [...mum, ...mumRoadmap.map((r) => `(roadmap, list only) ${r}`)]) console.log(`  ${m}`);
+}
 
 if (args.strict) {
   if (open.length) {

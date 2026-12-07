@@ -1,0 +1,7 @@
+[
+  { "text": "spare key", "reason": "The home page specimen is a real-looking note (\"the spare key is in the blue pot\"), not a word about the app.", "approved": "Darren, 3 Dec 2026" },
+  { "text": "keyboard shortcuts", "reason": "Mac and Windows menus: everyday words for keys on a keyboard, not encryption keys.", "approved": "Darren, 3 Dec 2026" },
+  { "text": "fingerprint or face unlock", "reason": "The words the phone itself uses; fine by the rule (\"fingerprint unlock\" is fine).", "approved": "Darren, 3 Dec 2026" },
+  { "text": "What does post-quantum encryption mean?", "reason": "The FAQ question people search for; its answer explains the term plainly.", "approved": "Darren, 3 Dec 2026" },
+  { "text": "faq.quantum.a", "reason": "The answer to \"What does post-quantum encryption mean?\" (the whole string, by key).", "approved": "Darren, 3 Dec 2026" }
+]
