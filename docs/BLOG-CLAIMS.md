@@ -675,3 +675,27 @@ Not claimed: who is targeted most; any figures; any product or service beyond th
 | 19.D1 | No claim about Doughnut Forge in the text; the closing box only; links to the hackers post | `blog.cta.*`; backlog row S-AI2 | repo |
 
 Not claimed: Starling's survey figures (one bank's poll); any victims' stories; that a fake can always be heard.
+
+## Post 20: What is new in Doughnut Forge 3.1 (draft, held for the "v31" stage)
+`src/content/blog/en/whats-new-in-doughnut-forge-3-1.mdx`, phrase "Doughnut Forge 3.1". Written 7 December 2026 at the owner's request, `draft: true` until the owner's yes and `stage: v31` either way. The mum test applies (not exempt). Sources: the agreed roadmap lines (`roadmap.v31.*`, `roadmap.v32.text`, in `src/i18n/ui/en.ts`); P = the 3.1 prompt's "Facts for 3.1 copy" (7 December 2026); the app's strings on `chore/messages-notes-sweep` (5351eef2c, read only).
+
+| # | Claim in the post | Source | Checked |
+|---|---|---|---|
+| 20.1 | Four new languages, private messages, and extra protection for the people you trust | `roadmap.v31.text` (exact) | 2026-12-07 |
+| 20.2 | Write a message, add photos, videos or files, send it as a small file; only you and the people you choose can open it | `roadmap.v31.messages` (exact) | 2026-12-07 |
+| 20.3 | Conversations are in the Chats tab | P ("private messages, in a tab called Chats"); `tabs.text` | 2026-12-07 |
+| 20.4 | Send it by email, a chat app or any other way | P ("Messages are sent as files"); R: a file goes any way a file goes | 2026-12-07 |
+| 20.5 | Never saved unlocked; shows only while open | `roadmap.v31.unlocked` (exact) | 2026-12-07 |
+| 20.6 | Camera from a message on iPhone and iPad | P ("photos and videos can be taken with the camera on iPhone and iPad") | 2026-12-07 |
+| 20.7 | Messages and replies free; photos, videos or files in a message need the one-off Encrypt files unlock on iPhone, iPad and Android; opening always free; Mac and Windows paid apps | P, Pricing | 2026-12-07 |
+| 20.8 | The photos fact, exactly | P, Photos in messages | 2026-12-07 |
+| 20.9 | File cards on Android and Windows, opening in another app | P | 2026-12-07 |
+| 20.10 | Messages always sent as files; older copied text opens with Open a copied message | P; app `messages.json` ("Open a copied message") | 2026-12-07 |
+| 20.11 | Check a contact with a short code you pass on yourself; swap cards, send codes, each types the other's | `roadmap.v31.check` (exact); app `contacts.json` ("Now send your one-time code", "Type the code {{alias}} sent you") | 2026-12-07 |
+| 20.12 | Once both have typed each other's code, extra protection, set up automatically | `roadmap.v31.layer` (exact) | 2026-12-07 |
+| 20.13 | A checked contact shows a tick; the (i) explains it | P ("The tick on a checked contact is the only sign. The (i) ...") | 2026-12-07 |
+| 20.14 | Arabic, Hebrew, Persian and Urdu on iPhone, iPad and Android, right to left; the website too | `roadmap.v31.rtl` (exact); the site's four languages at v31 | 2026-12-07 |
+| 20.15 | A shared contact card links to a short page about the app | P, step 3 (/hello; the card's words are DRAFT) | 2026-12-07 |
+| 20.16 | Next is 3.2: more ways to keep your messages private | `roadmap.v32.text` (exact) | 2026-12-07 |
+
+Not claimed: which platforms write messages (a question for the app); the keyboard (left to the white paper); permissions; any 3.2 detail beyond its summary (its lines say "keys", a mum-test word); dates; prices.

@@ -33,8 +33,8 @@ const blog = defineCollection({
       sameDayOrder: z.number().int().optional(),
       /** New posts start as drafts; they are published only after approval */
       draft: z.boolean().default(true),
-      /** Held until this release stage is reached (src/data/stages.ts): the 3.0 launch posts go live with the launch */
-      stage: z.enum(["android", "mobileFree", "first3", "all3", "live3"]).optional(),
+      /** Held until this release stage is reached (src/data/stages.ts): the 3.0 launch posts went live with the launch; the 3.1 post goes live on release day (v31) */
+      stage: z.enum(["android", "mobileFree", "first3", "all3", "live3", "v31"]).optional(),
       /** Out of the mum test's word check (scripts/mum-test.mjs), always with a reason: "exempt: <reason>" */
       mumTest: z.string().regex(/^exempt: \S/).optional(),
       image: image().optional(),
