@@ -27,7 +27,7 @@ const exec = async (script: string, dist: string, extra: string[] = []) => {
 const COUNT_PAGES = JSON.stringify({ pages: { "/": "en" }, stores: ["app-store"] });
 
 /** A fake dist with the production files and a home page carrying the placeholder ID, stamped unless told not to */
-const site = async ({ stamped = true, countPages = COUNT_PAGES as string | null } = {}) => {
+const site = async ({ stamped = true, countPages = COUNT_PAGES as string | null, paper = true } = {}) => {
   const dist = mkdtempSync(join(tmpdir(), "dist-"));
   mkdirSync(join(dist, ".well-known"));
   copyFileSync(`${root}public/.well-known/apple-app-site-association`, join(dist, ".well-known/apple-app-site-association"));
@@ -37,7 +37,7 @@ const site = async ({ stamped = true, countPages = COUNT_PAGES as string | null 
   if (countPages !== null) writeFileSync(join(dist, "count-pages.json"), countPages);
   writeFileSync(join(dist, "index.html"), `<!doctype html><html><head><meta name="build-id" content="${PLACEHOLDER}"></head><body></body></html>`);
   // security.txt names the white paper once it is published, so the site has its page
-  if (readFileSync(`${root}public/.well-known/security.txt`, "utf8").includes("security/white-paper")) {
+  if (paper && readFileSync(`${root}public/.well-known/security.txt`, "utf8").includes("security/white-paper")) {
     mkdirSync(join(dist, "security/white-paper"), { recursive: true });
     writeFileSync(join(dist, "security/white-paper/index.html"), `<!doctype html><html><head><meta name="build-id" content="${PLACEHOLDER}"></head><body></body></html>`);
   }
@@ -176,7 +176,7 @@ test("passes when every SVG in the assets is different", async () => {
 // policy that answers 404, never a published paper security.txt leaves out
 const PAPER_POLICY = "Policy: https://doughnut-forge.app/security/white-paper/";
 const withPaper = async ({ page, policy }: { page: boolean; policy: boolean }) => {
-  const dist = await site({ stamped: false });
+  const dist = await site({ stamped: false, paper: false });
   const txt = read(dist, ".well-known/security.txt").replace(`${PAPER_POLICY}\n`, "");
   writeFileSync(join(dist, ".well-known/security.txt"), policy ? txt.replace("Canonical:", `${PAPER_POLICY}\nCanonical:`) : txt);
   if (page) {
