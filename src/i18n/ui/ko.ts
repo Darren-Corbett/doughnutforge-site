@@ -394,7 +394,7 @@ export default {
   "technical.visible.format.text": "보입니다.",
   "technical.visible.older": "이전 버전으로 만든 .vlt2 파일은 모두 현재 버전에서 계속 열립니다.",
   "technical.text.title": "이전 버전에서 텍스트로 복사한 메시지",
-  "technical.text.intro": "메시지는 파일로 보내집니다. 이전 버전에서 텍스트로 복사한 메시지는 일반 텍스트입니다. BEGIN FORGE ENCLAVE 줄과 END FORGE ENCLAVE 줄 사이에 있는 표준 Base64입니다. 지금도 “복사한 메시지 열기”로 열 수 있습니다.",
+  "technical.text.intro": "메시지는 파일로 전송됩니다. 이전 버전에서 텍스트로 복사한 메시지는 일반 텍스트입니다. BEGIN FORGE ENCLAVE 줄과 END FORGE ENCLAVE 줄 사이에 있는 표준 Base64입니다. 지금도 “복사한 메시지 열기”로 열 수 있습니다.",
   "technical.text.wrap.label": "줄바꿈은 괜찮습니다.",
   "technical.text.wrap.text": "메시지를 열 때 공백과 줄바꿈은 무시됩니다.",
   "technical.text.around.label": "앞뒤에 다른 텍스트가 있어도 괜찮습니다.",

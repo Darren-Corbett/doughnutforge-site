@@ -386,7 +386,7 @@ export default {
   "technical.visible.format.text": "zichtbaar.",
   "technical.visible.older": "Elk .vlt2-bestand dat met een eerdere versie is gemaakt, opent nog steeds in de huidige versie.",
   "technical.text.title": "Berichten die een eerdere versie als tekst heeft gekopieerd",
-  "technical.text.intro": "Berichten worden als bestanden verstuurd. Een bericht dat een eerdere versie als tekst heeft gekopieerd, is platte tekst: standaard Base64 tussen een regel BEGIN FORGE ENCLAVE en een regel END FORGE ENCLAVE. Het opent nog steeds met ‘Een gekopieerd bericht openen’.",
+  "technical.text.intro": "Berichten worden als bestanden verstuurd. Een bericht dat een eerdere versie als tekst heeft gekopieerd, is platte tekst: standaard Base64 tussen een regel BEGIN FORGE ENCLAVE en een regel END FORGE ENCLAVE. Het is nog steeds te openen met ‘Een gekopieerd bericht openen’.",
   "technical.text.wrap.label": "Afgebroken regels zijn geen probleem.",
   "technical.text.wrap.text": "Spaties en regeleinden worden genegeerd wanneer het bericht wordt geopend.",
   "technical.text.around.label": "Extra tekst eromheen is geen probleem.",
