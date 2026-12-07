@@ -11,9 +11,9 @@
   "legal.trademarks.other": "Android est une marque de Google LLC. Linux est la marque déposée de Linus Torvalds aux États-Unis et dans d'autres pays.",
   "meta.roadmap.description": "Ce qui est prévu ensuite pour Doughnut Forge, notamment Android et un audit de sécurité indépendant.",
   "faq.share.a": "Demandez à l'autre personne sa carte de contact (un fichier .vltc2) et ajoutez-la à vos Contacts. Chiffrez ensuite le fichier et choisissez cette personne parmi celles qui peuvent l'ouvrir. Envoyez le fichier chiffré comme vous le souhaitez, par exemple par e-mail, dans une app de messagerie ou sur une clé USB. Seules les personnes que vous avez choisies peuvent l'ouvrir.",
-  "security.quantum.title": "Chiffrement post-quantique",
-  "security.quantum.text": "Doughnut Forge est conçu pour résister aux attaques des futurs ordinateurs quantiques, en utilisant des algorithmes post-quantiques normalisés par le NIST en complément d'algorithmes classiques.",
-  "faq.quantum.a": "À l'avenir, de puissants ordinateurs quantiques pourraient être capables de casser une partie du chiffrement largement utilisé aujourd'hui. Doughnut Forge est conçu pour résister aux attaques des futurs ordinateurs quantiques. Il utilise des méthodes plus récentes créées dans ce but, publiées comme normes par l'organisme de normalisation américain NIST, en complément de méthodes éprouvées de longue date.",
+  "security.quantum.title": "Chiffrez et partagez en privé, avec une protection conçue pour l'ère quantique.",
+  "security.quantum.text": "Doughnut Forge est conçu pour résister aux attaques des futurs ordinateurs quantiques, en utilisant des algorithmes post-quantiques normalisés par le NIST en complément d'algorithmes classiques, pour protéger les fichiers et pour les signer.",
+  "faq.quantum.a": "À l'avenir, de puissants ordinateurs quantiques pourraient être capables de casser une partie du chiffrement largement utilisé aujourd'hui. Doughnut Forge est conçu pour résister aux attaques des futurs ordinateurs quantiques. Il utilise des méthodes plus récentes créées dans ce but, publiées comme normes par l'organisme de normalisation américain NIST, en complément de méthodes éprouvées de longue date. Il les utilise pour verrouiller les fichiers, et pour les signer, afin que l'app puisse indiquer lequel de vos contacts a créé un fichier.",
   "meta.technical.description": "Les méthodes standard de Doughnut Forge : AES-256-GCM, X25519 avec ML-KEM-768, Argon2id, ce qui est visible sans la clé, et son comportement réseau.",
   "technical.glance.exchange": "Échange de clés hybride post-quantique",
   "technical.keys.exchange.text": "la clé de chaque élément est scellée séparément pour chaque destinataire, et pour vous, avec X25519 associé à ML-KEM-768. Les deux secrets partagés sont combinés avec SHA-256.",
@@ -57,5 +57,14 @@
   "roadmap.v32.keys": "Les messages envoyés à un contact vérifié utilisent des clés qui changent sans cesse, si bien qu’une personne qui les enregistre ne peut toujours pas les lire si vos clés d’identité sont dérobées plus tard.",
   "roadmap.v32.proof": "Dans les conversations en tête-à-tête avec un contact vérifié, les messages prouvent à vous deux qui les a envoyés, et à personne d’autre.",
   "roadmap.v32.forget": "Faites oublier à votre appareil les messages échangés avec un contact vérifié après un délai que vous choisissez.",
-  "roadmap.v33.text": "Une version axée sur la solidité, pas sur de nouvelles fonctions."
+  "roadmap.v33.text": "Une version axée sur la solidité, pas sur de nouvelles fonctions.",
+  "features.longTerm.text": "Utilise un chiffrement post-quantique, conçu pour résister aux attaques des futurs ordinateurs quantiques.",
+  "support.ask.warning": "Ne joignez jamais de fichiers de coffre-fort, de fichiers d'identité, vos mots de récupération, de mots de passe ou de phrases secrètes, ni de captures d'écran qui les montrent.",
+  "faq.storage.q": "Où sont conservés mes fichiers et mes clés ?",
+  "faq.storage.a": "Sur votre appareil. Votre mot de passe et vos clés ne sont jamais stockés sur un serveur ni envoyés sur le réseau. Les fichiers chiffrés vont là où vous choisissez de les enregistrer ou de les envoyer.",
+  "faq.recipient.a": "Oui. Elle l'ouvre dans Doughnut Forge avec sa propre identité. C'est ce qui le garde privé : personne sans l'une des identités choisies ne peut l'ouvrir.",
+  "meta.privacy.description": "Comment Doughnut Forge traite vos données. L'app garde vos fichiers et vos clés sur votre appareil et ne collecte rien. Ce site ne conserve que des totaux quotidiens anonymes de pages vues.",
+  "security.keys.title": "Vos clés restent avec vous",
+  "security.keys.text": "Votre mot de passe et vos clés restent sur votre appareil. Ils ne sont jamais stockés sur un serveur ni envoyés sur le réseau.",
+  "faq.code.a": "Avec cette mise à jour, la carte de contact de chacun contient de nouvelles clés, donc le code de contact de chacun a changé une fois. Il compte toujours 16 caractères en quatre groupes. Partagez de nouveau votre carte de contact avec les personnes avec qui vous échangez, et comparez de nouveau les codes lorsqu'un contact vous envoie sa nouvelle carte."
 }

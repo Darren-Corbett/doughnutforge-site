@@ -11,9 +11,9 @@
   "legal.trademarks.other": "Android adalah merek dagang Google LLC. Linux adalah merek dagang terdaftar milik Linus Torvalds di AS dan negara lain.",
   "meta.roadmap.description": "Apa yang direncanakan berikutnya untuk Doughnut Forge, termasuk Android dan audit keamanan independen.",
   "faq.share.a": "Mintalah kartu kontak orang tersebut (file .vltc2) dan tambahkan ke Kontak Anda. Lalu enkripsi file dan pilih orang itu sebagai orang yang dapat membukanya. Kirim file terenkripsi dengan cara apa pun, misalnya lewat email, aplikasi perpesanan, atau flashdisk USB. Hanya orang yang Anda pilih yang dapat membukanya.",
-  "security.quantum.title": "Enkripsi pascakuantum",
-  "security.quantum.text": "Doughnut Forge dirancang untuk tahan terhadap serangan komputer kuantum di masa depan, dengan menggunakan algoritma pascakuantum yang distandardisasi oleh NIST bersama algoritma klasik.",
-  "faq.quantum.a": "Di masa depan, komputer kuantum yang kuat mungkin dapat membobol sebagian enkripsi yang banyak digunakan saat ini. Doughnut Forge dirancang untuk tahan terhadap serangan komputer kuantum di masa depan. Aplikasi ini menggunakan metode yang lebih baru yang dibuat untuk tujuan ini, yang diterbitkan sebagai standar oleh badan standar AS, NIST, bersama metode yang sudah lama dipercaya.",
+  "security.quantum.title": "Enkripsi dan bagikan secara privat, dengan perlindungan yang dirancang untuk era kuantum.",
+  "security.quantum.text": "Doughnut Forge dirancang untuk tahan terhadap serangan komputer kuantum di masa depan, dengan menggunakan algoritma pascakuantum yang distandardisasi oleh NIST bersama algoritma klasik, untuk melindungi file dan menandatanganinya.",
+  "faq.quantum.a": "Di masa depan, komputer kuantum yang kuat mungkin dapat membobol sebagian enkripsi yang banyak digunakan saat ini. Doughnut Forge dirancang untuk tahan terhadap serangan komputer kuantum di masa depan. Aplikasi ini menggunakan metode yang lebih baru yang dibuat untuk tujuan ini, yang diterbitkan sebagai standar oleh badan standar AS, NIST, bersama metode yang sudah lama dipercaya. Metode ini digunakan untuk mengunci file dan menandatanganinya, sehingga aplikasi dapat menunjukkan kontak mana yang membuat sebuah file.",
   "meta.technical.description": "Metode standar yang digunakan Doughnut Forge: AES-256-GCM, X25519 bersama ML-KEM-768, Argon2id, apa yang terlihat tanpa kunci, dan perilaku jaringannya.",
   "technical.glance.exchange": "Pertukaran kunci hibrida pascakuantum",
   "technical.keys.exchange.text": "kunci setiap item disegel secara terpisah untuk setiap penerima, dan untuk Anda, menggunakan X25519 bersama ML-KEM-768. Kedua rahasia bersama digabungkan dengan SHA-256.",
@@ -57,5 +57,14 @@
   "roadmap.v32.keys": "Pesan ke kontak terverifikasi menggunakan kunci yang terus berganti, sehingga orang yang merekamnya tetap tidak dapat membacanya jika kunci identitas Anda diambil di kemudian hari.",
   "roadmap.v32.proof": "Dalam percakapan empat mata dengan kontak terverifikasi, pesan membuktikan kepada Anda berdua siapa pengirimnya, dan tidak kepada orang lain.",
   "roadmap.v32.forget": "Biarkan perangkat Anda melupakan pesan dengan kontak terverifikasi setelah waktu yang Anda pilih.",
-  "roadmap.v33.text": "Rilis yang berfokus pada kekuatan, bukan fitur baru."
+  "roadmap.v33.text": "Rilis yang berfokus pada kekuatan, bukan fitur baru.",
+  "features.longTerm.text": "Menggunakan enkripsi pascakuantum, yang dirancang untuk menahan serangan dari komputer kuantum masa depan.",
+  "support.ask.warning": "Jangan pernah melampirkan file brankas, file identitas, kata pemulihan Anda, kata sandi atau frasa sandi, atau tangkapan layar yang menampilkannya.",
+  "faq.storage.q": "Di mana file dan kunci saya disimpan?",
+  "faq.storage.a": "Di perangkat Anda. Kata sandi dan kunci Anda tidak pernah disimpan di server atau dikirim melalui jaringan. File terenkripsi berada di mana pun Anda memilih untuk menyimpan atau mengirimnya.",
+  "faq.recipient.a": "Ya. Mereka membukanya di Doughnut Forge dengan identitas mereka sendiri. Itulah yang menjaganya tetap pribadi: tidak ada yang dapat membukanya tanpa salah satu identitas yang dipilih.",
+  "meta.privacy.description": "Cara Doughnut Forge menangani data Anda. Aplikasi menyimpan file dan kunci Anda di perangkat Anda dan tidak mengumpulkan apa pun. Situs web ini hanya menyimpan total harian anonim dari tampilan halaman.",
+  "security.keys.title": "Kunci tetap di tangan Anda",
+  "security.keys.text": "Kata sandi dan kunci Anda tetap berada di perangkat Anda. Keduanya tidak pernah disimpan di server atau dikirim melalui jaringan.",
+  "faq.code.a": "Dengan pembaruan ini, kartu kontak setiap orang membawa kunci baru, sehingga kode kontak setiap orang berubah satu kali. Kode ini tetap terdiri dari 16 karakter dalam empat kelompok. Bagikan lagi kartu kontak Anda kepada orang-orang yang berkirim pesan dengan Anda, dan bandingkan lagi kodenya saat kontak mengirimi Anda kartu barunya."
 }

@@ -11,9 +11,9 @@
   "legal.trademarks.other": "Android on Google LLC:n tavaramerkki. Linux on Linus Torvaldsin rekisteröity tavaramerkki Yhdysvalloissa ja muissa maissa.",
   "meta.roadmap.description": "Mitä Doughnut Forgelle on suunniteltu seuraavaksi, mukaan lukien Android-versio ja riippumaton tietoturva-auditointi.",
   "faq.share.a": "Pyydä toiselta henkilöltä hänen yhteystietokorttinsa (.vltc2-tiedosto) ja lisää se Yhteystietoihisi. Salaa sitten tiedosto ja valitse hänet yhdeksi niistä, jotka voivat avata sen. Lähetä salattu tiedosto haluamallasi tavalla, esimerkiksi sähköpostilla, viestisovelluksessa tai USB-tikulla. Vain valitsemasi ihmiset voivat avata sen.",
-  "security.quantum.title": "Post-kvanttisalaus",
-  "security.quantum.text": "Doughnut Forge on suunniteltu kestämään tulevaisuuden kvanttitietokoneiden hyökkäyksiä: se käyttää NISTin standardoimia post-kvanttialgoritmeja yhdessä perinteisten algoritmien kanssa.",
-  "faq.quantum.a": "Tulevaisuudessa tehokkaat kvanttitietokoneet saattavat pystyä murtamaan osan nykyään laajasti käytetystä salauksesta. Doughnut Forge on suunniteltu kestämään tulevaisuuden kvanttitietokoneiden hyökkäyksiä. Se käyttää tähän tarkoitukseen tehtyjä uudempia menetelmiä, jotka yhdysvaltalainen standardointielin NIST on julkaissut standardeina, yhdessä pitkään luotettujen menetelmien kanssa.",
+  "security.quantum.title": "Salaa ja jaa yksityisesti kvanttiaikaan suunnitellulla suojauksella.",
+  "security.quantum.text": "Doughnut Forge on suunniteltu kestämään tulevaisuuden kvanttitietokoneiden hyökkäyksiä: se käyttää NISTin standardoimia post-kvanttialgoritmeja yhdessä perinteisten algoritmien kanssa tiedostojen suojaamiseen ja allekirjoittamiseen.",
+  "faq.quantum.a": "Tulevaisuudessa tehokkaat kvanttitietokoneet saattavat pystyä murtamaan osan nykyään laajasti käytetystä salauksesta. Doughnut Forge on suunniteltu kestämään tulevaisuuden kvanttitietokoneiden hyökkäyksiä. Se käyttää tähän tarkoitukseen tehtyjä uudempia menetelmiä, jotka yhdysvaltalainen standardointielin NIST on julkaissut standardeina, yhdessä pitkään luotettujen menetelmien kanssa. Se käyttää niitä tiedostojen lukitsemiseen ja allekirjoittamiseen, jotta sovellus voi näyttää, kuka yhteystiedoistasi teki tiedoston.",
   "meta.technical.description": "Doughnut Forgen käyttämät vakiomenetelmät: AES-256-GCM, X25519 ja ML-KEM-768, Argon2id, mitä näkyy ilman avainta, ja miten sovellus käyttää verkkoa.",
   "technical.glance.exchange": "Post-kvanttiavaintenvaihto (hybridi)",
   "technical.keys.exchange.text": "jokaisen kohteen avain sinetöidään erikseen jokaiselle vastaanottajalle ja sinulle käyttäen menetelmiä X25519 ja ML-KEM-768 yhdessä. Kaksi jaettua salaisuutta yhdistetään SHA-256-funktiolla.",
@@ -57,5 +57,14 @@
   "roadmap.v32.keys": "Viestit varmennetulle yhteystiedolle käyttävät jatkuvasti vaihtuvia avaimia, joten joku, joka tallentaa ne, ei silti pysty lukemaan niitä, vaikka henkilöllisyytesi avaimet vietäisiin myöhemmin.",
   "roadmap.v32.proof": "Kahdenkeskisissä keskusteluissa varmennetun yhteystiedon kanssa viestit todistavat teille kahdelle, kuka ne lähetti, eikä kenellekään muulle.",
   "roadmap.v32.forget": "Anna laitteesi unohtaa viestit varmennetun yhteystiedon kanssa valitsemasi ajan kuluttua.",
-  "roadmap.v33.text": "Julkaisu, joka keskittyy vahvuuteen eikä uusiin ominaisuuksiin."
+  "roadmap.v33.text": "Julkaisu, joka keskittyy vahvuuteen eikä uusiin ominaisuuksiin.",
+  "features.longTerm.text": "Käyttää post-kvanttisalausta, joka on suunniteltu kestämään tulevien kvanttitietokoneiden hyökkäyksiä.",
+  "support.ask.warning": "Älä koskaan liitä holvitiedostoja, henkilöllisyystiedostoja, palautussanojasi, salasanoja tai tunnuslauseita äläkä kuvakaappauksia, joissa ne näkyvät.",
+  "faq.storage.q": "Missä tiedostojani ja avaimiani säilytetään?",
+  "faq.storage.a": "Laitteellasi. Salasanaasi ja avaimiasi ei koskaan tallenneta palvelimelle tai lähetetä verkkoon. Salatut tiedostot menevät sinne, minne päätät tallentaa tai lähettää ne.",
+  "faq.recipient.a": "Kyllä. Hän avaa sen Doughnut Forgessa omalla henkilöllisyydellään. Juuri se pitää sen yksityisenä: kukaan ilman jotakin valituista henkilöllisyyksistä ei voi avata sitä.",
+  "meta.privacy.description": "Näin Doughnut Forge käsittelee tietojasi. Sovellus pitää tiedostosi ja avaimesi laitteellasi eikä kerää mitään. Tämä verkkosivusto säilyttää vain sivunkatselujen nimettömät päivittäiset kokonaismäärät.",
+  "security.keys.title": "Avaimesi pysyvät sinulla",
+  "security.keys.text": "Salasanasi ja avaimesi pysyvät laitteellasi. Niitä ei koskaan tallenneta palvelimelle tai lähetetä verkkoon.",
+  "faq.code.a": "Tämän päivityksen myötä jokaisen yhteystietokortissa on uudet avaimet, joten jokaisen yhteystietokoodi muuttui kerran. Siinä on edelleen 16 merkkiä neljässä ryhmässä. Jaa yhteystietokorttisi uudelleen niille, joiden kanssa viestit, ja vertaa koodeja uudelleen, kun yhteystieto lähettää sinulle uuden korttinsa."
 }

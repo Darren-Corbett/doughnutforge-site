@@ -11,9 +11,9 @@
   "legal.trademarks.other": "Android este o marcă comercială a Google LLC. Linux este marca înregistrată a lui Linus Torvalds în S.U.A. și în alte țări.",
   "meta.roadmap.description": "Ce urmează în planurile pentru Doughnut Forge, inclusiv Android și un audit de securitate independent.",
   "faq.share.a": "Cere-i celeilalte persoane cardul de contact (un fișier .vltc2) și adaugă-l în Contacte. Apoi criptează fișierul și alege-o ca persoană care îl poate deschide. Trimite fișierul criptat cum vrei, de exemplu prin e-mail, într-o aplicație de mesagerie sau pe un stick USB. Doar oamenii pe care i-ai ales îl pot deschide.",
-  "security.quantum.title": "Criptare post-cuantică",
-  "security.quantum.text": "Doughnut Forge este conceput să reziste atacurilor viitoarelor computere cuantice, folosind algoritmi post-cuantici standardizați de NIST alături de algoritmi clasici.",
-  "faq.quantum.a": "În viitor, computere cuantice puternice ar putea fi capabile să spargă o parte din criptarea folosită pe scară largă astăzi. Doughnut Forge este conceput să reziste atacurilor viitoarelor computere cuantice. Folosește metode mai noi create pentru acest scop, publicate ca standarde de organismul american de standardizare NIST, alături de metode de încredere de multă vreme.",
+  "security.quantum.title": "Criptează și partajează privat, cu protecție concepută pentru era cuantică.",
+  "security.quantum.text": "Doughnut Forge este conceput să reziste atacurilor viitoarelor computere cuantice, folosind algoritmi post-cuantici standardizați de NIST alături de algoritmi clasici, pentru a proteja fișierele și pentru a le semna.",
+  "faq.quantum.a": "În viitor, computere cuantice puternice ar putea fi capabile să spargă o parte din criptarea folosită pe scară largă astăzi. Doughnut Forge este conceput să reziste atacurilor viitoarelor computere cuantice. Folosește metode mai noi create pentru acest scop, publicate ca standarde de organismul american de standardizare NIST, alături de metode de încredere de multă vreme. Le folosește pentru a bloca fișierele și pentru a le semna, astfel încât aplicația să poată arăta care dintre contactele tale a creat un fișier.",
   "meta.technical.description": "Metodele standard folosite de Doughnut Forge: AES-256-GCM, X25519 cu ML-KEM-768, Argon2id, ce se vede fără cheie și comportamentul său în rețea.",
   "technical.glance.exchange": "Schimb de chei hibrid post-cuantic",
   "technical.keys.exchange.text": "cheia fiecărui element este sigilată separat pentru fiecare destinatar, și pentru tine, folosind X25519 împreună cu ML-KEM-768. Cele două secrete partajate sunt combinate cu SHA-256.",
@@ -57,5 +57,14 @@
   "roadmap.v32.keys": "Mesajele către un contact verificat folosesc chei care se schimbă mereu, astfel încât cineva care le înregistrează tot nu le poate citi dacă mai târziu îți sunt luate cheile de identitate.",
   "roadmap.v32.proof": "În conversațiile unu la unu cu un contact verificat, mesajele vă dovedesc vouă celor doi cine le-a trimis, și nimănui altcuiva.",
   "roadmap.v32.forget": "Lasă dispozitivul să uite mesajele cu un contact verificat după un timp pe care îl alegi.",
-  "roadmap.v33.text": "O versiune dedicată solidității, nu funcțiilor noi."
+  "roadmap.v33.text": "O versiune dedicată solidității, nu funcțiilor noi.",
+  "features.longTerm.text": "Folosește criptare post-cuantică, concepută să reziste atacurilor viitoarelor computere cuantice.",
+  "support.ask.warning": "Nu atașa niciodată fișiere seif, fișiere de identitate, cuvintele tale de recuperare, parole sau fraze de acces ori capturi de ecran care le arată.",
+  "faq.storage.q": "Unde sunt păstrate fișierele și cheile mele?",
+  "faq.storage.a": "Pe dispozitivul tău. Parola și cheile tale nu sunt niciodată stocate pe un server și nu sunt trimise prin rețea. Fișierele criptate ajung oriunde alegi să le salvezi sau să le trimiți.",
+  "faq.recipient.a": "Da. Îl deschide în Doughnut Forge cu propria identitate. Asta îl păstrează privat: nimeni fără una dintre identitățile alese nu îl poate deschide.",
+  "meta.privacy.description": "Cum tratează Doughnut Forge datele tale. Aplicația îți păstrează fișierele și cheile pe dispozitiv și nu colectează nimic. Acest site păstrează doar totaluri zilnice anonime ale vizualizărilor de pagini.",
+  "security.keys.title": "Cheile rămân la tine",
+  "security.keys.text": "Parola și cheile tale rămân pe dispozitivul tău. Nu sunt niciodată stocate pe un server și nu sunt trimise prin rețea.",
+  "faq.code.a": "Cu această actualizare, cardul de contact al fiecăruia conține chei noi, așa că și codul de contact al fiecăruia s-a schimbat o dată. Are în continuare 16 caractere, în patru grupuri. Partajează din nou cardul tău de contact cu persoanele cu care corespondezi și compară din nou codurile când un contact îți trimite noul său card."
 }

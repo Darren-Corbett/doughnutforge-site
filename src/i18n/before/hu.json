@@ -11,9 +11,9 @@
   "legal.trademarks.other": "Az Android a Google LLC védjegye. A Linux Linus Torvalds bejegyzett védjegye az Egyesült Államokban és más országokban.",
   "meta.roadmap.description": "A Doughnut Forge következő tervei, köztük az Android-verzió és egy független biztonsági audit.",
   "faq.share.a": "Kérd el a másik személytől a névjegykártyáját (egy .vltc2 fájlt), és add hozzá a Kapcsolataidhoz. Ezután titkosítsd a fájlt, és válaszd ki őt olyan személyként, aki megnyithatja. A titkosított fájlt bármilyen módon elküldheted, például e-mailben, üzenetküldő alkalmazásban vagy pendrive-on. Csak azok nyithatják meg, akiket kiválasztottál.",
-  "security.quantum.title": "Posztkvantum-titkosítás",
-  "security.quantum.text": "A Doughnut Forge-ot arra tervezték, hogy ellenálljon a jövőbeli kvantumszámítógépek támadásainak: a NIST által szabványosított posztkvantum-algoritmusokat klasszikus algoritmusokkal együtt használja.",
-  "faq.quantum.a": "A jövőben a nagy teljesítményű kvantumszámítógépek talán képesek lesznek feltörni a ma széles körben használt titkosítás egy részét. A Doughnut Forge-ot arra tervezték, hogy ellenálljon a jövőbeli kvantumszámítógépek támadásainak. Erre a célra készült újabb módszereket használ, amelyeket az amerikai szabványügyi szervezet, a NIST adott ki szabványként, régóta megbízható módszerekkel együtt.",
+  "security.quantum.title": "Titkosíts és ossz meg privát módon, a kvantumkorszakra tervezett védelemmel.",
+  "security.quantum.text": "A Doughnut Forge-ot arra tervezték, hogy ellenálljon a jövőbeli kvantumszámítógépek támadásainak: a NIST által szabványosított posztkvantum-algoritmusokat klasszikus algoritmusokkal együtt használja a fájlok védelmére és aláírására.",
+  "faq.quantum.a": "A jövőben a nagy teljesítményű kvantumszámítógépek talán képesek lesznek feltörni a ma széles körben használt titkosítás egy részét. A Doughnut Forge-ot arra tervezték, hogy ellenálljon a jövőbeli kvantumszámítógépek támadásainak. Erre a célra készült újabb módszereket használ, amelyeket az amerikai szabványügyi szervezet, a NIST adott ki szabványként, régóta megbízható módszerekkel együtt. Ezeket a fájlok lezárására és aláírására használja, így az alkalmazás meg tudja mutatni, melyik kapcsolatod készített egy fájlt.",
   "meta.technical.description": "A Doughnut Forge által használt szabványos módszerek: AES-256-GCM, X25519 és ML-KEM-768 együtt, Argon2id, mi látható kulcs nélkül, és a hálózati működése.",
   "technical.glance.exchange": "Posztkvantum-hibrid kulcscsere",
   "technical.keys.exchange.text": "minden elem kulcsa külön le van zárva minden címzett számára, és a te számodra is, az X25519 és az ML-KEM-768 együttes használatával. A két közös titkot az SHA-256 egyesíti.",
@@ -57,5 +57,14 @@
   "roadmap.v32.keys": "Az ellenőrzött kapcsolatnak küldött üzenetek folyamatosan változó kulcsokat használnak, így aki rögzíti őket, akkor sem tudja elolvasni, ha az identitáskulcsaidat később megszerzik.",
   "roadmap.v32.proof": "Egy ellenőrzött kapcsolattal folytatott kétszemélyes beszélgetésekben az üzenetek kettőtöknek bizonyítják, ki küldte őket, és senki másnak.",
   "roadmap.v32.forget": "Hagyd, hogy az eszközöd az általad választott idő után elfelejtse az ellenőrzött kapcsolattal váltott üzeneteket.",
-  "roadmap.v33.text": "Kiadás, amely az erősségre összpontosít, nem új funkciókra."
+  "roadmap.v33.text": "Kiadás, amely az erősségre összpontosít, nem új funkciókra.",
+  "features.longTerm.text": "Posztkvantum-titkosítást használ, amelyet úgy terveztek, hogy ellenálljon a jövőbeli kvantumszámítógépek támadásainak.",
+  "support.ask.warning": "Soha ne csatolj széffájlokat, identitásfájlokat, a helyreállítási szavaidat, jelszavakat vagy jelmondatokat, sem olyan képernyőképeket, amelyeken ezek láthatók.",
+  "faq.storage.q": "Hol tárolódnak a fájljaim és a kulcsaim?",
+  "faq.storage.a": "A te eszközödön. A jelszavad és a kulcsaid soha nem kerülnek szerverre, és nem mennek át a hálózaton. A titkosított fájlok oda kerülnek, ahová mented vagy elküldöd őket.",
+  "faq.recipient.a": "Igen. A Doughnut Forge alkalmazásban nyitja meg a saját identitásával. Ettől marad privát: a kiválasztott identitások egyike nélkül senki sem nyithatja meg.",
+  "meta.privacy.description": "Hogyan kezeli a Doughnut Forge az adataidat: a fájljaid és a kulcsaid az eszközödön maradnak, és az alkalmazás semmit nem gyűjt. Ez a weboldal csak névtelen napi összesítéseket tárol az oldalmegtekintésekről.",
+  "security.keys.title": "A kulcsaid nálad maradnak",
+  "security.keys.text": "A jelszavad és a kulcsaid a te eszközödön maradnak. Soha nem kerülnek szerverre, és nem mennek át a hálózaton.",
+  "faq.code.a": "Ezzel a frissítéssel mindenki névjegykártyája új kulcsokat kapott, ezért mindenki névjegykódja egyszer megváltozott. Továbbra is 16 karakterből áll, négy csoportban. Oszd meg újra a névjegykártyádat azokkal, akikkel levelezel, és hasonlítsd össze újra a kódokat, amikor egy kapcsolatod elküldi az új kártyáját."
 }

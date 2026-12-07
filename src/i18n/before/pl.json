@@ -11,9 +11,9 @@
   "legal.trademarks.other": "Android jest znakiem towarowym Google LLC. Linux jest znakiem towarowym zarejestrowanym w USA i innych krajach, którego właścicielem jest Linus Torvalds.",
   "meta.roadmap.description": "Co jest planowane w Doughnut Forge w dalszej kolejności, w tym wersja na Androida i niezależny audyt bezpieczeństwa.",
   "faq.share.a": "Poproś drugą osobę o jej kartę kontaktową (plik .vltc2) i dodaj ją do swoich Kontaktów. Następnie zaszyfruj plik i wybierz tę osobę jako kogoś, kto może go otworzyć. Wyślij zaszyfrowany plik w dowolny sposób, na przykład e-mailem, przez komunikator lub na pendrivie. Otworzyć go mogą tylko wybrane przez Ciebie osoby.",
-  "security.quantum.title": "Szyfrowanie postkwantowe",
-  "security.quantum.text": "Szyfrowanie w Doughnut Forge zaprojektowano tak, aby opierało się atakom przyszłych komputerów kwantowych: łączy algorytmy postkwantowe ustandaryzowane przez NIST z klasycznymi algorytmami.",
-  "faq.quantum.a": "W przyszłości potężne komputery kwantowe mogą być w stanie złamać część szyfrowania, które jest dziś powszechnie stosowane. Szyfrowanie w Doughnut Forge zaprojektowano tak, aby opierało się atakom przyszłych komputerów kwantowych. Używa nowszych metod stworzonych w tym celu, opublikowanych jako standardy przez amerykański urząd normalizacyjny NIST, razem z metodami od dawna uznawanymi za zaufane.",
+  "security.quantum.title": "Szyfruj i udostępniaj prywatnie, z ochroną zaprojektowaną na erę kwantową.",
+  "security.quantum.text": "Doughnut Forge zaprojektowano tak, aby opierał się atakom przyszłych komputerów kwantowych: łączy algorytmy postkwantowe ustandaryzowane przez NIST z klasycznymi algorytmami, aby chronić pliki i je podpisywać.",
+  "faq.quantum.a": "W przyszłości potężne komputery kwantowe mogą być w stanie złamać część szyfrowania, które jest dziś powszechnie stosowane. Doughnut Forge zaprojektowano tak, aby opierał się atakom przyszłych komputerów kwantowych. Używa nowszych metod stworzonych w tym celu, opublikowanych jako standardy przez amerykański urząd normalizacyjny NIST, razem z metodami od dawna uznawanymi za zaufane. Używa ich do blokowania plików i do ich podpisywania, aby aplikacja mogła pokazać, który z Twoich kontaktów utworzył plik.",
   "meta.technical.description": "Standardowe metody używane przez Doughnut Forge: AES-256-GCM, X25519 z ML-KEM-768, Argon2id, co widać bez klucza i zachowanie aplikacji w sieci.",
   "technical.glance.exchange": "Hybrydowa postkwantowa wymiana kluczy",
   "technical.keys.exchange.text": "klucz każdego elementu jest pieczętowany osobno dla każdego odbiorcy oraz dla Ciebie, z użyciem X25519 razem z ML-KEM-768. Dwa wspólne sekrety są łączone za pomocą SHA-256.",
@@ -57,5 +57,14 @@
   "roadmap.v32.keys": "Wiadomości do zweryfikowanego kontaktu używają kluczy, które ciągle się zmieniają, więc ktoś, kto je zapisuje, nadal ich nie przeczyta, nawet jeśli później ktoś przejmie Twoje klucze tożsamości.",
   "roadmap.v32.proof": "W rozmowach jeden na jeden ze zweryfikowanym kontaktem wiadomości udowadniają Wam dwojgu, kto je wysłał, i nikomu innemu.",
   "roadmap.v32.forget": "Pozwól, by urządzenie zapomniało wiadomości ze zweryfikowanym kontaktem po wybranym przez Ciebie czasie.",
-  "roadmap.v33.text": "Wydanie poświęcone wytrzymałości, a nie nowym funkcjom."
+  "roadmap.v33.text": "Wydanie poświęcone wytrzymałości, a nie nowym funkcjom.",
+  "features.longTerm.text": "Korzysta z szyfrowania postkwantowego, zaprojektowanego tak, by opierało się atakom przyszłych komputerów kwantowych.",
+  "support.ask.warning": "Nigdy nie załączaj plików sejfu, plików tożsamości, swoich słów odzyskiwania, haseł ani fraz dostępu, ani zrzutów ekranu, na których są widoczne.",
+  "faq.storage.q": "Gdzie są przechowywane moje pliki i klucze?",
+  "faq.storage.a": "Na Twoim urządzeniu. Twoje hasło i klucze nigdy nie są przechowywane na serwerze ani przesyłane przez sieć. Zaszyfrowane pliki trafiają tam, gdzie zdecydujesz się je zapisać lub wysłać.",
+  "faq.recipient.a": "Tak. Otwiera go w Doughnut Forge własną tożsamością. Właśnie to zapewnia prywatność: nikt bez jednej z wybranych tożsamości nie może go otworzyć.",
+  "meta.privacy.description": "Jak Doughnut Forge obchodzi się z Twoimi danymi. Aplikacja trzyma Twoje pliki i klucze na Twoim urządzeniu i niczego nie zbiera. Ta witryna przechowuje tylko anonimowe dzienne sumy wyświetleń stron.",
+  "security.keys.title": "Twoje klucze zostają u Ciebie",
+  "security.keys.text": "Twoje hasło i klucze pozostają na Twoim urządzeniu. Nigdy nie są przechowywane na serwerze ani przesyłane przez sieć.",
+  "faq.code.a": "W tej aktualizacji karta kontaktowa każdej osoby zawiera nowe klucze, więc kod kontaktu każdej osoby zmienił się jeden raz. Nadal ma 16 znaków w czterech grupach. Udostępnij ponownie swoją kartę kontaktową osobom, z którymi korespondujesz, i ponownie porównaj kody, gdy kontakt prześle Ci swoją nową kartę."
 }

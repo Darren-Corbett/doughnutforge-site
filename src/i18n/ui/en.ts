@@ -100,7 +100,7 @@ export default {
   "features.private.title": "Private from the start",
   "features.offline.title": "Works without the internet",
   // The "Built for the long term" card on the home and features pages, in place of the store listing's "stays protected" line
-  "features.longTerm.text": "Uses post-quantum encryption, designed to resist attacks from future quantum computers.",
+  "features.longTerm.text": "Designed to keep your files private even against future quantum computers.",
   // On the features, pricing and press pages: the iPhone and iPad store listing's paragraph without "You pay once, and the app is yours."
   "offline.text":
     "No subscription, no account, no servers and no tracking. Doughnut Forge works entirely on your device, even without an internet connection. Your keys and contacts stay with you, under your control.",
@@ -157,7 +157,7 @@ export default {
   "support.ask.text":
     "Support happens on GitHub, in public, so everyone can find the answers. Issues on GitHub are public: anyone can read what you write. You need a free GitHub account to open one.",
   "support.ask.warning":
-    "Never attach vault files, identity files, your recovery words, passwords or passphrases, or screenshots that show them.",
+    "Never attach your encrypted files, your recovery words, your password, or screenshots that show any of them.",
   // The three GitHub issue forms (forge-privacy .github/ISSUE_TEMPLATE/)
   "support.ask.bug": "Report a bug",
   "support.ask.question": "Ask a question",
@@ -198,9 +198,9 @@ export default {
   "faq.offline.q": "Do I need an account or an internet connection?",
   "faq.offline.a":
     "No. There is no account to create, and Doughnut Forge works entirely on your device, even without an internet connection. You only need a connection to download the app, to buy or restore the in-app purchase, or if you choose to send encrypted files over the internet.",
-  "faq.storage.q": "Where are my files and keys kept?",
+  "faq.storage.q": "Where are my files kept?",
   "faq.storage.a":
-    "On your device. Your password and keys are never stored on a server or sent across the network. Encrypted files go wherever you choose to save or send them.",
+    "On your device. Your password and identity are never stored on a server or sent over the internet. Encrypted files go wherever you choose to save or send them.",
   "faq.backup.q": "How do I back up my identity?",
   "faq.backup.a":
     "When you choose “Create my identity”, the app gives you 24 recovery words. Write them down and keep them somewhere safe: they are the only way to restore your identity or reset a forgotten password. After you write them down, the app asks for two of them, to help you catch a mistake in your copy. The app can also save them as a PDF. That PDF is not encrypted, so print it, then delete it, and do not keep it in iCloud Drive, Dropbox or any synced folder. Your contacts are not part of your recovery words.",
@@ -215,7 +215,7 @@ export default {
     "Ask the other person for their contact card (a .vltc2 file) and add it to your Contacts. Then encrypt the file and choose them as someone who can open it. Send the encrypted file any way you like, such as by email, in a messaging app or on a USB stick. Only the people you chose can open it. If a contact shows “Old card: ask for a new one”, ask them to share their card again.",
   "faq.recipient.q": "Does the other person need Doughnut Forge to open it?",
   "faq.recipient.a":
-    "Yes. They open it in Doughnut Forge with their own identity. That is what keeps it private: no one without one of the chosen identities can open it.",
+    "Yes. They open it in Doughnut Forge. Only the people you chose can open it, because it is locked to them.",
   "faq.messaging.q": "Why not just use WhatsApp or another encrypted messaging app?",
   "faq.messaging.a":
     "Messaging apps such as WhatsApp encrypt messages end to end, but only inside their own app. You rely on the company that runs it: its app, its rules for backups, what it can see about how you use it, and whether you can easily move away. Doughnut Forge encrypts the file or message itself, on your device. It stays encrypted however you send it: by email, in cloud storage, in a chat, or pasted as text into a social media post, as long as the text arrives unchanged. Only the people you choose can open it. The service it passes through can still see that something was sent or posted, when, and roughly how big it is.",
@@ -231,17 +231,17 @@ export default {
     "The app collects nothing: it has no tracking, analytics or crash reporting. This website keeps only anonymous daily totals of page views, which anyone can see on its statistics page. The count sets no cookies and never keeps your IP address. The only things this website stores on your device are your choice not to be counted, if you make it, and one build number, so an open tab can tell when the site has been updated. Apple, Microsoft and Google may share aggregated statistics, such as download counts, that contain no personal details. GitHub, which hosts this website, may log technical information such as your IP address. The privacy policy has the details.",
   "faq.code.q": "Why did my contact code change?",
   "faq.code.a":
-    "With this update, everyone's contact card carries new keys, so everyone's contact code changed once. It still has 16 characters in four groups. Share your contact card again with the people you write to, and compare codes again when a contact sends you their new card.",
+    "With this update, everyone's contact card changed, so everyone's contact code changed once. It still has 16 characters in four groups. Share your contact card again with the people you write to, and compare codes again when a contact sends you their new card.",
   "faq.older.q": "Why can someone not open a file I sent?",
   "faq.older.a":
     "Files and contact cards made with the latest version of Doughnut Forge do not open in older versions. Ask them to update the app once the update reaches their store. Every file made with an earlier version still opens in the latest one.",
   "faq.quantum.q": "What does post-quantum encryption mean?",
   "faq.quantum.a":
-    "In the future, powerful quantum computers may be able to break some of the encryption that is widely used today. Doughnut Forge is designed to resist attacks by future quantum computers. It uses newer methods built for this, published as standards by the US standards body NIST, together with long-trusted ones. It uses them to lock files, and to sign them, so the app can show which of your contacts made a file.",
+    "In the future, powerful quantum computers may be able to break some of the encryption that is widely used today. Doughnut Forge is designed to resist attacks by future quantum computers. It uses newer methods built for this, published as standards by the US standards body NIST, together with long-trusted ones. It uses them to lock files and to mark who made them, so the app can show which of your contacts made a file.",
 
   // Privacy page (the policy text itself is word for word from forge-privacy, in src/content/legal/privacy/)
   "meta.privacy.description":
-    "How Doughnut Forge handles your data. The app keeps your files and keys on your device and collects nothing. This website keeps only anonymous daily page counts.",
+    "How Doughnut Forge handles your data. The app keeps your files and identity on your device and collects nothing. This website keeps only anonymous daily page counts.",
 
   // Press page
   "meta.press.title": "Press kit: icons, screenshots and facts | Doughnut Forge",
@@ -383,11 +383,11 @@ export default {
   "security.servers.title": "No servers, no account",
   "security.servers.text":
     "There are no Doughnut Forge servers and no account to create, so none of your files or details are stored anywhere else.",
-  "security.quantum.title": "Encrypt and share privately, with protection designed for the quantum age.",
+  "security.quantum.title": "Built for the long term",
   "security.quantum.text":
-    "Doughnut Forge is designed to resist attacks by future quantum computers, using NIST-standardised post-quantum algorithms alongside classical ones, to protect files and to sign them.",
-  "security.keys.title": "Your keys stay with you",
-  "security.keys.text": "Your password and keys stay on your device. They are never stored on a server or sent across the network.",
+    "Doughnut Forge is designed to keep files private even against future quantum computers. It combines newer methods, published as standards, with long-trusted ones.",
+  "security.keys.title": "Your identity stays with you",
+  "security.keys.text": "Your password and identity stay on your device. They are never stored on a server or sent over the internet.",
   "security.audit.title": "No independent audit",
   "security.audit.text": "Doughnut Forge has not had an independent security audit. A full security review is planned.",
   "security.audit.link": "See the roadmap",

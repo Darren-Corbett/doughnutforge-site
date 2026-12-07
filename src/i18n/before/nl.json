@@ -11,9 +11,9 @@
   "legal.trademarks.other": "Android is een handelsmerk van Google LLC. Linux is het gedeponeerde handelsmerk van Linus Torvalds in de VS en andere landen.",
   "meta.roadmap.description": "Wat er hierna gepland is voor Doughnut Forge, waaronder Android en een onafhankelijke beveiligingsaudit.",
   "faq.share.a": "Vraag de ander om zijn of haar contactkaart (een .vltc2-bestand) en voeg die toe aan uw Contacten. Versleutel daarna het bestand en kies die persoon als iemand die het mag openen. Verstuur het versleutelde bestand zoals u wilt, bijvoorbeeld per e-mail, via een berichtenapp of op een usb-stick. Alleen de mensen die u hebt gekozen, kunnen het openen.",
-  "security.quantum.title": "Post-kwantumversleuteling",
-  "security.quantum.text": "Doughnut Forge is ontworpen om bestand te zijn tegen aanvallen van toekomstige kwantumcomputers, met door NIST gestandaardiseerde post-kwantumalgoritmen naast klassieke algoritmen.",
-  "faq.quantum.a": "In de toekomst kunnen krachtige kwantumcomputers mogelijk een deel van de versleuteling kraken die nu veel wordt gebruikt. Doughnut Forge is ontworpen om bestand te zijn tegen aanvallen van toekomstige kwantumcomputers. Het gebruikt nieuwere methoden die hiervoor zijn gemaakt en die als standaard zijn gepubliceerd door de Amerikaanse standaardenorganisatie NIST, samen met methoden die al lang worden vertrouwd.",
+  "security.quantum.title": "Versleutel en deel privé, met bescherming ontworpen voor het kwantumtijdperk.",
+  "security.quantum.text": "Doughnut Forge is ontworpen om bestand te zijn tegen aanvallen van toekomstige kwantumcomputers, met door NIST gestandaardiseerde post-kwantumalgoritmen naast klassieke algoritmen, om bestanden te beschermen en te ondertekenen.",
+  "faq.quantum.a": "In de toekomst kunnen krachtige kwantumcomputers mogelijk een deel van de versleuteling kraken die nu veel wordt gebruikt. Doughnut Forge is ontworpen om bestand te zijn tegen aanvallen van toekomstige kwantumcomputers. Het gebruikt nieuwere methoden die hiervoor zijn gemaakt en die als standaard zijn gepubliceerd door de Amerikaanse standaardenorganisatie NIST, samen met methoden die al lang worden vertrouwd. Het gebruikt ze om bestanden te vergrendelen en om ze te ondertekenen, zodat de app kan tonen welk van uw contacten een bestand heeft gemaakt.",
   "meta.technical.description": "De standaardmethoden van Doughnut Forge: AES-256-GCM, X25519 met ML-KEM-768, Argon2id, wat zonder de sleutel te zien is, en het netwerkgedrag.",
   "technical.glance.exchange": "Post-quantum hybride sleuteluitwisseling",
   "technical.keys.exchange.text": "de sleutel van elk item wordt apart verzegeld voor elke ontvanger, en voor u, met X25519 samen met ML-KEM-768. De twee gedeelde geheimen worden gecombineerd met SHA-256.",
@@ -57,5 +57,14 @@
   "roadmap.v32.keys": "Berichten aan een geverifieerd contact gebruiken sleutels die steeds veranderen, zodat iemand die ze vastlegt ze nog steeds niet kan lezen als uw identiteitssleutels later in verkeerde handen vallen.",
   "roadmap.v32.proof": "In één-op-ééngesprekken met een geverifieerd contact bewijzen berichten aan u beiden wie ze heeft verstuurd, en aan niemand anders.",
   "roadmap.v32.forget": "Laat uw apparaat berichten met een geverifieerd contact vergeten na een tijd die u kiest.",
-  "roadmap.v33.text": "Een versie die draait om sterkte, niet om nieuwe functies."
+  "roadmap.v33.text": "Een versie die draait om sterkte, niet om nieuwe functies.",
+  "features.longTerm.text": "Gebruikt post-kwantumversleuteling, ontworpen om aanvallen van toekomstige kwantumcomputers te weerstaan.",
+  "support.ask.warning": "Voeg nooit kluisbestanden, identiteitsbestanden, uw herstelwoorden, wachtwoorden of wachtzinnen toe, en ook geen schermafbeeldingen waarop die te zien zijn.",
+  "faq.storage.q": "Waar worden mijn bestanden en sleutels bewaard?",
+  "faq.storage.a": "Op uw apparaat. Uw wachtwoord en sleutels worden nooit opgeslagen op een server of verzonden via het netwerk. Versleutelde bestanden gaan naar de plek waar u ze opslaat of naartoe stuurt.",
+  "faq.recipient.a": "Ja. De ander opent het in Doughnut Forge met zijn of haar eigen identiteit. Dat is wat het privé houdt: niemand zonder een van de gekozen identiteiten kan het openen.",
+  "meta.privacy.description": "Hoe Doughnut Forge met uw gegevens omgaat. De app houdt uw bestanden en sleutels op uw apparaat en verzamelt niets. Deze website bewaart alleen anonieme dagtotalen van paginaweergaven.",
+  "security.keys.title": "Uw sleutels blijven bij u",
+  "security.keys.text": "Uw wachtwoord en sleutels blijven op uw apparaat. Ze worden nooit opgeslagen op een server of verzonden via het netwerk.",
+  "faq.code.a": "Met deze update bevat ieders contactkaart nieuwe sleutels, dus ieders contactcode is één keer veranderd. De code heeft nog steeds 16 tekens in vier groepen. Deel uw contactkaart opnieuw met de mensen met wie u berichten uitwisselt, en vergelijk de codes opnieuw wanneer u van een contact een nieuwe kaart ontvangt."
 }

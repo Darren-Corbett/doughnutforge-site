@@ -11,9 +11,9 @@
   "legal.trademarks.other": "Android er et varemærke tilhørende Google LLC. Linux er et registreret varemærke tilhørende Linus Torvalds i USA og andre lande.",
   "meta.roadmap.description": "Det, der er planlagt som det næste for Doughnut Forge, blandt andet Android og en uafhængig sikkerhedsaudit.",
   "faq.share.a": "Bed den anden person om deres kontaktkort (en .vltc2-fil), og føj det til dine Kontakter. Krypter derefter filen, og vælg personen som en, der kan åbne den. Send den krypterede fil, som du vil, for eksempel via e-mail, i en beskedapp eller på et USB-stik. Kun de personer, du har valgt, kan åbne den.",
-  "security.quantum.title": "Postkvantekryptering",
-  "security.quantum.text": "Doughnut Forge er designet til at modstå angreb fra fremtidens kvantecomputere og bruger NIST-standardiserede postkvantealgoritmer sammen med klassiske algoritmer.",
-  "faq.quantum.a": "I fremtiden kan kraftige kvantecomputere måske bryde noget af den kryptering, der er udbredt i dag. Doughnut Forge er designet til at modstå angreb fra fremtidens kvantecomputere. Den bruger nyere metoder udviklet til dette, udgivet som standarder af det amerikanske standardiseringsorgan NIST, sammen med metoder, der længe har været betroede.",
+  "security.quantum.title": "Krypter og del privat, med beskyttelse designet til kvantealderen.",
+  "security.quantum.text": "Doughnut Forge er designet til at modstå angreb fra fremtidens kvantecomputere og bruger NIST-standardiserede postkvantealgoritmer sammen med klassiske algoritmer til at beskytte filer og til at signere dem.",
+  "faq.quantum.a": "I fremtiden kan kraftige kvantecomputere måske bryde noget af den kryptering, der er udbredt i dag. Doughnut Forge er designet til at modstå angreb fra fremtidens kvantecomputere. Den bruger nyere metoder udviklet til dette, udgivet som standarder af det amerikanske standardiseringsorgan NIST, sammen med metoder, der længe har været betroede. Den bruger dem til at låse filer og til at signere dem, så appen kan vise, hvilken af dine kontakter der har lavet en fil.",
   "meta.technical.description": "Standardmetoderne i Doughnut Forge: AES-256-GCM, X25519 med ML-KEM-768, Argon2id, hvad der kan ses uden nøglen, og appens netværksadfærd.",
   "technical.glance.exchange": "Hybrid nøgleudveksling (postkvante)",
   "technical.keys.exchange.text": "hvert elements nøgle forsegles separat for hver modtager og for dig med X25519 sammen med ML-KEM-768. De to delte hemmeligheder kombineres med SHA-256.",
@@ -57,5 +57,14 @@
   "roadmap.v32.keys": "Beskeder til en verificeret kontakt bruger nøgler, der hele tiden skifter, så en, der optager dem, stadig ikke kan læse dem, hvis dine identitetsnøgler senere bliver taget.",
   "roadmap.v32.proof": "I samtaler mellem to med en verificeret kontakt beviser beskederne over for jer to, hvem der sendte dem, og over for ingen andre.",
   "roadmap.v32.forget": "Lad din enhed glemme beskeder med en verificeret kontakt efter et tidsrum, du selv vælger.",
-  "roadmap.v33.text": "En udgivelse om styrke, ikke om nye funktioner."
+  "roadmap.v33.text": "En udgivelse om styrke, ikke om nye funktioner.",
+  "features.longTerm.text": "Bruger postkvantekryptering, designet til at modstå angreb fra fremtidige kvantecomputere.",
+  "support.ask.warning": "Vedhæft aldrig boksfiler, identitetsfiler, dine gendannelsesord, adgangskoder eller adgangssætninger eller skærmbilleder, der viser dem.",
+  "faq.storage.q": "Hvor opbevares mine filer og nøgler?",
+  "faq.storage.a": "På din enhed. Din adgangskode og dine nøgler gemmes aldrig på en server eller sendes over netværket. Krypterede filer havner der, hvor du vælger at gemme eller sende dem.",
+  "faq.recipient.a": "Ja. Modtageren åbner den i Doughnut Forge med sin egen identitet. Det er det, der holder den privat: ingen uden en af de valgte identiteter kan åbne den.",
+  "meta.privacy.description": "Sådan håndterer Doughnut Forge dine data. Appen holder dine filer og nøgler på din enhed og indsamler intet. Dette websted gemmer kun anonyme daglige totaler for sidevisninger.",
+  "security.keys.title": "Dine nøgler bliver hos dig",
+  "security.keys.text": "Din adgangskode og dine nøgler bliver på din enhed. De gemmes aldrig på en server og sendes aldrig over netværket.",
+  "faq.code.a": "Med denne opdatering har alles kontaktkort nye nøgler, så alles kontaktkode er ændret én gang. Den har stadig 16 tegn i fire grupper. Del dit kontaktkort igen med de personer, du skriver med, og sammenlign koderne igen, når en kontakt sender dig sit nye kort."
 }

@@ -11,9 +11,9 @@
   "legal.trademarks.other": "Android je ochranná známka společnosti Google LLC. Linux je ochranná známka registrovaná v USA a dalších zemích, jejímž vlastníkem je Linus Torvalds.",
   "meta.roadmap.description": "Co se pro Doughnut Forge plánuje dál, včetně Androidu a nezávislého bezpečnostního auditu.",
   "faq.share.a": "Požádejte druhou osobu o její kontaktní kartu (soubor .vltc2) a přidejte ji do svých Kontaktů. Pak soubor zašifrujte a vyberte tuto osobu jako někoho, kdo ho může otevřít. Zašifrovaný soubor pošlete, jak chcete, například e-mailem, v aplikaci pro zasílání zpráv nebo na USB disku. Otevřít ho mohou jen lidé, které jste vybrali.",
-  "security.quantum.title": "Postkvantové šifrování",
-  "security.quantum.text": "Šifrování v Doughnut Forge je navrženo tak, aby odolalo útokům budoucích kvantových počítačů: kombinuje postkvantové algoritmy standardizované institutem NIST s klasickými algoritmy.",
-  "faq.quantum.a": "Výkonné kvantové počítače možná v budoucnu dokážou prolomit část šifrování, které se dnes běžně používá. Šifrování v Doughnut Forge je navrženo tak, aby odolalo útokům budoucích kvantových počítačů. Používá k tomu novější metody vytvořené přímo pro tento účel, které jako standardy vydal americký normalizační úřad NIST, spolu s metodami, kterým se důvěřuje už dlouho.",
+  "security.quantum.title": "Šifrujte a sdílejte soukromě, s ochranou navrženou pro kvantovou éru.",
+  "security.quantum.text": "Doughnut Forge je navrženo tak, aby odolalo útokům budoucích kvantových počítačů: kombinuje postkvantové algoritmy standardizované institutem NIST s klasickými algoritmy, aby chránilo soubory a podepisovalo je.",
+  "faq.quantum.a": "Výkonné kvantové počítače možná v budoucnu dokážou prolomit část šifrování, které se dnes běžně používá. Doughnut Forge je navrženo tak, aby odolalo útokům budoucích kvantových počítačů. Používá k tomu novější metody vytvořené přímo pro tento účel, které jako standardy vydal americký normalizační úřad NIST, spolu s metodami, kterým se důvěřuje už dlouho. Používá je k zamykání souborů a k jejich podepisování, aby aplikace mohla ukázat, který z vašich kontaktů soubor vytvořil.",
   "meta.technical.description": "Standardní metody, které Doughnut Forge používá: AES-256-GCM, X25519 s ML-KEM-768, Argon2id, co je vidět bez klíče a jak se chová v síti.",
   "technical.glance.exchange": "Postkvantová hybridní výměna klíčů",
   "technical.keys.exchange.text": "klíč každé položky je zapečetěn zvlášť pro každého příjemce i pro vás, pomocí X25519 spolu s ML-KEM-768. Obě sdílená tajemství se kombinují pomocí SHA-256.",
@@ -57,5 +57,14 @@
   "roadmap.v32.keys": "Zprávy ověřenému kontaktu používají klíče, které se neustále mění, takže je ten, kdo je zaznamená, stejně nepřečte, ani když se později někdo zmocní vašich klíčů identity.",
   "roadmap.v32.proof": "V rozhovorech jeden na jednoho s ověřeným kontaktem zprávy dokazují vám dvěma, kdo je poslal, a nikomu jinému.",
   "roadmap.v32.forget": "Nechte zařízení zapomenout zprávy s ověřeným kontaktem po době, kterou si zvolíte.",
-  "roadmap.v33.text": "Vydání zaměřené na odolnost, ne na nové funkce."
+  "roadmap.v33.text": "Vydání zaměřené na odolnost, ne na nové funkce.",
+  "features.longTerm.text": "Používá postkvantové šifrování, navržené tak, aby odolalo útokům budoucích kvantových počítačů.",
+  "support.ask.warning": "Nikdy nepřikládejte soubory trezoru, soubory identity, svá obnovovací slova, hesla ani přístupové fráze, ani snímky obrazovky, na kterých jsou vidět.",
+  "faq.storage.q": "Kde jsou uložené moje soubory a klíče?",
+  "faq.storage.a": "Ve vašem zařízení. Vaše heslo a klíče se nikdy neukládají na server ani se neposílají po síti. Zašifrované soubory jsou tam, kam se je rozhodnete uložit nebo poslat.",
+  "faq.recipient.a": "Ano. Otevře ho v Doughnut Forge svou vlastní identitou. Právě to zajišťuje soukromí: nikdo bez jedné z vybraných identit ho nemůže otevřít.",
+  "meta.privacy.description": "Jak Doughnut Forge nakládá s vašimi daty. Aplikace uchovává vaše soubory a klíče ve vašem zařízení a nic neshromažďuje. Tento web uchovává pouze anonymní denní součty zobrazení stránek.",
+  "security.keys.title": "Vaše klíče zůstávají u vás",
+  "security.keys.text": "Vaše heslo a klíče zůstávají ve vašem zařízení. Nikdy se neukládají na server ani se neposílají po síti.",
+  "faq.code.a": "S touto aktualizací nese kontaktní karta každého nové klíče, takže se kód kontaktu každého jednou změnil. Stále má 16 znaků ve čtyřech skupinách. Znovu sdílejte svou kontaktní kartu s lidmi, se kterými si píšete, a až vám kontakt pošle svou novou kartu, znovu porovnejte kódy."
 }

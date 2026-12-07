@@ -58,7 +58,7 @@ export const gated: Partial<Record<UiKey, Stage>> = {
 
   // The first store with 3.0: what people meet first in the new version
   "faq.code.q": "first3",
-  "faq.code.a": "first3",
+  "faq.code.a": "v31",
   "faq.older.q": "first3",
   "faq.older.a": "first3",
   "faq.share.a": "first3",
@@ -71,9 +71,9 @@ export const gated: Partial<Record<UiKey, Stage>> = {
   "technical.visible.size.text": "all3",
   "technical.encryption.auth.text": "all3",
   "technical.limits.recipients.text": "all3",
-  "security.quantum.title": "all3",
-  "security.quantum.text": "all3",
-  "faq.quantum.a": "all3",
+  "security.quantum.title": "v31",
+  "security.quantum.text": "v31",
+  "faq.quantum.a": "v31",
   "meta.technical.description": "all3",
   "technical.glance.exchange": "all3",
   "technical.keys.exchange.text": "all3",
@@ -125,4 +125,14 @@ export const gated: Partial<Record<UiKey, Stage>> = {
   "roadmap.v33.shareSheet": "v31",
   "roadmap.v34.title": "v31",
   "roadmap.v34.text": "v31",
+
+  // 3.1, the approved everyday lines (Darren, 3 December 2026; the warning without the identity backup, 7 December)
+  "features.longTerm.text": "v31",
+  "support.ask.warning": "v31",
+  "faq.storage.q": "v31",
+  "faq.storage.a": "v31",
+  "faq.recipient.a": "v31",
+  "meta.privacy.description": "v31",
+  "security.keys.title": "v31",
+  "security.keys.text": "v31",
 };

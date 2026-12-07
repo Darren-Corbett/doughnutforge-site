@@ -11,9 +11,9 @@
   "legal.trademarks.other": "Android ist eine Marke der Google LLC. Linux ist die eingetragene Marke von Linus Torvalds in den USA und anderen Ländern.",
   "meta.roadmap.description": "Was als Nächstes für Doughnut Forge geplant ist, darunter Android und ein unabhängiges Sicherheitsaudit.",
   "faq.share.a": "Bitten Sie die andere Person um ihre Kontaktkarte (eine .vltc2-Datei) und fügen Sie sie Ihren Kontakten hinzu. Verschlüsseln Sie dann die Datei und wählen Sie die Person als jemanden aus, der sie öffnen kann. Senden Sie die verschlüsselte Datei auf beliebigem Weg, etwa per E-Mail, über eine Messenger-App oder auf einem USB-Stick. Nur die Menschen, die Sie ausgewählt haben, können sie öffnen.",
-  "security.quantum.title": "Post-Quanten-Verschlüsselung",
-  "security.quantum.text": "Doughnut Forge ist darauf ausgelegt, Angriffen künftiger Quantencomputer standzuhalten, und nutzt dafür vom NIST standardisierte Post-Quanten-Algorithmen zusammen mit klassischen Verfahren.",
-  "faq.quantum.a": "In Zukunft könnten leistungsstarke Quantencomputer in der Lage sein, einen Teil der heute weit verbreiteten Verschlüsselung zu knacken. Doughnut Forge ist darauf ausgelegt, Angriffen künftiger Quantencomputer standzuhalten. Es nutzt dafür entwickelte neuere Verfahren, die von der US-Standardisierungsbehörde NIST als Standards veröffentlicht wurden, zusammen mit seit Langem bewährten Verfahren.",
+  "security.quantum.title": "Privat verschlüsseln und teilen, mit einem Schutz, entwickelt für das Quantenzeitalter.",
+  "security.quantum.text": "Doughnut Forge ist darauf ausgelegt, Angriffen künftiger Quantencomputer standzuhalten, und nutzt dafür vom NIST standardisierte Post-Quanten-Algorithmen zusammen mit klassischen Verfahren, um Dateien zu schützen und sie zu signieren.",
+  "faq.quantum.a": "In Zukunft könnten leistungsstarke Quantencomputer in der Lage sein, einen Teil der heute weit verbreiteten Verschlüsselung zu knacken. Doughnut Forge ist darauf ausgelegt, Angriffen künftiger Quantencomputer standzuhalten. Es nutzt dafür entwickelte neuere Verfahren, die von der US-Standardisierungsbehörde NIST als Standards veröffentlicht wurden, zusammen mit seit Langem bewährten Verfahren. Es nutzt sie, um Dateien zu verschlüsseln und sie zu signieren, damit die App zeigen kann, welcher Ihrer Kontakte eine Datei erstellt hat.",
   "meta.technical.description": "Die Standardverfahren von Doughnut Forge: AES-256-GCM, X25519 mit ML-KEM-768, Argon2id, was ohne den Schlüssel sichtbar ist, und das Netzwerkverhalten.",
   "technical.glance.exchange": "Hybrider Schlüsselaustausch (Post-Quanten)",
   "technical.keys.exchange.text": "Der Schlüssel jedes Elements wird für jeden Empfänger und für Sie getrennt versiegelt, mit X25519 zusammen mit ML-KEM-768. Die beiden gemeinsamen Geheimnisse werden mit SHA-256 kombiniert.",
@@ -57,5 +57,14 @@
   "roadmap.v32.keys": "Nachrichten an einen verifizierten Kontakt verwenden Schlüssel, die sich ständig ändern, sodass jemand, der sie aufzeichnet, sie auch dann nicht lesen kann, wenn Ihre Identitätsschlüssel später in fremde Hände geraten.",
   "roadmap.v32.proof": "In Gesprächen zu zweit mit einem verifizierten Kontakt beweisen Nachrichten Ihnen beiden, wer sie gesendet hat, und sonst niemandem.",
   "roadmap.v32.forget": "Lassen Sie Ihr Gerät Nachrichten mit einem verifizierten Kontakt nach einer von Ihnen gewählten Zeit vergessen.",
-  "roadmap.v33.text": "Eine Version, die auf Stärke setzt, nicht auf neue Funktionen."
+  "roadmap.v33.text": "Eine Version, die auf Stärke setzt, nicht auf neue Funktionen.",
+  "features.longTerm.text": "Nutzt Post-Quanten-Verschlüsselung, entwickelt, um Angriffen künftiger Quantencomputer standzuhalten.",
+  "support.ask.warning": "Hängen Sie niemals Tresordateien, Identitätsdateien, Ihre Wiederherstellungswörter, Passwörter oder Passphrasen an, auch keine Screenshots, auf denen diese zu sehen sind.",
+  "faq.storage.q": "Wo werden meine Dateien und Schlüssel aufbewahrt?",
+  "faq.storage.a": "Auf Ihrem Gerät. Ihr Passwort und Ihre Schlüssel werden niemals auf einem Server gespeichert oder über das Netzwerk gesendet. Verschlüsselte Dateien speichern oder senden Sie, wohin Sie möchten.",
+  "faq.recipient.a": "Ja. Sie öffnet die Datei in Doughnut Forge mit ihrer eigenen Identität. Genau das hält die Datei privat: Niemand ohne eine der ausgewählten Identitäten kann sie öffnen.",
+  "meta.privacy.description": "Wie Doughnut Forge mit Ihren Daten umgeht. Die App behält Ihre Dateien und Schlüssel auf Ihrem Gerät und sammelt nichts. Diese Website speichert nur anonyme Tagessummen der Seitenaufrufe.",
+  "security.keys.title": "Ihre Schlüssel bleiben bei Ihnen",
+  "security.keys.text": "Ihr Passwort und Ihre Schlüssel bleiben auf Ihrem Gerät. Sie werden niemals auf einem Server gespeichert oder über das Netzwerk gesendet.",
+  "faq.code.a": "Mit diesem Update enthält jede Kontaktkarte neue Schlüssel, deshalb hat sich jeder Kontaktcode einmal geändert. Er hat weiterhin 16 Zeichen in vier Gruppen. Teilen Sie Ihre Kontaktkarte erneut mit den Personen, mit denen Sie schreiben, und vergleichen Sie die Codes erneut, wenn Ihnen ein Kontakt seine neue Karte sendet."
 }

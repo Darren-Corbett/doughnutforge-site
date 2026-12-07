@@ -8,6 +8,7 @@ draft: false
 stage: live3
 lang: en
 ---
+import Stage from "../../../components/blog/Stage.astro";
 import Flow from "../../../components/blog/Flow.astro";
 import IdCard from "@lucide/astro/icons/id-card";
 import FileLock from "@lucide/astro/icons/file-lock";
@@ -18,7 +19,7 @@ import Send from "@lucide/astro/icons/send";
 
 ## What encrypting a file does
 
-An encrypted file is a scrambled copy of the original. Only someone with the right key can turn it back into the file. If anyone else gets hold of the copy, from a cloud folder, an email or a lost USB stick, they see nothing useful.
+An encrypted file is a scrambled copy of the original. <Stage until="v31">Only someone with the right key can turn it back into the file.</Stage><Stage from="v31">Only the people it was locked for can turn it back into the file.</Stage> If anyone else gets hold of the copy, from a cloud folder, an email or a lost USB stick, they see nothing useful.
 
 Encryption does not hide everything. Anyone who has the encrypted file can still see:
 

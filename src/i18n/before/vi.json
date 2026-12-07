@@ -11,9 +11,9 @@
   "legal.trademarks.other": "Android là nhãn hiệu của Google LLC. Linux là nhãn hiệu đã đăng ký của Linus Torvalds tại Hoa Kỳ và các quốc gia khác.",
   "meta.roadmap.description": "Những gì dự kiến tiếp theo cho Doughnut Forge, bao gồm Android và một đợt kiểm toán bảo mật độc lập.",
   "faq.share.a": "Hãy xin người đó thẻ liên hệ của họ (một tệp .vltc2) và thêm vào Liên hệ của bạn. Sau đó mã hóa tệp và chọn họ là người có thể mở tệp. Gửi tệp đã mã hóa theo bất kỳ cách nào bạn muốn, chẳng hạn qua email, ứng dụng nhắn tin hoặc USB. Chỉ những người bạn đã chọn mới mở được.",
-  "security.quantum.title": "Mã hóa hậu lượng tử",
-  "security.quantum.text": "Doughnut Forge được thiết kế để chống lại các cuộc tấn công của máy tính lượng tử trong tương lai, bằng cách dùng các thuật toán hậu lượng tử được NIST chuẩn hóa cùng với các thuật toán cổ điển.",
-  "faq.quantum.a": "Trong tương lai, các máy tính lượng tử mạnh có thể phá được một số phương pháp mã hóa đang được dùng rộng rãi hiện nay. Doughnut Forge được thiết kế để chống lại các cuộc tấn công của máy tính lượng tử trong tương lai. Ứng dụng dùng các phương pháp mới hơn được tạo ra cho mục đích này, do cơ quan tiêu chuẩn Hoa Kỳ NIST công bố làm tiêu chuẩn, cùng với các phương pháp đã được tin dùng từ lâu.",
+  "security.quantum.title": "Mã hóa và chia sẻ riêng tư, với lớp bảo vệ được thiết kế cho kỷ nguyên lượng tử.",
+  "security.quantum.text": "Doughnut Forge được thiết kế để chống lại các cuộc tấn công của máy tính lượng tử trong tương lai, bằng cách dùng các thuật toán hậu lượng tử được NIST chuẩn hóa cùng với các thuật toán cổ điển, để bảo vệ tệp và ký tệp.",
+  "faq.quantum.a": "Trong tương lai, các máy tính lượng tử mạnh có thể phá được một số phương pháp mã hóa đang được dùng rộng rãi hiện nay. Doughnut Forge được thiết kế để chống lại các cuộc tấn công của máy tính lượng tử trong tương lai. Ứng dụng dùng các phương pháp mới hơn được tạo ra cho mục đích này, do cơ quan tiêu chuẩn Hoa Kỳ NIST công bố làm tiêu chuẩn, cùng với các phương pháp đã được tin dùng từ lâu. Ứng dụng dùng chúng để khóa tệp và để ký tệp, nhờ đó có thể cho biết liên hệ nào của bạn đã tạo ra một tệp.",
   "meta.technical.description": "Các phương pháp tiêu chuẩn Doughnut Forge dùng: AES-256-GCM, X25519 cùng ML-KEM-768, Argon2id, những gì thấy được khi không có khóa, và hoạt động mạng.",
   "technical.glance.exchange": "Trao đổi khóa lai hậu lượng tử",
   "technical.keys.exchange.text": "khóa của mỗi mục được niêm phong riêng cho từng người nhận, và cho bạn, bằng X25519 kết hợp với ML-KEM-768. Hai bí mật chung được kết hợp bằng SHA-256.",
@@ -57,5 +57,14 @@
   "roadmap.v32.keys": "Tin nhắn gửi đến một liên hệ đã xác minh dùng các khóa liên tục thay đổi, nên người ghi lại chúng vẫn không thể đọc được nếu sau này khóa danh tính của bạn bị lấy mất.",
   "roadmap.v32.proof": "Trong các cuộc trò chuyện một-một với một liên hệ đã xác minh, tin nhắn chứng minh cho hai bạn biết ai đã gửi, và không cho ai khác.",
   "roadmap.v32.forget": "Để thiết bị của bạn quên các tin nhắn với một liên hệ đã xác minh sau khoảng thời gian bạn chọn.",
-  "roadmap.v33.text": "Một bản phát hành tập trung vào độ vững chắc, không phải tính năng mới."
+  "roadmap.v33.text": "Một bản phát hành tập trung vào độ vững chắc, không phải tính năng mới.",
+  "features.longTerm.text": "Sử dụng mã hóa hậu lượng tử, được thiết kế để chống lại các cuộc tấn công từ máy tính lượng tử trong tương lai.",
+  "support.ask.warning": "Không bao giờ đính kèm tệp kho lưu trữ, tệp danh tính, các từ khôi phục của bạn, mật khẩu hoặc cụm mật khẩu, hay ảnh chụp màn hình hiển thị những thông tin đó.",
+  "faq.storage.q": "Tệp và khóa của tôi được lưu ở đâu?",
+  "faq.storage.a": "Trên thiết bị của bạn. Mật khẩu và khóa của bạn không bao giờ được lưu trữ trên máy chủ hoặc gửi qua mạng. Tệp đã mã hóa sẽ ở bất cứ nơi nào bạn chọn lưu hoặc gửi đến.",
+  "faq.recipient.a": "Có. Họ mở tệp trong Doughnut Forge bằng danh tính của chính họ. Đó là điều giữ cho tệp riêng tư: không ai mở được nếu không có một trong các danh tính đã được chọn.",
+  "meta.privacy.description": "Cách Doughnut Forge xử lý dữ liệu của bạn. Ứng dụng giữ tệp và khóa trên thiết bị của bạn và không thu thập gì. Trang web này chỉ lưu tổng số lượt xem trang ẩn danh theo ngày.",
+  "security.keys.title": "Khóa luôn ở bên bạn",
+  "security.keys.text": "Mật khẩu và khóa của bạn ở trên thiết bị của bạn. Chúng không bao giờ được lưu trữ trên máy chủ hoặc gửi qua mạng.",
+  "faq.code.a": "Với bản cập nhật này, thẻ liên hệ của mọi người đều mang khóa mới, nên mã liên hệ của mọi người đã thay đổi một lần. Mã vẫn có 16 ký tự chia thành bốn nhóm. Hãy chia sẻ lại thẻ liên hệ của bạn với những người bạn trao đổi, và so sánh lại mã khi một liên hệ gửi cho bạn thẻ mới của họ."
 }

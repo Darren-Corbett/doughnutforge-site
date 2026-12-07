@@ -11,9 +11,9 @@
   "legal.trademarks.other": "Android is a trademark of Google LLC. Linux is the registered trademark of Linus Torvalds in the U.S. and other countries.",
   "meta.roadmap.description": "What is planned next for Doughnut Forge, including Android and an independent security audit.",
   "faq.share.a": "Ask the other person for their contact card (a .vltc2 file) and add it to your Contacts. Then encrypt the file and choose them as someone who can open it. Send the encrypted file any way you like, such as by email, in a messaging app or on a USB stick. Only the people you chose can open it.",
-  "security.quantum.title": "Post-quantum encryption",
-  "security.quantum.text": "Doughnut Forge is designed to resist attacks by future quantum computers, using NIST-standardised post-quantum algorithms alongside classical ones.",
-  "faq.quantum.a": "In the future, powerful quantum computers may be able to break some of the encryption that is widely used today. Doughnut Forge is designed to resist attacks by future quantum computers. It uses newer methods built for this, published as standards by the US standards body NIST, together with long-trusted ones.",
+  "security.quantum.title": "Encrypt and share privately, with protection designed for the quantum age.",
+  "security.quantum.text": "Doughnut Forge is designed to resist attacks by future quantum computers, using NIST-standardised post-quantum algorithms alongside classical ones, to protect files and to sign them.",
+  "faq.quantum.a": "In the future, powerful quantum computers may be able to break some of the encryption that is widely used today. Doughnut Forge is designed to resist attacks by future quantum computers. It uses newer methods built for this, published as standards by the US standards body NIST, together with long-trusted ones. It uses them to lock files, and to sign them, so the app can show which of your contacts made a file.",
   "meta.technical.description": "The standard methods Doughnut Forge uses: AES-256-GCM, X25519 with ML-KEM-768, Argon2id, what can be seen without the key, and its network behaviour.",
   "technical.glance.exchange": "Post-quantum hybrid key exchange",
   "technical.keys.exchange.text": "each item's key is sealed separately for every recipient, and for you, using X25519 together with ML-KEM-768. The two shared secrets are combined with SHA-256.",
@@ -57,5 +57,14 @@
   "roadmap.v32.keys": "Messages to a verified contact use keys that keep changing, so someone who records them still cannot read them if your identity keys are taken later.",
   "roadmap.v32.proof": "In one-to-one conversations with a verified contact, messages prove to the two of you who sent them, and to no one else.",
   "roadmap.v32.forget": "Have your device forget messages with a verified contact after a time you choose.",
-  "roadmap.v33.text": "A release about strength, not new features."
+  "roadmap.v33.text": "A release about strength, not new features.",
+  "features.longTerm.text": "Uses post-quantum encryption, designed to resist attacks from future quantum computers.",
+  "support.ask.warning": "Never attach vault files, identity files, your recovery words, passwords or passphrases, or screenshots that show them.",
+  "faq.storage.q": "Where are my files and keys kept?",
+  "faq.storage.a": "On your device. Your password and keys are never stored on a server or sent across the network. Encrypted files go wherever you choose to save or send them.",
+  "faq.recipient.a": "Yes. They open it in Doughnut Forge with their own identity. That is what keeps it private: no one without one of the chosen identities can open it.",
+  "meta.privacy.description": "How Doughnut Forge handles your data. The app keeps your files and keys on your device and collects nothing. This website keeps only anonymous daily page counts.",
+  "security.keys.title": "Your keys stay with you",
+  "security.keys.text": "Your password and keys stay on your device. They are never stored on a server or sent across the network.",
+  "faq.code.a": "With this update, everyone's contact card carries new keys, so everyone's contact code changed once. It still has 16 characters in four groups. Share your contact card again with the people you write to, and compare codes again when a contact sends you their new card."
 }

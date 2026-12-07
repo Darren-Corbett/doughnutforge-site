@@ -11,9 +11,9 @@
   "legal.trademarks.other": "Android är ett varumärke som tillhör Google LLC. Linux är ett registrerat varumärke som tillhör Linus Torvalds i USA och andra länder.",
   "meta.roadmap.description": "Vad som planeras härnäst för Doughnut Forge, bland annat Android och en oberoende säkerhetsgranskning.",
   "faq.share.a": "Be den andra personen att skicka sitt kontaktkort (en .vltc2-fil) och lägg till det i dina Kontakter. Kryptera sedan filen och välj personen bland dem som får öppna den. Skicka den krypterade filen hur du vill, till exempel via e-post, i en meddelandeapp eller på ett USB-minne. Bara de du valde kan öppna den.",
-  "security.quantum.title": "Postkvantkryptering",
-  "security.quantum.text": "Krypteringen i Doughnut Forge är utformad för att stå emot attacker från framtidens kvantdatorer och kombinerar NIST-standardiserade postkvantalgoritmer med klassiska algoritmer.",
-  "faq.quantum.a": "I framtiden kanske kraftfulla kvantdatorer kan knäcka en del av den kryptering som är vanlig i dag. Krypteringen i Doughnut Forge är utformad för att stå emot attacker från framtidens kvantdatorer. Den använder nyare metoder som tagits fram för detta och publicerats som standarder av den amerikanska standardiseringsmyndigheten NIST, tillsammans med metoder som länge har varit betrodda.",
+  "security.quantum.title": "Kryptera och dela privat, med skydd utformat för kvantåldern.",
+  "security.quantum.text": "Doughnut Forge är utformad för att stå emot attacker från framtidens kvantdatorer och kombinerar NIST-standardiserade postkvantalgoritmer med klassiska algoritmer, för att skydda filer och för att signera dem.",
+  "faq.quantum.a": "I framtiden kanske kraftfulla kvantdatorer kan knäcka en del av den kryptering som är vanlig i dag. Doughnut Forge är utformad för att stå emot attacker från framtidens kvantdatorer. Den använder nyare metoder som tagits fram för detta och publicerats som standarder av den amerikanska standardiseringsmyndigheten NIST, tillsammans med metoder som länge har varit betrodda. Den använder dem för att låsa filer och för att signera dem, så att appen kan visa vilken av dina kontakter som skapade en fil.",
   "meta.technical.description": "Standardmetoderna i Doughnut Forge: AES-256-GCM, X25519 med ML-KEM-768, Argon2id, vad som syns utan nyckeln och appens nätverksbeteende.",
   "technical.glance.exchange": "Hybrid postkvant-nyckelutbyte",
   "technical.keys.exchange.text": "varje objekts nyckel förseglas separat för varje mottagare, och för dig, med X25519 tillsammans med ML-KEM-768. De två delade hemligheterna kombineras med SHA-256.",
@@ -57,5 +57,14 @@
   "roadmap.v32.keys": "Meddelanden till en verifierad kontakt använder nycklar som hela tiden byts, så den som sparar undan dem ändå inte kan läsa dem om dina identitetsnycklar tas senare.",
   "roadmap.v32.proof": "I samtal mellan två med en verifierad kontakt bevisar meddelandena för er två vem som skickade dem, och för ingen annan.",
   "roadmap.v32.forget": "Låt din enhet glömma meddelanden med en verifierad kontakt efter en tid du väljer.",
-  "roadmap.v33.text": "En version som handlar om styrka, inte nya funktioner."
+  "roadmap.v33.text": "En version som handlar om styrka, inte nya funktioner.",
+  "features.longTerm.text": "Använder postkvantkryptering, utformad för att stå emot attacker från framtida kvantdatorer.",
+  "support.ask.warning": "Bifoga aldrig valvfiler, identitetsfiler, dina återställningsord, lösenord eller lösenfraser, eller skärmbilder som visar dem.",
+  "faq.storage.q": "Var sparas mina filer och nycklar?",
+  "faq.storage.a": "På din enhet. Ditt lösenord och dina nycklar sparas aldrig på en server eller skickas över nätverket. Krypterade filer hamnar där du väljer att spara eller skicka dem.",
+  "faq.recipient.a": "Ja. Personen öppnar den i Doughnut Forge med sin egen identitet. Det är det som håller den privat: ingen utan någon av de valda identiteterna kan öppna den.",
+  "meta.privacy.description": "Så hanterar Doughnut Forge dina uppgifter. Appen håller dina filer och nycklar på din enhet och samlar inte in något. Den här webbplatsen lagrar bara anonyma dagliga summor av sidvisningar.",
+  "security.keys.title": "Dina nycklar stannar hos dig",
+  "security.keys.text": "Ditt lösenord och dina nycklar stannar på din enhet. De sparas aldrig på en server och skickas aldrig över nätverket.",
+  "faq.code.a": "Med den här uppdateringen har allas kontaktkort nya nycklar, så allas kontaktkod har ändrats en gång. Den har fortfarande 16 tecken i fyra grupper. Dela ditt kontaktkort igen med dem du skriver med, och jämför koderna igen när en kontakt skickar sitt nya kort till dig."
 }

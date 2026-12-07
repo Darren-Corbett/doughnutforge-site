@@ -18,6 +18,4 @@ export default {
     "The standard methods Doughnut Forge uses: AES-256-GCM, X25519 with ML-KEM-1024, Ed25519 with ML-DSA-87, Argon2id, what can be seen without the key, and its network behavior.",
   "press.usage.text":
     "You may use these descriptions, icons and screenshots in articles, reviews and videos about Doughnut Forge. Please do not change the shape or colors of the icon.",
-  "security.quantum.text":
-    "Doughnut Forge is designed to resist attacks by future quantum computers, using NIST-standardized post-quantum algorithms alongside classical ones, to protect files and to sign them.",
 } satisfies Translation;
