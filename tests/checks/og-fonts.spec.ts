@@ -36,8 +36,12 @@ test("build-fonts holds the Noto fonts the images need, each with its OFL licenc
   expect(files, "fontconfig is told to use these fonts only").toContain("fonts.conf");
 });
 
-test("no font file is anywhere the site serves", () => {
-  const served = (dir: string) => (existsSync(dir) ? readdirSync(dir, { recursive: true }).map(String).filter((f) => FONT_FILE.test(f)) : []);
+// The one font the site serves is the app's Urdu Nastaliq, cut down, for Urdu pages
+// from 3.1 (step 8, Darren, 7 December 2026); every other page uses system fonts
+const URDU = /noto-nastaliq-urdu-subset/;
+test("no font file is anywhere the site serves, except the Urdu pages' own", () => {
+  const served = (dir: string) =>
+    existsSync(dir) ? readdirSync(dir, { recursive: true }).map(String).filter((f) => FONT_FILE.test(f) && !URDU.test(f)) : [];
   expect(served(`${root}public`), "public/").toEqual([]);
   expect(served(`${root}src`), "src/").toEqual([]);
   expect(served(`${root}dist`), "the built site").toEqual([]);
