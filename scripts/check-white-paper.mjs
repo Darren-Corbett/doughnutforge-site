@@ -26,7 +26,13 @@ const LEAKS = [
   [/\[PENDING/, "a draft marker"],
   [/\bC\d{1,2}\b/, "a finding code"],
   [/Notes for the author/i, "the notes for the author"],
+  // The 3.1 paper is translated from drafts (step 10a): no draft marker is published
+  [/\[waits\]/i, "a [waits] marker"],
+  [/\bDRAFT\b/, "a DRAFT marker"],
 ];
+// Words the English paper never uses (Darren, 7 December 2026); other languages are
+// checked by their reviewers against the same rule
+const ENGLISH_NEVER = /\b(?:quantum-proof|unbreakable|verif\w*)/i;
 const leaksIn = (text) => LEAKS.filter(([re]) => re.test(text)).map(([re, what]) => `${what} (${re.exec(text)[0]})`);
 
 const problems = [];
@@ -35,6 +41,7 @@ const langs = existsSync(TEXTS) ? readdirSync(TEXTS).filter((f) => f.endsWith(".
 for (const lang of langs) {
   const text = readFileSync(join(TEXTS, `${lang}.md`), "utf8");
   for (const leak of leaksIn(text)) problems.push(`src/content/white-paper/${lang}.md: ${leak}`);
+  if (/^en(?:-|$)/.test(lang) && ENGLISH_NEVER.test(text)) problems.push(`src/content/white-paper/${lang}.md: "${ENGLISH_NEVER.exec(text)[0]}", which the English paper never says`);
 
   const path = lang === "en" ? "security/white-paper" : `${lang.toLowerCase()}/security/white-paper`;
   const page = join(dist, path, "index.html");
