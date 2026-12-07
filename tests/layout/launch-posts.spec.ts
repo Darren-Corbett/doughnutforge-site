@@ -26,6 +26,13 @@ test("every approved 3.0 launch post is published and held until 3.0 is live", (
   }
 });
 
+// The 3.1 post (owner, 7 December 2026) is held until release day, whether or not it is approved yet
+test("the 3.1 post is held until 3.1 is out", () => {
+  const post = posts.find((p) => p.slug === "whats-new-in-doughnut-forge-3-1");
+  expect(post, "whats-new-in-doughnut-forge-3-1").toBeTruthy();
+  expect(field(post!.fm, "stage")).toBe("v31");
+});
+
 for (const post of posts.filter((p) => field(p.fm, "stage") && field(p.fm, "draft") === "false")) {
   const stage = field(post.fm, "stage") as Stage;
   const shown = reached(stage);
