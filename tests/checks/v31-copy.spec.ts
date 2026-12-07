@@ -143,3 +143,25 @@ test("the Chats tab: held until v31, named as the app names it", async () => {
   expect((await strings("ar"))["tabs.text"]).toBe("المحادثات");
   expect(before("en")["tabs.text"]).toBe("Text");
 });
+
+// Page titles and descriptions approved for release day (Darren, 7 December 2026, 6f items
+// 1, 2, 3 and 5): each post's front matter holds them under v31, which the blog schema
+// (src/content.config.ts) uses once v31 is reached
+for (const [slug, field, text] of [
+  ["protect-personal-files-from-data-breaches", "title", "How to protect your personal files from data breaches"],
+  ["synology-nas-ransomware", "description", "Synology NAS drives that are not up to date are being hit by ransomware. How to protect yours, and what to do if your files are locked."],
+  ["can-whatsapp-read-my-messages", "description", "WhatsApp messages are end-to-end encrypted, but you still have to trust the company that runs it. What that means, and how to keep control of your files."],
+  ["doughnut-forge-vs-veracrypt", "description", "VeraCrypt encrypts whole drives and containers. Doughnut Forge encrypts single files and messages for the people you choose. When is each the better choice?"],
+  ["doughnut-forge-vs-cryptomator", "description", "Cryptomator keeps a synced cloud folder encrypted. Doughnut Forge encrypts single files and messages for the people you choose. Which fits how you work?"],
+] as const)
+  test(`${slug}: its release-day ${field} is held under v31`, () => {
+    const front = post(slug).split("\n---")[0]!;
+    expect(front).toMatch(/^v31:$/m);
+    expect(front).toContain(`  ${field}: ${JSON.stringify(text)}`);
+  });
+
+test("the blog schema uses a post's v31 title and description from release day", () => {
+  const config = readFileSync(`${root}src/content.config.ts`, "utf8");
+  expect(config).toMatch(/v31: z\s*\.object\(\{ title: z\.string\(\)\.optional\(\), description: z\.string\(\)\.optional\(\) \}\)/);
+  expect(config).toMatch(/reached\("v31"\) && data\.v31/);
+});
