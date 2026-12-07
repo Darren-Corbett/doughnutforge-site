@@ -604,3 +604,27 @@ Written 1 December 2026. The owner asked for an independent review in place of a
 | 16.17 | No outside security audit | WP overview ("About this paper") | 2026-12-01 |
 
 Not claimed: algorithm names, how hard the maths is, prices, dates in the text, P = NP, hardening.
+
+## Post 17: Scam emails no longer have spelling mistakes. How to spot them now (draft)
+`src/content/blog/en/how-to-spot-phishing-emails.mdx`, phrase "how to spot phishing emails". Backlog row S-AI3 (series "AI and your personal data"). Drafted 7 December 2026, `draft: true` until the owner's yes; every source opened live on that day. The backlog's first link (`/guidance/suspicious-email-actions`) now holds only links; the steps are on the collection's own pages. Sources: PC = [NCSC: Phishing collection](https://www.ncsc.gov.uk/collection/phishing-scams); SS = [NCSC: Spotting scams](https://www.ncsc.gov.uk/collection/phishing-scams/spot-scams) (reviewed 5 September 2022); WD = [NCSC: What to do if you have shared personal information](https://www.ncsc.gov.uk/collection/phishing-scams/what-to-do); RE = [NCSC: Report a scam email](https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email); RT = [NCSC: Report a scam text message](https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-text-message); RW = [NCSC: Report a scam website](https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-website); RC = [NCSC: Report a scam call](https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-call); AI = [NCSC: The near-term impact of AI on the cyber threat](https://www.ncsc.gov.uk/report/impact-of-ai-on-cyber-threat) (24 January 2024); EP = [NCSC: Use a strong and separate password for email](https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/use-a-strong-and-separate-password-for-email) (1 December 2026); TS = [NCSC: Setting up 2-Step Verification (2SV)](https://www.ncsc.gov.uk/guidance/setting-2-step-verification-2sv).
+
+| # | Claim in the post | Source | Checked |
+|---|---|---|---|
+| 17.1 | Phishing is scam emails, texts and calls that trick people | PC ("criminals use scam emails, text messages or phone calls to trick their victims") | 2026-12-07 |
+| 17.2 | AI helps criminals write messages "without the translation, spelling and grammatical mistakes that often reveal phishing" | AI (exact) | 2026-12-07 |
+| 17.3 | The NCSC expects AI to make it harder for everyone to tell real from fake | AI ("will make it difficult for everyone ... to identify phishing, spoofing or social engineering attempts") | 2026-12-07 |
+| 17.4 | The five signs: official, act fast ("within 24 hours", "immediately"), strong feelings (panic, fear, hope, curiosity), short supply (tickets, money, a cure), not expected | SS (authority, urgency, emotion, scarcity, current events; the post's examples follow the page's) | 2026-12-07 |
+| 17.5 | Your bank "will never ask you to supply personal information via email" | SS (exact) | 2026-12-07 |
+| 17.6 | If in doubt, "contact the organisation directly", using the details from its official website, not the message | SS (exact; "Don't use the numbers or address in the message") | 2026-12-07 |
+| 17.7 | Reporting is free and takes a minute | PC ("Reporting a scam is free and only takes a minute") | 2026-12-07 |
+| 17.8 | Forward scam emails to the NCSC; the address is on its page | RE (the address is on the page; not written in the post, as in the Oyster post, row 12) | 2026-12-07 |
+| 17.9 | Forward scam texts to 7726; most UK phone companies accept it for free | RT ("forwarding it to 7726"; most providers, free) | 2026-12-07 |
+| 17.10 | Report a fake website on the NCSC's page | RW; RE ("you can report a scam website or link to us") | 2026-12-07 |
+| 17.11 | Gave bank details: contact your bank. Gave a password: change it, and wherever the same one is used. Opened a link or installed something: run a full antivirus scan | WD ("Contact your bank and let them know"; "change the passwords on any of your accounts which use the same password"; "run a full scan") | 2026-12-07 |
+| 17.12 | Lost money: Report Fraud (England, Wales and Northern Ireland), Police Scotland on 101 | WD; RC (reportfraud.police.uk; Police Scotland on 101) | 2026-12-07 |
+| 17.13 | Email is "often used to reset passwords and recover access to your other accounts" | EP (exact) | 2026-12-07 |
+| 17.14 | With two-step sign-in, even a criminal who knows your password cannot get in | TS ("even if a criminal knows your password, they won't be able to access your accounts") | 2026-12-07 |
+| R17.1 | *Reasoning:* a scam must still ask for something, and the request gives it away; a sudden request from a known person may be a taken-over account; checking costs nothing | general reasoning, consistent with SS | 2026-12-07 |
+| 17.D1 | No claim about Doughnut Forge in the text; the closing box only; links to the hackers post (not repeating its phishing part) | `blog.cta.*`; backlog limits | repo |
+
+Not claimed: the NCSC's email reporting address in the text; how many scams use AI; any figures; Action Fraud (renamed Report Fraud on the NCSC's pages).
