@@ -264,7 +264,7 @@ export default {
   "roadmap.v32.files": "Bagi file menjadi tiga potongan untuk disimpan di tempat yang berbeda. Selama tidak ada yang mendapatkan dua di antaranya, file tetap pribadi dengan cara yang sama.",
   "roadmap.v32.keys": "Setelah Anda dan kontak yang sudah diperiksa sama-sama mengirim sesuatu, pesan Anda menggunakan kunci yang berubah lalu dibuang. Salinan yang disimpan seseorang tetap pribadi, bahkan jika ia kemudian mendapatkan kata pemulihan Anda.",
   "roadmap.v32.proof": "Pesan antara Anda dan kontak yang sudah diperiksa membuktikan kepada Anda berdua siapa pengirimnya, dan tidak dapat digunakan untuk membuktikannya kepada orang lain.",
-  "roadmap.v32.forget": "Pilih waktu setelah perangkat Anda melupakan pesan Anda dengan seorang kontak.",
+  "roadmap.v32.forget": "Pilih waktu, dan setelah itu perangkat Anda melupakan pesan Anda dengan seorang kontak.",
   "roadmap.v33.text": "Percakapan Anda di satu tempat, dan pesan yang tiba dengan sendirinya melalui penyimpanan pilihan Anda.",
   "roadmap.v33.list": "Semua percakapan Anda dalam satu daftar, agar Anda bisa melanjutkan dari bagian terakhir. Percakapan tetap terkunci di perangkat Anda.",
   "roadmap.v33.storage": "Jika Anda mau, pilih tempat penyimpanan yang sudah Anda gunakan, dan pesan dari kontak Anda akan muncul di aplikasi dengan sendirinya. Doughnut Forge tetap tidak menjalankan server.",

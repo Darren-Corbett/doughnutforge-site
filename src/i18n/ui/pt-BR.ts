@@ -250,7 +250,7 @@ export default {
   "roadmap.v32.text": "Mais formas de manter suas mensagens privadas.",
   "roadmap.v32.messages": "Se quiser, envie uma mensagem em três partes, cada uma por um caminho diferente, por exemplo e-mail, WhatsApp e um pen drive. Enquanto ninguém conseguir duas delas, ela continua privada, mesmo que a criptografia seja quebrada um dia.",
   "roadmap.v32.files": "Divida um arquivo em três partes para guardar em lugares diferentes. Enquanto ninguém conseguir duas delas, ele continua privado da mesma forma.",
-  "roadmap.v32.keys": "Depois que você e um contato conferido tiverem enviado algo, suas mensagens usam chaves que mudam e depois são descartadas. Uma cópia que alguém guardar continua privada, mesmo que essa pessoa consiga suas palavras de recuperação mais tarde.",
+  "roadmap.v32.keys": "Depois que você e um contato conferido tiverem, os dois, enviado algo, suas mensagens usam chaves que mudam e depois são descartadas. Uma cópia que alguém guardar continua privada, mesmo que essa pessoa consiga suas palavras de recuperação mais tarde.",
   "roadmap.v32.proof": "As mensagens entre você e um contato conferido provam a vocês dois quem as enviou, e não podem ser usadas para provar isso a mais ninguém.",
   "roadmap.v32.forget": "Escolha um tempo depois do qual seu dispositivo esquece suas mensagens com um contato.",
   "roadmap.v33.text": "Suas conversas em um só lugar, e mensagens que chegam sozinhas pelo armazenamento que você escolher.",

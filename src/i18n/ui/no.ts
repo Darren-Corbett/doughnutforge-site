@@ -269,7 +269,7 @@ export default {
   "roadmap.v32.files": "Del en fil i tre biter som du oppbevarer på ulike steder. Så lenge ingen får to av dem, forblir den privat på samme måte.",
   "roadmap.v32.keys": "Når du og en sjekket kontakt begge har sendt noe, bruker meldingene deres nøkler som endres og deretter kastes. En kopi som noen lagrer, forblir privat, selv om de senere får tak i gjenopprettingsordene dine.",
   "roadmap.v32.proof": "Meldinger mellom deg og en sjekket kontakt beviser for dere to hvem som sendte dem, og kan ikke brukes til å bevise det for noen andre.",
-  "roadmap.v32.forget": "Velg en tid etter at enheten din glemmer meldingene dine med en kontakt.",
+  "roadmap.v32.forget": "Velg en tid som enheten din glemmer meldingene dine med en kontakt etter.",
   "roadmap.v33.text": "Samtalene dine på ett sted, og meldinger som kommer av seg selv via lagring du velger.",
   "roadmap.v33.list": "Alle samtalene dine i én liste, så du kan fortsette der du slapp. De forblir låst på enheten din.",
   "roadmap.v33.storage": "Hvis du vil, kan du velge et lagringssted du allerede bruker, og meldinger fra kontaktene dine dukker opp i appen av seg selv. Doughnut Forge driver fortsatt ingen servere.",

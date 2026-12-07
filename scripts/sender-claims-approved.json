@@ -255,7 +255,7 @@
         "Periksa kontak dengan kode singkat yang Anda sampaikan sendiri.",
         "Setelah Anda dan kontak yang sudah diperiksa sama-sama mengirim sesuatu, pesan Anda menggunakan kunci yang berubah lalu dibuang. Salinan yang disimpan seseorang tetap pribadi, bahkan jika ia kemudian mendapatkan kata pemulihan Anda.",
         "Pesan antara Anda dan kontak yang sudah diperiksa membuktikan kepada Anda berdua siapa pengirimnya, dan tidak dapat digunakan untuk membuktikannya kepada orang lain.",
-        "Pilih waktu setelah perangkat Anda melupakan pesan Anda dengan seorang kontak."
+        "Pilih waktu, dan setelah itu perangkat Anda melupakan pesan Anda dengan seorang kontak."
       ],
       "it": [
         "Controlla un contatto con un breve codice che passi tu stesso.",
@@ -279,7 +279,7 @@
         "Semak kenalan dengan kod pendek yang anda sampaikan sendiri.",
         "Setelah anda dan kenalan yang telah disemak sama-sama menghantar sesuatu, mesej anda menggunakan kunci yang berubah dan kemudian dibuang. Salinan yang disimpan seseorang kekal peribadi, walaupun dia kemudian mendapat perkataan pemulihan anda.",
         "Mesej antara anda dan kenalan yang telah disemak membuktikan kepada anda berdua siapa yang menghantarnya, dan tidak boleh digunakan untuk membuktikannya kepada orang lain.",
-        "Pilih masa selepas peranti anda melupakan mesej anda dengan seorang kenalan."
+        "Pilih masa, dan selepas itu peranti anda melupakan mesej anda dengan seorang kenalan."
       ],
       "nl": [
         "Controleer een contact met een korte code die u zelf doorgeeft.",
@@ -291,17 +291,17 @@
         "Sjekk en kontakt med en kort kode som du gir videre selv.",
         "Når du og en sjekket kontakt begge har sendt noe, bruker meldingene deres nøkler som endres og deretter kastes. En kopi som noen lagrer, forblir privat, selv om de senere får tak i gjenopprettingsordene dine.",
         "Meldinger mellom deg og en sjekket kontakt beviser for dere to hvem som sendte dem, og kan ikke brukes til å bevise det for noen andre.",
-        "Velg en tid etter at enheten din glemmer meldingene dine med en kontakt."
+        "Velg en tid som enheten din glemmer meldingene dine med en kontakt etter."
       ],
       "pl": [
-        "Sprawdź kontakt krótkim kodem, który sam przekazujesz.",
+        "Sprawdź kontakt krótkim kodem, który przekazujesz we własnym zakresie.",
         "Gdy Ty i sprawdzony kontakt oboje coś wyślecie, Twoje wiadomości używają kluczy, które się zmieniają, a potem są wyrzucane. Kopia, którą ktoś zapisze, pozostaje prywatna, nawet jeśli później zdobędzie on Twoje słowa odzyskiwania.",
         "Wiadomości między Tobą a sprawdzonym kontaktem dowodzą Wam dwojgu, kto je wysłał, i nie mogą posłużyć, aby udowodnić to komukolwiek innemu.",
         "Wybierz czas, po którym Twoje urządzenie zapomni Twoje wiadomości z danym kontaktem."
       ],
       "pt-BR": [
         "Confira um contato com um código curto que você mesmo passa.",
-        "Depois que você e um contato conferido tiverem enviado algo, suas mensagens usam chaves que mudam e depois são descartadas. Uma cópia que alguém guardar continua privada, mesmo que essa pessoa consiga suas palavras de recuperação mais tarde.",
+        "Depois que você e um contato conferido tiverem, os dois, enviado algo, suas mensagens usam chaves que mudam e depois são descartadas. Uma cópia que alguém guardar continua privada, mesmo que essa pessoa consiga suas palavras de recuperação mais tarde.",
         "As mensagens entre você e um contato conferido provam a vocês dois quem as enviou, e não podem ser usadas para provar isso a mais ninguém.",
         "Escolha um tempo depois do qual seu dispositivo esquece suas mensagens com um contato."
       ],

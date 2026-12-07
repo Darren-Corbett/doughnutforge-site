@@ -271,7 +271,7 @@ export default {
   "roadmap.v32.files": "Bahagikan fail kepada tiga kepingan untuk disimpan di tempat berbeza. Selagi tiada sesiapa mendapat dua daripadanya, fail kekal peribadi dengan cara yang sama.",
   "roadmap.v32.keys": "Setelah anda dan kenalan yang telah disemak sama-sama menghantar sesuatu, mesej anda menggunakan kunci yang berubah dan kemudian dibuang. Salinan yang disimpan seseorang kekal peribadi, walaupun dia kemudian mendapat perkataan pemulihan anda.",
   "roadmap.v32.proof": "Mesej antara anda dan kenalan yang telah disemak membuktikan kepada anda berdua siapa yang menghantarnya, dan tidak boleh digunakan untuk membuktikannya kepada orang lain.",
-  "roadmap.v32.forget": "Pilih masa selepas peranti anda melupakan mesej anda dengan seorang kenalan.",
+  "roadmap.v32.forget": "Pilih masa, dan selepas itu peranti anda melupakan mesej anda dengan seorang kenalan.",
   "roadmap.v33.text": "Perbualan anda di satu tempat, dan mesej yang tiba sendiri melalui storan yang anda pilih.",
   "roadmap.v33.list": "Semua perbualan anda dalam satu senarai, supaya anda boleh menyambung dari tempat anda berhenti. Ia kekal berkunci pada peranti anda.",
   "roadmap.v33.storage": "Jika anda mahu, pilih tempat storan yang sudah anda gunakan, dan mesej daripada kenalan anda muncul sendiri dalam aplikasi. Doughnut Forge masih tidak menjalankan sebarang pelayan.",
