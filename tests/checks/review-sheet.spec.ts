@@ -16,7 +16,7 @@ test("each review sheet has a Mum test column, with a result on every line", asy
   await run(process.execPath, [`${root}scripts/review-sheet.mjs`, out, "--langs", "de"]);
   const html = readFileSync(join(out, "de.html"), "utf8");
   expect(html).toContain("<th>Mum test</th>");
-  expect(html).toMatch(/<code>home\.lead<\/code>.*?<td>pass<\/td>/s);
-  expect(html).toMatch(/<code>technical\.text\.intro<\/code>.*?<td>out of scope<\/td>/s);
-  expect(html).toMatch(/<code>roadmap\.v32\.keys<\/code>.*?<td>roadmap, list only: keys<\/td>/s);
+  expect(html).toMatch(/<code>home\.lead<\/code>[^\n]*?<td>pass<\/td>/);
+  expect(html).toMatch(/<code>technical\.text\.intro<\/code>[^\n]*?<td>out of scope<\/td>/);
+  expect(html).toMatch(/<code>roadmap\.v32\.keys<\/code>[^\n]*?<td>roadmap, list only: keys<\/td>/);
 });
