@@ -11489,5 +11489,22 @@
         "issue": "Persian digits throughout, as the app, including version numbers («Doughnut Forge ۳٫۰», «Windows ۱۱»)."
       }
     ]
+  },
+  "ur": {
+    "status": "reviewed",
+    "reviewedBy": "subagent (independent of the drafter)",
+    "reviewedAt": "2026-12-07",
+    "findings": [
+      {
+        "key": "technical.encryption.auth.*",
+        "severity": "note",
+        "issue": "Authentication is «اصلیت کا چیک», avoiding «تصدیق», which also means verify."
+      },
+      {
+        "key": "faq.password.q, faq.which.q",
+        "severity": "note",
+        "issue": "Reworded to avoid gendered verbs; meaning unchanged."
+      }
+    ]
   }
 }
