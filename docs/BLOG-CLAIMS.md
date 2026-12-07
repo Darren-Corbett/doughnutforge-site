@@ -653,3 +653,25 @@ Not claimed: the NCSC's email reporting address in the text; how many scams use 
 | 18.D1 | No claim about Doughnut Forge in the text; the closing box only; links to the hackers post | `blog.cta.*`; backlog row S-AI7 | repo |
 
 Not claimed: who is targeted most; any figures; any product or service beyond the free ones named.
+
+## Post 19: Can AI copy your voice from a phone call? (draft)
+`src/content/blog/en/ai-voice-cloning-scams.mdx`, phrase "AI voice cloning scam". Backlog row S-AI2 (series "AI and your personal data"). Drafted 7 December 2026, `draft: true` until the owner's yes; every source opened live on that day. The "3 seconds" figure is allowed by the backlog limit only because a source opened that day says it (Age UK; Starling Bank says the same); it is quoted, not stated as the site's own. Sources: FB = [FBI IC3: Criminals Use Generative Artificial Intelligence to Facilitate Financial Fraud](https://www.ic3.gov/PSA/2024/PSA241203) (3 December 2024); AA = [Age UK: AI scams](https://www.ageuk.org.uk/information-advice/money-legal/scams-fraud/ai-scams/) (last updated 19 August 2026); SB = [Starling Bank: Safe Phrases campaign](https://www.starlingbank.com/news/starling-bank-launches-safe-phrases-campaign/) (18 September 2024); TF as in post 18; RC as in post 17.
+
+| # | Claim in the post | Source | Checked |
+|---|---|---|---|
+| 19.1 | Short clips in a loved one's voice "to impersonate a close relative in a crisis situation, asking for immediate financial assistance or demanding a ransom" | FB (exact) | 2026-12-07 |
+| 19.2 | AI "can now copy someone's voice from as little as 3 seconds of audio, perhaps taken from a video online" | AA (exact); SB ("from as little as three seconds of audio") | 2026-12-07 |
+| 19.3 | The FBI and Age UK both recommend a family safe phrase | FB ("Create a secret word or phrase with your family"); AA ("agree a 'safe phrase' with close family, a word only you know") | 2026-12-07 |
+| 19.4 | "never share that phrase by text or online, where a fraudster could find it" | AA (exact) | 2026-12-07 |
+| 19.5 | Starling Bank runs a Safe Phrases campaign; a phrase "you never share digitally"; without it you "can immediately be alerted to the fact that it is likely a scam" | SB (exact) | 2026-12-07 |
+| 19.6 | "If a call like this comes, take a breath." | AA (exact) | 2026-12-07 |
+| 19.7 | Hang up and call back on a number you already have | AA ("hang up and call the person back on a number you already have"); FB (hang up, research the organisation's contact, call directly) | 2026-12-07 |
+| 19.8 | "don't let anyone rush you, however upset they sound." | AA (exact) | 2026-12-07 |
+| 19.9 | Do not send money, gift cards or cryptocurrency to people you cannot check | FB ("Do not send money, gift cards, cryptocurrency, or other assets to people you do not know") | 2026-12-07 |
+| 19.10 | If you paid: your bank straight away; Report Fraud 0300 123 2040; Police Scotland 101 | TF; RC | 2026-12-07 |
+| 19.11 | Limit public voice and image content; private accounts; followers you know | FB (exact advice) | 2026-12-07 |
+| 19.12 | Listen closely to tone and word choice | FB ("Listen closely to the tone and word choice") | 2026-12-07 |
+| R19.1 | *Reasoning:* the pressure is the trick; a copied voice cannot know an unwritten phrase; the call-back rule as a fallback; no need to stop answering unknown numbers | general reasoning, consistent with FB and AA | 2026-12-07 |
+| 19.D1 | No claim about Doughnut Forge in the text; the closing box only; links to the hackers post | `blog.cta.*`; backlog row S-AI2 | repo |
+
+Not claimed: Starling's survey figures (one bank's poll); any victims' stories; that a fake can always be heard.
