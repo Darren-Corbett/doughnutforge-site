@@ -30,9 +30,15 @@ const LEAKS = [
   [/\[waits\]/i, "a [waits] marker"],
   [/\bDRAFT\b/, "a DRAFT marker"],
 ];
-// Words the English paper never uses (Darren, 7 December 2026); other languages are
-// checked by their reviewers against the same rule
-const ENGLISH_NEVER = /\b(?:quantum-proof|unbreakable|verif\w*)/i;
+// Words the English paper never uses (Darren, 7 December 2026). "Verify" is allowed in
+// its technical meaning (a signature, a key), never in a sentence about contacts or
+// people (app side, 7 December 2026); other languages are checked by their reviewers
+const ENGLISH_NEVER = /\b(?:quantum-proof|unbreakable)/i;
+const PEOPLE = /\b(?:contacts?|person|people|senders?|someone|recipients?|users?|them|who)\b/i;
+const verifiesPeople = (text) =>
+  text
+    .split(/(?<=[.!?])\s+/)
+    .find((sentence) => /\bverif\w*/i.test(sentence) && PEOPLE.test(sentence));
 const leaksIn = (text) => LEAKS.filter(([re]) => re.test(text)).map(([re, what]) => `${what} (${re.exec(text)[0]})`);
 
 const problems = [];
@@ -42,6 +48,8 @@ for (const lang of langs) {
   const text = readFileSync(join(TEXTS, `${lang}.md`), "utf8");
   for (const leak of leaksIn(text)) problems.push(`src/content/white-paper/${lang}.md: ${leak}`);
   if (/^en(?:-|$)/.test(lang) && ENGLISH_NEVER.test(text)) problems.push(`src/content/white-paper/${lang}.md: "${ENGLISH_NEVER.exec(text)[0]}", which the English paper never says`);
+  const aboutPeople = /^en(?:-|$)/.test(lang) && verifiesPeople(text);
+  if (aboutPeople) problems.push(`src/content/white-paper/${lang}.md: "verify" about a contact or person ("${aboutPeople.trim().slice(0, 120)}"); say "checked"`);
 
   const path = lang === "en" ? "security/white-paper" : `${lang.toLowerCase()}/security/white-paper`;
   const page = join(dist, path, "index.html");
