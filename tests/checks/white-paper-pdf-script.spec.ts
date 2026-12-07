@@ -36,3 +36,17 @@ test("English is made like every other language, not refused as the app side's f
 test("there is no hand-over option any more", async () => {
   expect(await run("--lang", "en", "--from", "/dev/null")).toMatch(/Unknown option '--from'/);
 });
+
+// Test PDFs of the 3.1 paper (step 10): --source reads the texts from another folder
+// (the off-repo drafts), and --out writes the PDFs there instead of public/ and dist/,
+// leaving src/data/white-paper-pdfs.json alone
+test("--source reads the paper texts from another folder", async () => {
+  const empty = mkdtempSync(join(tmpdir(), "wp-src-"));
+  const output = await run("--source", empty, "--lang", "de");
+  expect(output).toContain(`No white paper text for de in ${empty}`);
+});
+
+test("--out is accepted, for test PDFs", async () => {
+  const output = await run("--out", mkdtempSync(join(tmpdir(), "wp-out-")), "--lang", "en");
+  expect(output).not.toMatch(/Unknown option '--out'/);
+});
