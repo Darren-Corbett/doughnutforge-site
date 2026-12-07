@@ -165,7 +165,7 @@ export default {
   "faq.share.q": "Hur delar jag en krypterad fil med någon?",
   "faq.share.a": "Be den andra personen att skicka sitt kontaktkort (en .vltc2-fil) och lägg till det i dina Kontakter. Kryptera sedan filen och välj personen bland dem som får öppna den. Skicka den krypterade filen hur du vill, till exempel via e-post, i en meddelandeapp eller på ett USB-minne. Bara de du valde kan öppna den. Om en kontakt visar ”Gammalt kort: be om ett nytt”, be personen att dela sitt kort igen.",
   "faq.recipient.q": "Behöver den andra personen Doughnut Forge för att öppna filen?",
-  "faq.recipient.a": "Ja. De öppnar den i Doughnut Forge. Bara de personer du valde kan öppna den, eftersom den är låst till dem.",
+  "faq.recipient.a": "Ja. Personen öppnar den i Doughnut Forge. Bara de personer du valde kan öppna den, eftersom den är krypterad för dem.",
   "faq.messaging.q": "Varför inte bara använda WhatsApp eller en annan krypterad meddelandeapp?",
   "faq.messaging.a": "Meddelandeappar som WhatsApp krypterar meddelanden end-to-end, men bara i sin egen app. Du förlitar dig på företaget som driver den: dess app, dess regler för säkerhetskopior, vad det kan se om hur du använder den och om du enkelt kan byta till något annat. Doughnut Forge krypterar själva filen eller meddelandet, på din enhet. Den förblir krypterad hur du än skickar den: via e-post, i molnlagring, i en chatt eller inklistrad som text i ett inlägg på sociala medier, så länge texten kommer fram oförändrad. Bara de personer du väljer kan öppna den. Tjänsten den passerar kan fortfarande se att något skickades eller publicerades, när och ungefär hur stort det är.",
   "faq.which.q": "Vilka plattformar kan jag använda appen på?",

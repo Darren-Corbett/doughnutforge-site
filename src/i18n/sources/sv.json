@@ -60,8 +60,8 @@
     "text": "c402db114c3a"
   },
   "faq.code.a": {
-    "en": "6a8efe0f07f5",
-    "text": "f95dae99c83b"
+    "en": "e7049d429c12",
+    "text": "0d879b7e2ee0"
   },
   "faq.code.q": {
     "en": "149045881b8b",
@@ -136,16 +136,16 @@
     "text": "4708a0d6fa3e"
   },
   "faq.quantum.a": {
-    "en": "94ff9027483d",
-    "text": "a0bb03221ba4"
+    "en": "ffa9e82d7a21",
+    "text": "1dd823d6a6c4"
   },
   "faq.quantum.q": {
     "en": "b430b5338c1b",
     "text": "c709588a8d2d"
   },
   "faq.recipient.a": {
-    "en": "ed246da2765d",
-    "text": "00fcc6629ae5"
+    "en": "f8377fe59c35",
+    "text": "d677db779553"
   },
   "faq.recipient.q": {
     "en": "6caa7273994b",
@@ -184,12 +184,12 @@
     "text": "f817805fb655"
   },
   "faq.storage.a": {
-    "en": "13632f1f4136",
-    "text": "11e5cdefc7cb"
+    "en": "e5bafdf536d0",
+    "text": "7bc13e216443"
   },
   "faq.storage.q": {
-    "en": "b3023c868c37",
-    "text": "4097e8c8cbe6"
+    "en": "b79bdd43ced1",
+    "text": "2f4b21f9f47e"
   },
   "faq.subscription.a": {
     "en": "b00341e78e4f",
@@ -276,8 +276,8 @@
     "text": "8f206ba78bdc"
   },
   "features.longTerm.text": {
-    "en": "cc5e6f51c8b5",
-    "text": "952c657cedd6"
+    "en": "8542454c8e7c",
+    "text": "da6d8ec967d0"
   },
   "features.offline.title": {
     "en": "46ad7ef790d7",
@@ -532,8 +532,8 @@
     "text": "742f53aa4da0"
   },
   "meta.privacy.description": {
-    "en": "be145c3a0f35",
-    "text": "5c27a400f745"
+    "en": "be21388fab41",
+    "text": "06dac5f289b1"
   },
   "meta.roadmap.description": {
     "en": "e478dcb55faa",
@@ -1032,24 +1032,24 @@
     "text": "d888e6f9e705"
   },
   "security.keys.text": {
-    "en": "8669c007539a",
-    "text": "b96c55658bf6"
+    "en": "2de85a4c73ab",
+    "text": "543724d1d7b8"
   },
   "security.keys.title": {
-    "en": "612860674e4e",
-    "text": "ad4fb385009b"
+    "en": "430072a96d4e",
+    "text": "6f150678826c"
   },
   "security.lead": {
     "en": "7f394d1cef93",
     "text": "9388a9fcc996"
   },
   "security.quantum.text": {
-    "en": "957956a17370",
-    "text": "11ea6b067e7b"
+    "en": "69695c882083",
+    "text": "7842cb627285"
   },
   "security.quantum.title": {
-    "en": "e683c6934540",
-    "text": "f070fda31ef3"
+    "en": "75f5a3aad4b4",
+    "text": "fdc423edbad4"
   },
   "security.report.button": {
     "en": "3805db21012a",
@@ -1340,8 +1340,8 @@
     "text": "9bfbe0f6a990"
   },
   "support.ask.warning": {
-    "en": "9a4e96bb8253",
-    "text": "3d9316385c01"
+    "en": "bd38c41c179d",
+    "text": "0deaf4c63bf1"
   },
   "support.faq.title": {
     "en": "e956a9404b46",

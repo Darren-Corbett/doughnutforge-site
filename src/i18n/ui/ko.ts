@@ -291,7 +291,7 @@ export default {
   "security.device.text": "Doughnut Forge는 내 기기에서 파일을 암호화하고 엽니다. 파일은 절대 업로드되지 않습니다.",
   "security.servers.title": "서버도 계정도 없음",
   "security.servers.text": "Doughnut Forge 서버는 없으며 만들어야 할 계정도 없으므로, 내 파일이나 정보가 다른 곳에 저장되는 일은 없습니다.",
-  "security.quantum.title": "오래 쓰도록 만들었습니다",
+  "security.quantum.title": "장기적으로 설계되었습니다",
   "security.quantum.text": "Doughnut Forge는 미래의 양자 컴퓨터 앞에서도 파일을 비공개로 지키도록 설계되었습니다. 표준으로 발표된 새로운 방식과 오랫동안 신뢰받아 온 방식을 함께 사용합니다.",
   "security.keys.title": "신원은 사용자에게 남습니다",
   "security.keys.text": "비밀번호와 신원은 사용자의 기기에 남습니다. 서버에 저장되거나 인터넷으로 전송되지 않습니다.",
