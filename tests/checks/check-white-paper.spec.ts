@@ -100,14 +100,16 @@ test("fails when the English record says handed over instead of naming the text 
 
 // The 3.1 paper is translated from drafts (step 10a, Darren, 7 December 2026): no
 // draft marker may reach the published text in any language, and the English never
-// says "quantum-proof", "unbreakable" or any form of "verify"
+// says "quantum-proof" or "unbreakable". "Verify" and "verification" are allowed in
+// their technical meaning only, checking a signature or a key, never for contacts or
+// people (app side, 7 December 2026)
 for (const [what, line, shown] of [
   ["a [waits] marker", "The tick is shown [waits].", "[waits]"],
   ["a DRAFT marker", "DRAFT: this section is still being written.", "DRAFT"],
   ["quantum-proof", "The format is quantum-proof.", "quantum-proof"],
   ["unbreakable", "The encryption is unbreakable.", "unbreakable"],
-  ["verified", "The sender is verified.", "verified"],
-  ["verification", "Contact verification uses a code.", "verification"],
+  ["verified for a person", "The sender is verified.", "verified"],
+  ["verification for a contact", "Contact verification uses a code.", "verification"],
 ] as const)
   test(`fails on ${what} in the English text`, async () => {
     const text = `${TEXT}\n${line}\n`;
@@ -126,4 +128,10 @@ test("the English words rule is for the English: another language's own words pa
   writeFileSync(join(dir, "dist/de/security/white-paper/index.html"), PAGE);
   const result = await check(dir);
   expect(result.output).not.toContain("verifiziert");
+});
+
+test("verify in its technical meaning passes: checking a signature or a key", async () => {
+  const text = `${TEXT}\nThe reader verifies the signature before anything is shown. Key verification fails on any change.\n`;
+  const result = await check(site({ text, record: { en: { source: sha(text), pdf: sha(PDF) } } }));
+  expect(result.code, result.output).toBe(0);
 });
