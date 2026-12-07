@@ -104,3 +104,12 @@ test("an exception for a string that is not held fails", async () => {
   expect(result.code).not.toBe(0);
   expect(result.output).toContain("not a held string");
 });
+
+// Every language keeps its own earlier text for every held key, or its page shows
+// the wrong words until the stage (or fails to build). On 7 December 2026 Thai lost
+// six entries when its wording did not change at v31 (review of step 7a).
+test("fails when a language has no earlier text for a held key", async () => {
+  const result = await check(site({ before: { en: { "security.audit.title": OLD }, de: {}, "en-US": { "security.audit.title": OLD } } }));
+  expect(result.code).not.toBe(0);
+  expect(result.output).toContain("de security.audit.title");
+});
