@@ -98,4 +98,9 @@ export const gated: Partial<Record<UiKey, Stage>> = {
   // 3.0 is live: the security review replaces the planned audit (Darren, 23 November 2026)
   "security.audit.text": "live3",
   "security.audit.title": "live3",
+
+  // The first-contact page /hello, built only once its switch is on (src/views/HelloPage.astro)
+  "hello.title": "hello",
+  "hello.card": "hello",
+  "hello.next": "hello",
 };

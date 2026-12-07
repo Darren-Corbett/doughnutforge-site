@@ -41,3 +41,12 @@ export const sourceState = (code, ui, en, sources = loadSources(code)) => {
   state.orphaned = Object.keys(sources).filter((k) => !keys.includes(k));
   return state;
 };
+
+/**
+ * Whether an unstamped or stale translation fails the deploy (check-translations --strict).
+ * A line held back by a switch that is still off ("v31" or "hello" in src/data/release.json,
+ * through src/i18n/gated.ts) is shown nowhere yet, so it may wait for its review; the
+ * moment its switch is on, it fails the deploy until it is stamped (Darren, 7 December 2026).
+ * Every other line, including one held by a stage worked out from the stores, always does.
+ */
+export const blocksDeploy = (key, gated, release) => !(Object.hasOwn(gated, key) && release[gated[key]] === false);

@@ -28,6 +28,13 @@ Where the site work stands, and what comes next. Read this at the start of every
 
 ---
 
+## 3.1 work (from 7 December 2026)
+
+- **Switches:** `src/data/release.json` has `"v31"` (3.1 released: Arabic, Hebrew, Persian and Urdu, and the 3.1 text) and `"hello"` (the unlisted first-contact page `/hello`), both off; Darren turns each on. `scripts/check-held-urls.mjs` fails the build if anything held by either is built or linked early, and keeps `/hello` unlisted once on.
+- **Unstamped translations and the deploy (Darren, 7 December 2026):** `build:deploy` fails on a translation that is not reviewed and stamped, except a line held back in `src/i18n/gated.ts` by a switch that is still off (`v31` or `hello`): it is shown nowhere yet, so it may wait for its review. The moment that switch is on, every such line must be stamped or the deploy fails (`blocksDeploy` in `scripts/translation-sources.mjs`).
+
+---
+
 ## 3.0 is live (2 December 2026)
 
 - All four stores show 3.0. The owner pushed main (`9dfe404`) on 2 December 2026; the live build ID is `7022fb3100a9e947`. (The local build gave `6a6ac6885dc464c8`; the deploy fetches the answered issues itself, which feeds the ID. The live pages are otherwise the same as the local build.)
