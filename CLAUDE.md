@@ -107,7 +107,7 @@ Applies to everything a normal visitor reads: home, features, pricing, download,
 - Support stays in GitHub issues at github.com/Darren-Corbett/forge-privacy/issues. That URL is in the store listings and must keep working.
 - The site has no server and holds no GitHub token, ever. Never put a token in site code.
 - Support page: explains how to get help, links to "New issue" using GitHub issue forms (templates for bug report, question, feature idea) in the forge-privacy repo, and says plainly that issues are public and need a GitHub account.
-- Every issue form warns, in bold: never attach vault files, identity files, recovery words, passphrases or screenshots that show them.
+- Every issue form warns, in bold: never attach your encrypted files, your recovery words, your password, or screenshots that show any of them (Darren, 7 December 2026).
 - Answered issues appear on the site through the deploy, which reads public issues at build time and generates static pages (for example "Known issues" and "Answered questions"). The deploy runs on pushes and by hand ("Run workflow" after labelling an issue), never on a schedule. Visitors' browsers never call the GitHub API.
 - Only show issues I have labelled for the site (for example `site-faq`), so spam and unanswered issues never appear.
 

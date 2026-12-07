@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        **Never attach vault files, identity files, your backup phrase (recovery words), passwords or passphrases, or screenshots that show them.**
+        **Never attach your encrypted files, your recovery words, your password, or screenshots that show any of them.**
 
         Issues are public: anyone can read what you write.
   - type: dropdown
