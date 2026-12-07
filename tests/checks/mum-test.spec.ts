@@ -86,11 +86,36 @@ test("the posts Darren named are exempt, each with a reason", async () => {
   for (const slug of EXEMPT) expect(postText(readFileSync(`${root}src/content/blog/en/${slug}.mdx`, "utf8")).exempt, slug).toBeTruthy();
 });
 
-test("the approved exceptions: the four Darren named, each with a reason, and no others", async () => {
+test("the approved exceptions: those Darren named (3 and 7 December), each with a reason, and no others", async () => {
   const known = JSON.parse(readFileSync(`${root}scripts/mum-test-known.json`, "utf8")) as { text: string; reason: string }[];
-  expect(known.map((k) => k.text)).toEqual(["spare key", "keyboard shortcuts", "fingerprint or face unlock", "What does post-quantum encryption mean?", "faq.quantum.a"]);
+  expect(known.map((k) => k.text)).toEqual([
+    "spare key",
+    "keyboard shortcuts",
+    "fingerprint or face unlock",
+    "What does post-quantum encryption mean?",
+    "faq.quantum.a",
+    "security.report.include",
+    "meta.technical.title",
+    "meta.technical.description",
+    "2-step verification",
+    "Kim Key",
+    "Keep the key with you",
+    "store the key in the same cloud storage",
+    "with the key in your hands",
+    "may hold a key that could help recover files",
+    "access tokens and keys",
+  ]);
   for (const k of known) expect(k.reason.trim(), k.text).not.toBe("");
   const { approved } = await load();
   expect(approved("Hi Sam, the spare key is in the blue pot by the back door.", known)).toBe(true);
   expect(approved("Your keys stay with you.", known)).toBe(false);
+});
+
+// Rewritten for 3.1 (Darren, 7 December 2026): the Mac post says recovery words, and
+// the WhatsApp post says what someone else can see, behind Stage until v31
+test("the Mac and WhatsApp posts drop their key words at v31", () => {
+  const mac = readFileSync(`${root}src/content/blog/en/encrypt-files-on-mac-without-cloud.mdx`, "utf8");
+  expect(mac).toContain('<Stage from="v31">No one can unlock them for you, because your password and recovery words are never stored on a server.</Stage>');
+  const whatsapp = readFileSync(`${root}src/content/blog/en/can-whatsapp-read-my-messages.mdx`, "utf8");
+  expect(whatsapp).toContain('<Stage from="v31">what someone else can see</Stage>');
 });
