@@ -1,0 +1,12 @@
+{
+  "_source": "doughnut-forge 3.1.0 (5ec98d7b6) src/locales/fa/*.json",
+  "app:navigation.tabs.identity": "هویت",
+  "app:navigation.tabs.contacts": "مخاطبان",
+  "app:navigation.language": "زبان",
+  "app:languageModal.regions.europe": "اروپا",
+  "app:languageModal.regions.americas": "قارهٔ آمریکا",
+  "app:languageModal.regions.middleEastAfrica": "خاورمیانه و آفریقا",
+  "app:languageModal.regions.asiaPacific": "آسیا و اقیانوسیه",
+  "mobile-views:secureFile.howItWorks.encrypt.title": "رمزگذاری فایل",
+  "help:secureDirectoryGuide.step1.description": "پوشه‌هایی از رایانهٔ خود اضافه کنید تا فایل‌هایشان را اینجا ببینید و مدیریت کنید. Doughnut Forge کاملاً روی همین دستگاه کار می‌کند، پس فایل‌های اصلی شما هرگز از آن بیرون نمی‌روند."
+}

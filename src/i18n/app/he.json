@@ -1,0 +1,12 @@
+{
+  "_source": "doughnut-forge 3.1.0 (5ec98d7b6) src/locales/he/*.json",
+  "app:navigation.tabs.identity": "זהות",
+  "app:navigation.tabs.contacts": "אנשי קשר",
+  "app:navigation.language": "שפה",
+  "app:languageModal.regions.europe": "אירופה",
+  "app:languageModal.regions.americas": "צפון ודרום אמריקה",
+  "app:languageModal.regions.middleEastAfrica": "המזרח התיכון ואפריקה",
+  "app:languageModal.regions.asiaPacific": "אסיה והאוקיינוס השקט",
+  "mobile-views:secureFile.howItWorks.encrypt.title": "הצפנת קובץ",
+  "help:secureDirectoryGuide.step1.description": "אפשר להוסיף תיקיות מהמחשב כדי לראות ולנהל כאן את הקבצים שבהן. Doughnut Forge פועלת כולה במכשיר הזה, ולכן הקבצים המקוריים שלך אף פעם לא יוצאים ממנו."
+}

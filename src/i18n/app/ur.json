@@ -1,0 +1,12 @@
+{
+  "_source": "doughnut-forge 3.1.0 (5ec98d7b6) src/locales/ur/*.json",
+  "app:navigation.tabs.identity": "شناخت",
+  "app:navigation.tabs.contacts": "رابطے",
+  "app:navigation.language": "زبان",
+  "app:languageModal.regions.europe": "یورپ",
+  "app:languageModal.regions.americas": "امریکہ",
+  "app:languageModal.regions.middleEastAfrica": "مشرق وسطیٰ اور افریقہ",
+  "app:languageModal.regions.asiaPacific": "ایشیا اور بحرالکاہل",
+  "mobile-views:secureFile.howItWorks.encrypt.title": "فائل انکرپٹ کرنا",
+  "help:secureDirectoryGuide.step1.description": "اپنے کمپیوٹر سے فولڈر شامل کریں تاکہ ان کی فائلیں یہاں دیکھ اور سنبھال سکیں۔ Doughnut Forge پوری طرح اسی آلے پر کام کرتی ہے، اس لیے آپ کی اصل فائلیں کبھی اس سے باہر نہیں جاتیں۔"
+}

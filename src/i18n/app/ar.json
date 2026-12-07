@@ -1,0 +1,12 @@
+{
+  "_source": "doughnut-forge 3.1.0 (5ec98d7b6) src/locales/ar/*.json",
+  "app:navigation.tabs.identity": "الهوية",
+  "app:navigation.tabs.contacts": "جهات الاتصال",
+  "app:navigation.language": "اللغة",
+  "app:languageModal.regions.europe": "أوروبا",
+  "app:languageModal.regions.americas": "الأمريكتان",
+  "app:languageModal.regions.middleEastAfrica": "الشرق الأوسط وأفريقيا",
+  "app:languageModal.regions.asiaPacific": "آسيا والمحيط الهادئ",
+  "mobile-views:secureFile.howItWorks.encrypt.title": "تشفير ملف",
+  "help:secureDirectoryGuide.step1.description": "أضف مجلدات من الكمبيوتر لترى ملفاتها وتديرها هنا. يعمل Doughnut Forge بالكامل على هذا الجهاز، لذلك لا تغادره ملفاتك الأصلية أبدًا."
+}
