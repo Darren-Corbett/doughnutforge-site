@@ -52,9 +52,12 @@ const v2Cards = [
 const freeLine = pricingNow.free.length > 0 ? fill(t("home.freeLine"), pricingLists(lang)) : undefined;
 // What is next, from the roadmap once it is roadmap.md's (3.0 live): 3.1's two feature lines,
 // word for word; the rest of 3.1 stays on the roadmap page (owner, 25 November 2026)
+// From release day (v31), 3.2 is next: its agreed summary and all five lines (Darren, 7 December 2026)
 const HOME_NEXT: UiKey[] = ["roadmap.v31.messages", "roadmap.v31.rtl"];
-const next = roadmap.find((item) => item.status === "next" && item.title === "roadmap.v31.title");
-const nextPoints = next?.points?.filter((point) => HOME_NEXT.includes(point));
+const next = roadmap.find((item) => item.status === "next" && (item.title === "roadmap.v31.title" || item.title === "roadmap.v32.title"));
+const isV31 = next?.title === "roadmap.v31.title";
+const nextPoints = isV31 ? next?.points?.filter((point) => HOME_NEXT.includes(point)) : next?.points;
+const nextSummary = isV31 ? undefined : next?.text;
 
 const jsonLd = [softwareApplication(lang, "/", t("meta.home.description")), organization()];
 ---
@@ -140,6 +143,7 @@ const jsonLd = [softwareApplication(lang, "/", t("meta.home.description")), orga
       <section class="section next" aria-labelledby="home-next">
         <h2 id="home-next" class="section-title">{t("roadmap.next")}</h2>
         <h3 class="next-title">{t(next.title)}</h3>
+        {nextSummary && <p class="next-summary">{t(nextSummary)}</p>}
         <ul class="next-points" role="list">
           {nextPoints.map((point) => (
             <li>{t(point)}</li>
@@ -362,6 +366,11 @@ const jsonLd = [softwareApplication(lang, "/", t("meta.home.description")), orga
     font-size: 22px;
     line-height: 1.2;
     font-weight: 900;
+  }
+  .next-summary {
+    margin-top: 8px;
+    font-size: 17px;
+    line-height: 1.5;
   }
   .next-points {
     margin-top: 8px;
