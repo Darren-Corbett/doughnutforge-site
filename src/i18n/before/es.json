@@ -25,12 +25,12 @@
   "technical.limits.sender.label": "La prueba de quién envió un elemento.",
   "technical.limits.sender.text": "Doughnut Forge todavía no demuestra quién envió un elemento.",
   "technical.limits.visible.label": "El tamaño, el número de destinatarios y el nombre del archivo.",
-  "meta.home.description": "Doughnut Forge: cifrado de archivos sin conexión para iPhone, iPad, Mac y PC. Cifra archivos y texto para quien elijas. Sin cuenta, sin servidores, sin suscripción.",
-  "home.lead": "Doughnut Forge protege tus archivos y texto en tu iPhone, iPad u ordenador y te permite compartirlos con las personas en las que confías.",
-  "home.what.text": "Doughnut Forge es una app de cifrado de archivos sin conexión para Mac, iPhone, iPad y Windows. Protege tus archivos y texto en tu propio dispositivo, y solo los compartes con las personas que elijas.",
-  "meta.features.description": "Cifra archivos y texto en tu propio iPhone, iPad u ordenador, y compártelos con gente de confianza, con un cifrado diseñado para resistir a los futuros ordenadores cuánticos. Sin cuenta y sin servidores.",
-  "features.lead": "Doughnut Forge protege tus archivos y texto en tu iPhone, iPad u ordenador y te permite compartirlos con las personas en las que confías. Los envíes como los envíes, solo ellas podrán abrirlos.",
-  "blog.cta.text": "Encrypt files on your own iPhone, iPad or computer and share them with the people you trust.",
+  "meta.home.description": "Doughnut Forge: cifrado de archivos sin conexión para iPhone, iPad, Android, Mac y PC. Cifra archivos y texto para quien elijas. Sin cuenta, sin servidores, sin suscripción.",
+  "home.lead": "Doughnut Forge protege tus archivos y texto en tu iPhone, iPad, Android u ordenador y te permite compartirlos con las personas en las que confías.",
+  "home.what.text": "Doughnut Forge es una app de cifrado de archivos sin conexión para iPhone, iPad, Android, Mac y Windows. Protege tus archivos y texto en tu propio dispositivo, y solo los compartes con las personas que elijas.",
+  "meta.features.description": "Cifra archivos y texto en tu propio iPhone, iPad, Android u ordenador, y compártelos con gente de confianza, con un cifrado diseñado para resistir a los futuros ordenadores cuánticos. Sin cuenta y sin servidores.",
+  "features.lead": "Doughnut Forge protege tus archivos y texto en tu iPhone, iPad, Android u ordenador y te permite compartirlos con las personas en las que confías. Los envíes como los envíes, solo ellas podrán abrirlos.",
+  "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "Pago único, nunca una suscripción.",
   "home.pricing.text": "Compra Doughnut Forge una vez para cada plataforma que uses, en la tienda de esa plataforma. La tienda te muestra el precio del lugar donde vives.",
   "meta.pricing.title": "Precios: pago único, nunca una suscripción | Doughnut Forge",
@@ -66,5 +66,7 @@
   "meta.privacy.description": "Cómo trata Doughnut Forge tus datos. La app mantiene tus archivos y claves en tu dispositivo y no recopila nada. Este sitio web solo guarda totales diarios anónimos de páginas vistas.",
   "security.keys.title": "Tus claves se quedan contigo",
   "security.keys.text": "Tu contraseña y tus claves se quedan en tu dispositivo. Nunca se almacenan en un servidor ni se envían a través de la red.",
-  "faq.code.a": "Con esta actualización, la tarjeta de contacto de cada persona lleva claves nuevas, así que el código de contacto de todos ha cambiado una vez. Sigue teniendo 16 caracteres en cuatro grupos. Vuelve a compartir tu tarjeta de contacto con las personas con las que te escribes y vuelve a comparar los códigos cuando un contacto te envíe su nueva tarjeta."
+  "faq.code.a": "Con esta actualización, la tarjeta de contacto de cada persona lleva claves nuevas, así que el código de contacto de todos ha cambiado una vez. Sigue teniendo 16 caracteres en cuatro grupos. Vuelve a compartir tu tarjeta de contacto con las personas con las que te escribes y vuelve a comparar los códigos cuando un contacto te envíe su nueva tarjeta.",
+  "features.cta.text": "Cifra archivos y texto en tu propio dispositivo, y compártelos solo con las personas que elijas.",
+  "meta.features.title": "Funciones: cifra archivos, carpetas y texto sin cuenta | Doughnut Forge"
 }

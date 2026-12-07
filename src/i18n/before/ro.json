@@ -25,12 +25,12 @@
   "technical.limits.sender.label": "Dovada cu privire la cine a trimis un element.",
   "technical.limits.sender.text": "Doughnut Forge nu dovedește încă cine a trimis un element.",
   "technical.limits.visible.label": "Dimensiunea, numărul de destinatari și numele fișierului.",
-  "meta.home.description": "Doughnut Forge: criptare offline a fișierelor pentru iPhone, iPad, Mac și PC. Criptează fișiere și text pentru cei pe care îi alegi. Fără cont, servere sau abonament.",
-  "home.lead": "Doughnut Forge îți blochează fișierele și textele pe iPhone, iPad sau computer și îți permite să le partajezi cu oamenii în care ai încredere.",
-  "home.what.text": "Doughnut Forge este o aplicație de criptare offline a fișierelor pentru Mac, iPhone, iPad și Windows. Îți blochează fișierele și textele pe propriul dispozitiv, iar tu le partajezi doar cu oamenii pe care îi alegi.",
-  "meta.features.description": "Criptează fișiere și text pe propriul iPhone, iPad sau computer și partajează-le cu oameni de încredere, cu o criptare concepută să reziste viitoarelor computere cuantice. Fără cont și fără servere.",
-  "features.lead": "Doughnut Forge îți blochează fișierele și textele pe iPhone, iPad sau computer și îți permite să le partajezi cu oamenii în care ai încredere. Oricum le-ai trimite, doar ei le pot deschide.",
-  "blog.cta.text": "Encrypt files on your own iPhone, iPad or computer and share them with the people you trust.",
+  "meta.home.description": "Doughnut Forge: criptare offline a fișierelor pentru iPhone, iPad, Android, Mac și PC. Criptează fișiere și text pentru cei pe care îi alegi. Fără cont, servere sau abonament.",
+  "home.lead": "Doughnut Forge îți blochează fișierele și textele pe iPhone, iPad, Android sau computer și îți permite să le partajezi cu oamenii în care ai încredere.",
+  "home.what.text": "Doughnut Forge este o aplicație de criptare offline a fișierelor pentru iPhone, iPad, Android, Mac și Windows. Îți blochează fișierele și textele pe propriul dispozitiv, iar tu le partajezi doar cu oamenii pe care îi alegi.",
+  "meta.features.description": "Criptează fișiere și text pe propriul iPhone, iPad, Android sau computer și partajează-le cu oameni de încredere, cu o criptare concepută să reziste viitoarelor computere cuantice. Fără cont și fără servere.",
+  "features.lead": "Doughnut Forge îți blochează fișierele și textele pe iPhone, iPad, Android sau computer și îți permite să le partajezi cu oamenii în care ai încredere. Oricum le-ai trimite, doar ei le pot deschide.",
+  "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "Achiziție unică, niciodată abonament.",
   "home.pricing.text": "Cumpără Doughnut Forge o singură dată pentru fiecare platformă pe care o folosești, din magazinul acelei platforme. Magazinul îți arată prețul pentru locul în care trăiești.",
   "meta.pricing.title": "Prețuri: achiziție unică, fără abonament | Doughnut Forge",
@@ -66,5 +66,7 @@
   "meta.privacy.description": "Cum tratează Doughnut Forge datele tale. Aplicația îți păstrează fișierele și cheile pe dispozitiv și nu colectează nimic. Acest site păstrează doar totaluri zilnice anonime ale vizualizărilor de pagini.",
   "security.keys.title": "Cheile rămân la tine",
   "security.keys.text": "Parola și cheile tale rămân pe dispozitivul tău. Nu sunt niciodată stocate pe un server și nu sunt trimise prin rețea.",
-  "faq.code.a": "Cu această actualizare, cardul de contact al fiecăruia conține chei noi, așa că și codul de contact al fiecăruia s-a schimbat o dată. Are în continuare 16 caractere, în patru grupuri. Partajează din nou cardul tău de contact cu persoanele cu care corespondezi și compară din nou codurile când un contact îți trimite noul său card."
+  "faq.code.a": "Cu această actualizare, cardul de contact al fiecăruia conține chei noi, așa că și codul de contact al fiecăruia s-a schimbat o dată. Are în continuare 16 caractere, în patru grupuri. Partajează din nou cardul tău de contact cu persoanele cu care corespondezi și compară din nou codurile când un contact îți trimite noul său card.",
+  "features.cta.text": "Criptează fișiere și text pe propriul dispozitiv și partajează-le doar cu oamenii pe care îi alegi.",
+  "meta.features.title": "Funcții: criptează fișiere, dosare și text fără cont | Doughnut Forge"
 }

@@ -25,12 +25,12 @@
   "technical.limits.sender.label": "Bevis for, hvem der har sendt et element.",
   "technical.limits.sender.text": "Doughnut Forge beviser endnu ikke, hvem der har sendt et element.",
   "technical.limits.visible.label": "Størrelse, antal modtagere og filnavn.",
-  "meta.home.description": "Doughnut Forge: offline filkryptering til iPhone, iPad, Mac og pc. Krypter filer og tekst til de personer, du vælger. Ingen konto, ingen servere, intet abonnement.",
-  "home.lead": "Doughnut Forge låser dine filer og tekst på din iPhone, iPad eller computer og lader dig dele dem med dem, du stoler på.",
-  "home.what.text": "Doughnut Forge er en app til offline filkryptering til Mac, iPhone, iPad og Windows. Den låser dine filer og tekst på din egen enhed, og du deler dem kun med dem, du vælger.",
-  "meta.features.description": "Krypter filer og tekst på din egen iPhone, iPad eller computer, og del dem med dem, du stoler på, med kryptering designet til at modstå fremtidige kvantecomputere. Ingen konto og ingen servere.",
-  "features.lead": "Doughnut Forge låser dine filer og tekst på din iPhone, iPad eller computer og lader dig dele dem med dem, du stoler på. Uanset hvordan du sender dem, er det kun dem, der kan åbne dem.",
-  "blog.cta.text": "Encrypt files on your own iPhone, iPad or computer and share them with the people you trust.",
+  "meta.home.description": "Doughnut Forge: offline filkryptering til iPhone, iPad, Android, Mac og pc. Krypter filer og tekst til de personer, du vælger. Ingen konto, ingen servere, intet abonnement.",
+  "home.lead": "Doughnut Forge låser dine filer og tekst på din iPhone, iPad, Android eller computer og lader dig dele dem med dem, du stoler på.",
+  "home.what.text": "Doughnut Forge er en app til offline filkryptering til iPhone, iPad, Android, Mac og Windows. Den låser dine filer og tekst på din egen enhed, og du deler dem kun med dem, du vælger.",
+  "meta.features.description": "Krypter filer og tekst på din egen iPhone, iPad, Android eller computer, og del dem med dem, du stoler på, med kryptering designet til at modstå fremtidige kvantecomputere. Ingen konto og ingen servere.",
+  "features.lead": "Doughnut Forge låser dine filer og tekst på din iPhone, iPad, Android eller computer og lader dig dele dem med dem, du stoler på. Uanset hvordan du sender dem, er det kun dem, der kan åbne dem.",
+  "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "Engangskøb, aldrig et abonnement.",
   "home.pricing.text": "Køb Doughnut Forge én gang for hver platform, du bruger, i platformens egen butik. Butikken viser prisen der, hvor du bor.",
   "meta.pricing.title": "Priser: engangskøb, aldrig et abonnement | Doughnut Forge",
@@ -66,5 +66,7 @@
   "meta.privacy.description": "Sådan håndterer Doughnut Forge dine data. Appen holder dine filer og nøgler på din enhed og indsamler intet. Dette websted gemmer kun anonyme daglige totaler for sidevisninger.",
   "security.keys.title": "Dine nøgler bliver hos dig",
   "security.keys.text": "Din adgangskode og dine nøgler bliver på din enhed. De gemmes aldrig på en server og sendes aldrig over netværket.",
-  "faq.code.a": "Med denne opdatering har alles kontaktkort nye nøgler, så alles kontaktkode er ændret én gang. Den har stadig 16 tegn i fire grupper. Del dit kontaktkort igen med de personer, du skriver med, og sammenlign koderne igen, når en kontakt sender dig sit nye kort."
+  "faq.code.a": "Med denne opdatering har alles kontaktkort nye nøgler, så alles kontaktkode er ændret én gang. Den har stadig 16 tegn i fire grupper. Del dit kontaktkort igen med de personer, du skriver med, og sammenlign koderne igen, når en kontakt sender dig sit nye kort.",
+  "features.cta.text": "Krypter filer og tekst på din egen enhed, og del dem kun med dem, du vælger.",
+  "meta.features.title": "Funktioner: krypter filer, mapper og tekst uden konto | Doughnut Forge"
 }

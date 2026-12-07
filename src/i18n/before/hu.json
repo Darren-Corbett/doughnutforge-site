@@ -25,12 +25,12 @@
   "technical.limits.sender.label": "Annak igazolása, hogy ki küldött egy elemet.",
   "technical.limits.sender.text": "A Doughnut Forge még nem igazolja, hogy ki küldött egy elemet.",
   "technical.limits.visible.label": "Méret, a címzettek száma és a fájlnév.",
-  "meta.home.description": "Doughnut Forge: offline fájltitkosítás iPhone-ra, iPadre, Macre és PC-re. Titkosíts fájlokat és szöveget azoknak, akiket választasz. Fiók, szerver és előfizetés nélkül.",
-  "home.lead": "A Doughnut Forge lezárja a fájljaidat és szövegeidet az iPhone-odon, iPadeden vagy a számítógépeden, és lehetővé teszi, hogy megoszd őket azokkal, akikben megbízol.",
-  "home.what.text": "A Doughnut Forge offline fájltitkosító alkalmazás Macre, iPhone-ra, iPadre és Windowsra. Lezárja a fájljaidat és szövegeidet a saját eszközödön, és csak azokkal osztod meg őket, akiket te választasz.",
-  "meta.features.description": "Titkosíts fájlokat és szöveget a saját iPhone-odon, iPadeden vagy gépeden, és oszd meg őket azokkal, akikben megbízol, olyan titkosítással, amelyet úgy terveztek, hogy ellenálljon a jövőbeli kvantumszámítógépeknek. Fiók és szerverek nélkül.",
-  "features.lead": "A Doughnut Forge lezárja a fájljaidat és szövegeidet az iPhone-odon, iPadeden vagy a számítógépeden, és lehetővé teszi, hogy megoszd őket azokkal, akikben megbízol. Bárhogyan küldöd is el őket, csak ők nyithatják meg.",
-  "blog.cta.text": "Encrypt files on your own iPhone, iPad or computer and share them with the people you trust.",
+  "meta.home.description": "Doughnut Forge: offline fájltitkosítás iPhone-ra, iPadre, Androidra, Macre és PC-re. Titkosíts fájlokat és szöveget azoknak, akiket választasz. Fiók, szerver és előfizetés nélkül.",
+  "home.lead": "A Doughnut Forge lezárja a fájljaidat és szövegeidet az iPhone-odon, iPadeden, Androidodon vagy a számítógépeden, és lehetővé teszi, hogy megoszd őket azokkal, akikben megbízol.",
+  "home.what.text": "A Doughnut Forge offline fájltitkosító alkalmazás iPhone-ra, iPadre, Androidra, Macre és Windowsra. Lezárja a fájljaidat és szövegeidet a saját eszközödön, és csak azokkal osztod meg őket, akiket te választasz.",
+  "meta.features.description": "Titkosíts fájlokat és szöveget a saját iPhone-odon, iPadeden, Androidodon vagy gépeden, és oszd meg őket azokkal, akikben megbízol, olyan titkosítással, amelyet úgy terveztek, hogy ellenálljon a jövőbeli kvantumszámítógépeknek. Fiók és szerverek nélkül.",
+  "features.lead": "A Doughnut Forge lezárja a fájljaidat és szövegeidet az iPhone-odon, iPadeden, Androidodon vagy a számítógépeden, és lehetővé teszi, hogy megoszd őket azokkal, akikben megbízol. Bárhogyan küldöd is el őket, csak ők nyithatják meg.",
+  "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "Egyszeri vásárlás, soha nem előfizetés.",
   "home.pricing.text": "Vedd meg a Doughnut Forge alkalmazást egyszer minden platformra, amelyet használsz, az adott platform áruházából. Az áruház a lakóhelyednek megfelelő árat mutatja.",
   "meta.pricing.title": "Árak: egyszeri vásárlás, soha nem előfizetés | Doughnut Forge",
@@ -66,5 +66,7 @@
   "meta.privacy.description": "Hogyan kezeli a Doughnut Forge az adataidat: a fájljaid és a kulcsaid az eszközödön maradnak, és az alkalmazás semmit nem gyűjt. Ez a weboldal csak névtelen napi összesítéseket tárol az oldalmegtekintésekről.",
   "security.keys.title": "A kulcsaid nálad maradnak",
   "security.keys.text": "A jelszavad és a kulcsaid a te eszközödön maradnak. Soha nem kerülnek szerverre, és nem mennek át a hálózaton.",
-  "faq.code.a": "Ezzel a frissítéssel mindenki névjegykártyája új kulcsokat kapott, ezért mindenki névjegykódja egyszer megváltozott. Továbbra is 16 karakterből áll, négy csoportban. Oszd meg újra a névjegykártyádat azokkal, akikkel levelezel, és hasonlítsd össze újra a kódokat, amikor egy kapcsolatod elküldi az új kártyáját."
+  "faq.code.a": "Ezzel a frissítéssel mindenki névjegykártyája új kulcsokat kapott, ezért mindenki névjegykódja egyszer megváltozott. Továbbra is 16 karakterből áll, négy csoportban. Oszd meg újra a névjegykártyádat azokkal, akikkel levelezel, és hasonlítsd össze újra a kódokat, amikor egy kapcsolatod elküldi az új kártyáját.",
+  "features.cta.text": "Titkosíts fájlokat és szöveget a saját eszközödön, és csak azokkal oszd meg őket, akiket te választasz.",
+  "meta.features.title": "Funkciók: fájlok, mappák és szöveg titkosítása fiók nélkül | Doughnut Forge"
 }

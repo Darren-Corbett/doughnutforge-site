@@ -5,7 +5,7 @@
 export default {
   "meta.home.title": "Doughnut Forge: offline file encryption for iPhone, iPad, Android, Mac and Windows",
   "meta.home.description":
-    "Doughnut Forge: offline file encryption for iPhone, iPad, Android, Mac and PC. Encrypt files and text for the people you choose. No account, no servers, no subscription.",
+    "Doughnut Forge: offline file encryption for iPhone, iPad, Android, Mac and PC. Encrypt files and messages for the people you choose. No account, no servers, no subscription.",
 
   "nav.label": "Main",
   "nav.features": "Features",
@@ -26,10 +26,10 @@ export default {
   "home.freeLine": "On {free}, Doughnut Forge is free to download and use.",
   "home.summary": "Offline file encryption for iPhone, iPad, Android, Mac and Windows.",
   "home.tagline": "Only the people you choose can open them.",
-  "home.lead": "Doughnut Forge locks your files and text on your iPhone, iPad, Android or computer and lets you share them with the people you trust.",
+  "home.lead": "Doughnut Forge locks your files and messages on your iPhone, iPad, Android or computer and lets you share them with the people you trust.",
   "home.what.title": "What is Doughnut Forge?",
   "home.what.text":
-    "Doughnut Forge is an offline file encryption app for iPhone, iPad, Android, Mac and Windows. It locks your files and text on your own device, and you share them only with the people you choose.",
+    "Doughnut Forge is an offline file encryption app for iPhone, iPad, Android, Mac and Windows. It locks your files and messages on your own device, and only the people you choose can open them, however you send them.",
   "home.cta.primary": "Get Doughnut Forge",
   "home.cta.secondary": "See what it does",
 
@@ -88,13 +88,13 @@ export default {
   "go.offline": "Works without the internet.",
 
   // Features page
-  "meta.features.title": "Features: encrypt files, folders and text without an account | Doughnut Forge",
+  "meta.features.title": "Features: encrypt files, folders and messages without an account | Doughnut Forge",
   "meta.features.description":
-    "Encrypt files and text on your own iPhone, iPad, Android or computer, and share them with people you trust, with encryption designed to resist future quantum computers. No account and no servers.",
+    "Encrypt files and messages on your own iPhone, iPad, Android or computer, and share them with people you trust, with encryption designed to resist future quantum computers. No account and no servers.",
   "features.title": "Everything Doughnut Forge does",
   "features.folders": "On iPhone, iPad and Android you encrypt and open files, photos and videos. Folders are encrypted and opened on Mac and Windows.",
   "features.lead":
-    "Doughnut Forge locks your files and text on your iPhone, iPad, Android or computer and lets you share them with the people you trust. However you send them, only they can open them.",
+    "Doughnut Forge locks your files and messages on your iPhone, iPad, Android or computer and lets you share them with the people you trust. However you send them, only they can open them.",
   "features.identity.more":
     "Your identity is stored only on this device and protected by your password. Keep your 24 recovery words safe: they are the only way to restore your identity or reset a forgotten password.",
   "features.private.title": "Private from the start",
@@ -118,7 +118,7 @@ export default {
     "Doughnut Forge 2 on iPhone: choosing who can open a file, with you and three contacts picked",
   "features.ios.altIpad": "Doughnut Forge 2 on iPad: the Files screen with Encrypt file and Decrypt file",
   "features.cta.title": "Ready to keep your files private?",
-  "features.cta.text": "Encrypt files and text on your own device, and share them only with the people you choose.",
+  "features.cta.text": "Encrypt files and messages on your own device, and share them only with the people you choose.",
 
   // Pricing page
   "meta.pricing.title": "Pricing: no subscription | Doughnut Forge",
@@ -573,7 +573,7 @@ export default {
   "blog.draft": "Draft",
   "blog.feed": "RSS feed",
   "blog.cta.title": "Try Doughnut Forge",
-  "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
+  "blog.cta.text": "Encrypt files and messages on your own iPhone, iPad, Android or computer and share them with the people you trust.",
 
   // One answered question or known issue: English only, like the blog
   "issue.question": "Question",

@@ -25,12 +25,12 @@
   "technical.limits.sender.label": "Bukti siapa yang menghantar sesuatu item.",
   "technical.limits.sender.text": "Doughnut Forge belum lagi membuktikan siapa yang menghantar sesuatu item.",
   "technical.limits.visible.label": "Saiz, bilangan penerima dan nama fail.",
-  "meta.home.description": "Doughnut Forge: penyulitan fail luar talian untuk iPhone, iPad, Mac dan PC. Sulitkan fail dan teks untuk orang yang anda pilih. Tiada akaun, pelayan atau langganan.",
-  "home.lead": "Doughnut Forge mengunci fail dan teks pada iPhone, iPad atau komputer anda dan membolehkan anda berkongsinya dengan orang yang anda percayai.",
-  "home.what.text": "Doughnut Forge ialah aplikasi penyulitan fail luar talian untuk Mac, iPhone, iPad dan Windows. Ia mengunci fail dan teks pada peranti anda sendiri, dan anda hanya berkongsinya dengan orang yang anda pilih.",
-  "meta.features.description": "Sulitkan fail dan teks pada iPhone, iPad atau komputer anda sendiri, dan kongsi dengan orang yang dipercayai, dengan penyulitan yang direka untuk menahan komputer kuantum masa depan. Tiada akaun, tiada pelayan.",
-  "features.lead": "Doughnut Forge mengunci fail dan teks pada iPhone, iPad atau komputer anda dan membolehkan anda berkongsinya dengan orang yang anda percayai. Walau bagaimana anda menghantarnya, hanya mereka yang boleh membukanya.",
-  "blog.cta.text": "Encrypt files on your own iPhone, iPad or computer and share them with the people you trust.",
+  "meta.home.description": "Doughnut Forge: penyulitan fail luar talian untuk iPhone, iPad, Android, Mac dan PC. Sulitkan fail dan teks untuk orang yang anda pilih. Tiada akaun, pelayan atau langganan.",
+  "home.lead": "Doughnut Forge mengunci fail dan teks pada iPhone, iPad, Android atau komputer anda dan membolehkan anda berkongsinya dengan orang yang anda percayai.",
+  "home.what.text": "Doughnut Forge ialah aplikasi penyulitan fail luar talian untuk iPhone, iPad, Android, Mac dan Windows. Ia mengunci fail dan teks pada peranti anda sendiri, dan anda hanya berkongsinya dengan orang yang anda pilih.",
+  "meta.features.description": "Sulitkan fail dan teks pada iPhone, iPad, Android atau komputer anda sendiri, dan kongsi dengan orang yang dipercayai, dengan penyulitan yang direka untuk menahan komputer kuantum masa depan. Tiada akaun, tiada pelayan.",
+  "features.lead": "Doughnut Forge mengunci fail dan teks pada iPhone, iPad, Android atau komputer anda dan membolehkan anda berkongsinya dengan orang yang anda percayai. Walau bagaimana anda menghantarnya, hanya mereka yang boleh membukanya.",
+  "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "Pembelian sekali sahaja, bukan langganan.",
   "home.pricing.text": "Beli Doughnut Forge sekali bagi setiap platform yang anda gunakan, daripada kedai platform itu. Kedai akan menunjukkan harga bagi tempat anda tinggal.",
   "meta.pricing.title": "Harga: beli sekali, bukan langganan | Doughnut Forge",
@@ -66,5 +66,7 @@
   "meta.privacy.description": "Cara Doughnut Forge mengendalikan data anda. Aplikasi menyimpan fail dan kunci anda pada peranti anda dan tidak mengumpul apa-apa. Laman web ini hanya menyimpan jumlah harian paparan halaman tanpa nama.",
   "security.keys.title": "Kunci kekal bersama anda",
   "security.keys.text": "Kata laluan dan kunci anda kekal pada peranti anda. Ia tidak pernah disimpan pada pelayan atau dihantar melalui rangkaian.",
-  "faq.code.a": "Dengan kemas kini ini, kad kenalan setiap orang membawa kunci baharu, jadi kod kenalan setiap orang berubah sekali. Kod ini masih mempunyai 16 aksara dalam empat kumpulan. Kongsi semula kad kenalan anda dengan orang yang anda berhubung, dan bandingkan kod sekali lagi apabila kenalan menghantar kad baharu mereka kepada anda."
+  "faq.code.a": "Dengan kemas kini ini, kad kenalan setiap orang membawa kunci baharu, jadi kod kenalan setiap orang berubah sekali. Kod ini masih mempunyai 16 aksara dalam empat kumpulan. Kongsi semula kad kenalan anda dengan orang yang anda berhubung, dan bandingkan kod sekali lagi apabila kenalan menghantar kad baharu mereka kepada anda.",
+  "features.cta.text": "Sulitkan fail dan teks pada peranti anda sendiri, dan kongsi hanya dengan orang yang anda pilih.",
+  "meta.features.title": "Ciri: sulitkan fail, folder dan teks tanpa akaun | Doughnut Forge"
 }

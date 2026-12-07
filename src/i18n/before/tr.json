@@ -25,12 +25,12 @@
   "technical.limits.sender.label": "Bir öğeyi kimin gönderdiğinin kanıtı.",
   "technical.limits.sender.text": "Doughnut Forge, bir öğeyi kimin gönderdiğini henüz kanıtlamıyor.",
   "technical.limits.visible.label": "Boyut, alıcı sayısı ve dosya adı.",
-  "meta.home.description": "Doughnut Forge: iPhone, iPad, Mac ve PC için çevrimdışı dosya şifreleme. Dosya ve metinleri seçtiğiniz kişiler için şifreleyin. Hesap, sunucu ve abonelik yok.",
-  "home.lead": "Doughnut Forge, iPhone, iPad veya bilgisayarınızdaki dosyaları ve metinleri kilitler ve bunları güvendiğiniz kişilerle paylaşmanızı sağlar.",
-  "home.what.text": "Doughnut Forge; Mac, iPhone, iPad ve Windows için çevrimdışı bir dosya şifreleme uygulamasıdır. Dosyalarınızı ve metinlerinizi kendi cihazınızda kilitler ve bunları yalnızca seçtiğiniz kişilerle paylaşırsınız.",
-  "meta.features.description": "Kendi iPhone, iPad veya bilgisayarınızda dosya ve metinleri şifreleyin ve gelecekteki kuantum bilgisayarlara dayanacak şekilde tasarlanmış şifrelemeyle güvendiğiniz kişilerle paylaşın. Hesap yok, sunucu yok.",
-  "features.lead": "Doughnut Forge, iPhone, iPad veya bilgisayarınızdaki dosyaları ve metinleri kilitler ve bunları güvendiğiniz kişilerle paylaşmanızı sağlar. Nasıl gönderirseniz gönderin, onları yalnızca o kişiler açabilir.",
-  "blog.cta.text": "Encrypt files on your own iPhone, iPad or computer and share them with the people you trust.",
+  "meta.home.description": "Doughnut Forge: iPhone, iPad, Android, Mac ve PC için çevrimdışı dosya şifreleme. Dosya ve metinleri seçtiğiniz kişiler için şifreleyin. Hesap, sunucu ve abonelik yok.",
+  "home.lead": "Doughnut Forge, iPhone, iPad, Android veya bilgisayarınızdaki dosyaları ve metinleri kilitler ve bunları güvendiğiniz kişilerle paylaşmanızı sağlar.",
+  "home.what.text": "Doughnut Forge; iPhone, iPad, Android, Mac ve Windows için çevrimdışı bir dosya şifreleme uygulamasıdır. Dosyalarınızı ve metinlerinizi kendi cihazınızda kilitler ve bunları yalnızca seçtiğiniz kişilerle paylaşırsınız.",
+  "meta.features.description": "Kendi iPhone, iPad, Android veya bilgisayarınızda dosya ve metinleri şifreleyin ve gelecekteki kuantum bilgisayarlara dayanacak şekilde tasarlanmış şifrelemeyle güvendiğiniz kişilerle paylaşın. Hesap yok, sunucu yok.",
+  "features.lead": "Doughnut Forge, iPhone, iPad, Android veya bilgisayarınızdaki dosyaları ve metinleri kilitler ve bunları güvendiğiniz kişilerle paylaşmanızı sağlar. Nasıl gönderirseniz gönderin, onları yalnızca o kişiler açabilir.",
+  "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "Tek seferlik satın alma. Asla abonelik yok.",
   "home.pricing.text": "Doughnut Forge'u kullandığınız her platform için o platformun mağazasından bir kez satın alın. Mağaza, bulunduğunuz yerdeki fiyatı gösterir.",
   "meta.pricing.title": "Fiyatlar: tek seferlik satın alma, abonelik yok | Doughnut Forge",
@@ -66,5 +66,7 @@
   "meta.privacy.description": "Doughnut Forge verilerinizi nasıl ele alır: uygulama dosyalarınızı ve anahtarlarınızı cihazınızda tutar ve hiçbir şey toplamaz. Bu web sitesi yalnızca anonim günlük sayfa görüntüleme toplamlarını saklar.",
   "security.keys.title": "Anahtarlarınız sizde kalır",
   "security.keys.text": "Parolanız ve anahtarlarınız cihazınızda kalır. Asla bir sunucuda saklanmaz veya ağ üzerinden gönderilmez.",
-  "faq.code.a": "Bu güncellemeyle herkesin kişi kartı yeni anahtarlar taşıyor, bu yüzden herkesin kişi kodu bir kez değişti. Kod hâlâ dört gruptan oluşan 16 karakterdir. Kişi kartınızı yazıştığınız kişilerle yeniden paylaşın ve bir kişi size yeni kartını gönderdiğinde kodları yeniden karşılaştırın."
+  "faq.code.a": "Bu güncellemeyle herkesin kişi kartı yeni anahtarlar taşıyor, bu yüzden herkesin kişi kodu bir kez değişti. Kod hâlâ dört gruptan oluşan 16 karakterdir. Kişi kartınızı yazıştığınız kişilerle yeniden paylaşın ve bir kişi size yeni kartını gönderdiğinde kodları yeniden karşılaştırın.",
+  "features.cta.text": "Dosyaları ve metinleri kendi cihazınızda şifreleyin ve yalnızca seçtiğiniz kişilerle paylaşın.",
+  "meta.features.title": "Özellikler: hesap olmadan dosya, klasör ve metin şifreleme | Doughnut Forge"
 }

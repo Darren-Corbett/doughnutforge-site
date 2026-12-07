@@ -25,12 +25,12 @@
   "technical.limits.sender.label": "Proof of who sent an item.",
   "technical.limits.sender.text": "Doughnut Forge does not yet prove who sent an item.",
   "technical.limits.visible.label": "Size, number of recipients and file name.",
-  "meta.home.description": "Doughnut Forge: offline file encryption for iPhone, iPad, Mac and PC. Encrypt files and text for the people you choose. No account, no servers, no subscription.",
-  "home.lead": "Doughnut Forge locks your files and text on your iPhone, iPad or computer and lets you share them with the people you trust.",
-  "home.what.text": "Doughnut Forge is an offline file encryption app for Mac, iPhone, iPad and Windows. It locks your files and text on your own device, and you share them only with the people you choose.",
-  "meta.features.description": "Encrypt files and text on your own iPhone, iPad or computer, and share them with people you trust, with encryption designed to resist future quantum computers. No account and no servers.",
-  "features.lead": "Doughnut Forge locks your files and text on your iPhone, iPad or computer and lets you share them with the people you trust. However you send them, only they can open them.",
-  "blog.cta.text": "Encrypt files on your own iPhone, iPad or computer and share them with the people you trust.",
+  "meta.home.description": "Doughnut Forge: offline file encryption for iPhone, iPad, Android, Mac and PC. Encrypt files and text for the people you choose. No account, no servers, no subscription.",
+  "home.lead": "Doughnut Forge locks your files and text on your iPhone, iPad, Android or computer and lets you share them with the people you trust.",
+  "home.what.text": "Doughnut Forge is an offline file encryption app for iPhone, iPad, Android, Mac and Windows. It locks your files and text on your own device, and you share them only with the people you choose.",
+  "meta.features.description": "Encrypt files and text on your own iPhone, iPad, Android or computer, and share them with people you trust, with encryption designed to resist future quantum computers. No account and no servers.",
+  "features.lead": "Doughnut Forge locks your files and text on your iPhone, iPad, Android or computer and lets you share them with the people you trust. However you send them, only they can open them.",
+  "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "One-time purchase, never a subscription.",
   "home.pricing.text": "Buy Doughnut Forge once for each platform you use, from that platform's store. The store shows the price where you live.",
   "meta.pricing.title": "Pricing: a one-time purchase, never a subscription | Doughnut Forge",
@@ -66,5 +66,7 @@
   "meta.privacy.description": "How Doughnut Forge handles your data. The app keeps your files and keys on your device and collects nothing. This website keeps only anonymous daily page counts.",
   "security.keys.title": "Your keys stay with you",
   "security.keys.text": "Your password and keys stay on your device. They are never stored on a server or sent across the network.",
-  "faq.code.a": "With this update, everyone's contact card carries new keys, so everyone's contact code changed once. It still has 16 characters in four groups. Share your contact card again with the people you write to, and compare codes again when a contact sends you their new card."
+  "faq.code.a": "With this update, everyone's contact card carries new keys, so everyone's contact code changed once. It still has 16 characters in four groups. Share your contact card again with the people you write to, and compare codes again when a contact sends you their new card.",
+  "features.cta.text": "Encrypt files and text on your own device, and share them only with the people you choose.",
+  "meta.features.title": "Features: encrypt files, folders and text without an account | Doughnut Forge"
 }

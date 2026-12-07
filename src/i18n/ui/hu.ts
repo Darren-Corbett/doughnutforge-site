@@ -5,7 +5,7 @@ import type { Translation } from "../index";
 
 export default {
   "meta.home.title": "Doughnut Forge: offline fájltitkosítás iPhone-ra, iPadre, Androidra, Macre és Windowsra",
-  "meta.home.description": "Doughnut Forge: offline fájltitkosítás iPhone-ra, iPadre, Androidra, Macre és PC-re. Titkosíts fájlokat és szöveget azoknak, akiket választasz. Fiók, szerver és előfizetés nélkül.",
+  "meta.home.description": "Doughnut Forge: offline fájltitkosítás iPhone-ra, iPadre, Androidra, Macre és PC-re. Titkosíts fájlokat és üzeneteket azoknak, akiket választasz. Fiók, szerver és előfizetés nélkül.",
   "nav.label": "Főmenü",
   "nav.features": "Funkciók",
   "nav.pricing": "Árak",
@@ -21,10 +21,10 @@ export default {
   "home.freeLine": "{free} eszközökön a Doughnut Forge ingyenesen letölthető és használható.",
   "home.summary": "Offline fájltitkosítás iPhone-ra, iPadre, Androidra, Macre és Windowsra.",
   "home.tagline": "Csak azok nyithatják meg őket, akiket te választasz.",
-  "home.lead": "A Doughnut Forge lezárja a fájljaidat és szövegeidet az iPhone-odon, iPadeden, Androidodon vagy a számítógépeden, és lehetővé teszi, hogy megoszd őket azokkal, akikben megbízol.",
+  "home.lead": "A Doughnut Forge lezárja a fájljaidat és üzeneteidet az iPhone-odon, iPadeden, Androidodon vagy a számítógépeden, és lehetővé teszi, hogy megoszd őket azokkal, akikben megbízol.",
   "home.what.title": "Mi az a Doughnut Forge?",
   "home.what.text":
-    "A Doughnut Forge offline fájltitkosító alkalmazás iPhone-ra, iPadre, Androidra, Macre és Windowsra. Lezárja a fájljaidat és szövegeidet a saját eszközödön, és csak azokkal osztod meg őket, akiket te választasz.",
+    "A Doughnut Forge offline fájltitkosító alkalmazás iPhone-ra, iPadre, Androidra, Macre és Windowsra. Lezárja a fájljaidat és üzeneteidet a saját eszközödön, és csak azok nyithatják meg őket, akiket te választasz, bárhogyan is küldöd el őket.",
   "home.cta.primary": "Doughnut Forge letöltése",
   "home.cta.secondary": "Nézd meg, mit tud",
   "home.specimen.stranger": "Amit bárki más lát",
@@ -65,11 +65,11 @@ export default {
   "go.tap": "Koppints lent a megnyitáshoz: {store}.",
   "go.tap.googlePlay": "Koppints lent a Google Play megnyitásához.",
   "go.offline": "Internet nélkül is működik.",
-  "meta.features.title": "Funkciók: fájlok, mappák és szöveg titkosítása fiók nélkül | Doughnut Forge",
-  "meta.features.description": "Titkosíts fájlokat és szöveget a saját iPhone-odon, iPadeden, Androidodon vagy gépeden, és oszd meg őket azokkal, akikben megbízol, olyan titkosítással, amelyet úgy terveztek, hogy ellenálljon a jövőbeli kvantumszámítógépeknek. Fiók és szerverek nélkül.",
+  "meta.features.title": "Funkciók: fájlok, mappák és üzenetek titkosítása fiók nélkül | Doughnut Forge",
+  "meta.features.description": "Titkosíts fájlokat és üzeneteket a saját iPhone-odon, iPadeden, Androidodon vagy gépeden, és oszd meg őket azokkal, akikben megbízol, olyan titkosítással, amelyet úgy terveztek, hogy ellenálljon a jövőbeli kvantumszámítógépeknek. Fiók és szerverek nélkül.",
   "features.title": "Minden, amit a Doughnut Forge tud",
   "features.folders": "iPhone, iPad és Android eszközökön fájlokat, fotókat és videókat titkosítasz és nyitsz meg. A mappák titkosítása és megnyitása Macen és Windowson történik.",
-  "features.lead": "A Doughnut Forge lezárja a fájljaidat és szövegeidet az iPhone-odon, iPadeden, Androidodon vagy a számítógépeden, és lehetővé teszi, hogy megoszd őket azokkal, akikben megbízol. Bárhogyan küldöd is el őket, csak ők nyithatják meg.",
+  "features.lead": "A Doughnut Forge lezárja a fájljaidat és üzeneteidet az iPhone-odon, iPadeden, Androidodon vagy a számítógépeden, és lehetővé teszi, hogy megoszd őket azokkal, akikben megbízol. Bárhogyan küldöd is el őket, csak ők nyithatják meg.",
   "features.identity.more":
     "Az identitásod csak ezen az eszközön van tárolva, és a jelszavad védi. Tartsd biztonságban a 24 helyreállítási szavadat: csak ezekkel állíthatod helyre az identitásodat, vagy állíthatsz be új jelszót, ha elfelejtetted a régit.",
   "features.private.title": "Privát a kezdetektől",
@@ -91,7 +91,7 @@ export default {
   "features.ios.altIpad":
     "A Doughnut Forge 2 iPaden: a Fájlok képernyő a Fájl titkosítása és a Fájl visszafejtése lehetőséggel",
   "features.cta.title": "Szeretnéd, hogy a fájljaid privátok maradjanak?",
-  "features.cta.text": "Titkosíts fájlokat és szöveget a saját eszközödön, és csak azokkal oszd meg őket, akiket te választasz.",
+  "features.cta.text": "Titkosíts fájlokat és üzeneteket a saját eszközödön, és csak azokkal oszd meg őket, akiket te választasz.",
   "meta.pricing.title": "Árak: nincs előfizetés | Doughnut Forge",
   "meta.pricing.description": "{free} eszközökön a Doughnut Forge ingyenesen letölthető és használható, beleértve a szövegtitkosítást és minden neked küldött tartalom megnyitását. A fájlok, fotók és videók titkosítása egyszeri vásárlás. {paid} rendszeren a Doughnut Forge fizetős alkalmazás, amelyet egyszer veszel meg a saját áruházában.",
   "pricing.where.title": "Hol vásárolhatod meg",

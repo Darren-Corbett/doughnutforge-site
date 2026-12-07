@@ -25,12 +25,12 @@
   "technical.limits.sender.label": "La prova di chi ha inviato un elemento.",
   "technical.limits.sender.text": "Doughnut Forge non dimostra ancora chi ha inviato un elemento.",
   "technical.limits.visible.label": "Dimensione, numero di destinatari e nome del file.",
-  "meta.home.description": "Doughnut Forge: crittografia offline dei file per iPhone, iPad, Mac e PC. Crittografa file e testo per le persone che scegli. Niente account, server o abbonamento.",
-  "home.lead": "Doughnut Forge blocca file e testo sul tuo iPhone, iPad o computer e ti permette di condividerli con le persone di cui ti fidi.",
-  "home.what.text": "Doughnut Forge è un'app di crittografia offline dei file per Mac, iPhone, iPad e Windows. Blocca i tuoi file e il tuo testo sul tuo dispositivo, e li condividi solo con le persone che scegli.",
-  "meta.features.description": "Crittografa file e testo sul tuo iPhone, iPad o computer, e condividili con le persone di cui ti fidi, con una crittografia progettata per resistere ai futuri computer quantistici. Niente account e niente server.",
-  "features.lead": "Doughnut Forge blocca file e testo sul tuo iPhone, iPad o computer e ti permette di condividerli con le persone di cui ti fidi. Comunque tu li invii, solo loro possono aprirli.",
-  "blog.cta.text": "Encrypt files on your own iPhone, iPad or computer and share them with the people you trust.",
+  "meta.home.description": "Doughnut Forge: crittografia offline dei file per iPhone, iPad, Android, Mac e PC. Crittografa file e testo per le persone che scegli. Niente account, server o abbonamento.",
+  "home.lead": "Doughnut Forge blocca file e testo sul tuo iPhone, iPad, Android o computer e ti permette di condividerli con le persone di cui ti fidi.",
+  "home.what.text": "Doughnut Forge è un'app di crittografia offline dei file per iPhone, iPad, Android, Mac e Windows. Blocca i tuoi file e il tuo testo sul tuo dispositivo, e li condividi solo con le persone che scegli.",
+  "meta.features.description": "Crittografa file e testo sul tuo iPhone, iPad, Android o computer, e condividili con le persone di cui ti fidi, con una crittografia progettata per resistere ai futuri computer quantistici. Niente account e niente server.",
+  "features.lead": "Doughnut Forge blocca file e testo sul tuo iPhone, iPad, Android o computer e ti permette di condividerli con le persone di cui ti fidi. Comunque tu li invii, solo loro possono aprirli.",
+  "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "Acquisto una tantum, mai un abbonamento.",
   "home.pricing.text": "Acquista Doughnut Forge una volta per ogni piattaforma che usi, dallo store di quella piattaforma. Lo store mostra il prezzo per il paese in cui vivi.",
   "meta.pricing.title": "Prezzi: acquisto una tantum, mai un abbonamento | Doughnut Forge",
@@ -66,5 +66,7 @@
   "meta.privacy.description": "Come Doughnut Forge tratta i tuoi dati. L'app tiene i tuoi file e le tue chiavi sul tuo dispositivo e non raccoglie nulla. Questo sito conserva solo totali giornalieri anonimi delle visualizzazioni di pagina.",
   "security.keys.title": "Le tue chiavi restano con te",
   "security.keys.text": "La tua password e le tue chiavi restano sul tuo dispositivo. Non vengono mai archiviate su un server o inviate attraverso la rete.",
-  "faq.code.a": "Con questo aggiornamento, la scheda contatto di ognuno contiene nuove chiavi, quindi il codice contatto di ognuno è cambiato una volta. Ha ancora 16 caratteri in quattro gruppi. Condividi di nuovo la tua scheda contatto con le persone con cui scrivi e confronta di nuovo i codici quando un contatto ti invia la sua nuova scheda."
+  "faq.code.a": "Con questo aggiornamento, la scheda contatto di ognuno contiene nuove chiavi, quindi il codice contatto di ognuno è cambiato una volta. Ha ancora 16 caratteri in quattro gruppi. Condividi di nuovo la tua scheda contatto con le persone con cui scrivi e confronta di nuovo i codici quando un contatto ti invia la sua nuova scheda.",
+  "features.cta.text": "Crittografa file e testo sul tuo dispositivo e condividili solo con le persone che scegli.",
+  "meta.features.title": "Funzioni: crittografa file, cartelle e testo senza account | Doughnut Forge"
 }

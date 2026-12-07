@@ -21,12 +21,12 @@ export const gated: Partial<Record<UiKey, Stage>> = {
   "technical.unlock.android.label": "android",
   "technical.unlock.android.text": "android",
   // Android encrypts text and shares it too (owner, 19 November 2026)
-  "meta.home.description": "android",
-  "home.lead": "android",
-  "home.what.text": "android",
-  "meta.features.description": "android",
-  "features.lead": "android",
-  "blog.cta.text": "android",
+  "meta.home.description": "v31",
+  "home.lead": "v31",
+  "home.what.text": "v31",
+  "meta.features.description": "v31",
+  "features.lead": "v31",
+  "blog.cta.text": "v31",
   // The Support answer for an old Android System WebView (owner, 24 November 2026)
   "faq.webview.q": "android",
   "faq.webview.a": "android",
@@ -65,7 +65,7 @@ export const gated: Partial<Record<UiKey, Stage>> = {
   "roadmap.small.text": "first3",
   "home.phones.title": "first3",
   "home.phones.text": "first3",
-  "features.cta.text": "first3",
+  "features.cta.text": "v31",
 
   // Every store with 3.0: the new format's copy and the white paper
   "technical.visible.size.text": "all3",
@@ -135,4 +135,7 @@ export const gated: Partial<Record<UiKey, Stage>> = {
   "meta.privacy.description": "v31",
   "security.keys.title": "v31",
   "security.keys.text": "v31",
+
+  // 3.1: files and messages (Darren, 3 December 2026)
+  "meta.features.title": "v31",
 };

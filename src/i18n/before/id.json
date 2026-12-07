@@ -25,12 +25,12 @@
   "technical.limits.sender.label": "Bukti siapa yang mengirim item.",
   "technical.limits.sender.text": "Doughnut Forge belum membuktikan siapa yang mengirim item.",
   "technical.limits.visible.label": "Ukuran, jumlah penerima, dan nama file.",
-  "meta.home.description": "Doughnut Forge: enkripsi file offline untuk iPhone, iPad, Mac, dan PC. Enkripsi file dan teks untuk orang yang Anda pilih. Tanpa akun, tanpa server, tanpa langganan.",
-  "home.lead": "Doughnut Forge mengunci file dan teks di iPhone, iPad, atau komputer Anda dan memungkinkan Anda membagikannya kepada orang yang Anda percaya.",
-  "home.what.text": "Doughnut Forge adalah aplikasi enkripsi file offline untuk Mac, iPhone, iPad, dan Windows. Aplikasi ini mengunci file dan teks di perangkat Anda sendiri, dan Anda hanya membagikannya kepada orang yang Anda pilih.",
-  "meta.features.description": "Enkripsi file dan teks di iPhone, iPad, atau komputer Anda, lalu bagikan kepada orang tepercaya, dengan enkripsi yang dirancang untuk tahan terhadap komputer kuantum di masa depan. Tanpa akun, tanpa server.",
-  "features.lead": "Doughnut Forge mengunci file dan teks di iPhone, iPad, atau komputer Anda dan memungkinkan Anda membagikannya kepada orang yang Anda percaya. Apa pun cara Anda mengirimnya, hanya mereka yang dapat membukanya.",
-  "blog.cta.text": "Encrypt files on your own iPhone, iPad or computer and share them with the people you trust.",
+  "meta.home.description": "Doughnut Forge: enkripsi file offline untuk iPhone, iPad, Android, Mac, dan PC. Enkripsi file dan teks untuk orang yang Anda pilih. Tanpa akun, tanpa server, tanpa langganan.",
+  "home.lead": "Doughnut Forge mengunci file dan teks di iPhone, iPad, Android, atau komputer Anda dan memungkinkan Anda membagikannya kepada orang yang Anda percaya.",
+  "home.what.text": "Doughnut Forge adalah aplikasi enkripsi file offline untuk iPhone, iPad, Android, Mac, dan Windows. Aplikasi ini mengunci file dan teks di perangkat Anda sendiri, dan Anda hanya membagikannya kepada orang yang Anda pilih.",
+  "meta.features.description": "Enkripsi file dan teks di iPhone, iPad, Android, atau komputer Anda, lalu bagikan kepada orang tepercaya, dengan enkripsi yang dirancang untuk tahan terhadap komputer kuantum di masa depan. Tanpa akun, tanpa server.",
+  "features.lead": "Doughnut Forge mengunci file dan teks di iPhone, iPad, Android, atau komputer Anda dan memungkinkan Anda membagikannya kepada orang yang Anda percaya. Apa pun cara Anda mengirimnya, hanya mereka yang dapat membukanya.",
+  "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "Sekali beli, bukan langganan.",
   "home.pricing.text": "Beli Doughnut Forge sekali untuk setiap platform yang Anda gunakan, dari toko platform tersebut. Toko menampilkan harga yang berlaku di tempat Anda tinggal.",
   "meta.pricing.title": "Harga: sekali beli, bukan langganan | Doughnut Forge",
@@ -66,5 +66,7 @@
   "meta.privacy.description": "Cara Doughnut Forge menangani data Anda. Aplikasi menyimpan file dan kunci Anda di perangkat Anda dan tidak mengumpulkan apa pun. Situs web ini hanya menyimpan total harian anonim dari tampilan halaman.",
   "security.keys.title": "Kunci tetap di tangan Anda",
   "security.keys.text": "Kata sandi dan kunci Anda tetap berada di perangkat Anda. Keduanya tidak pernah disimpan di server atau dikirim melalui jaringan.",
-  "faq.code.a": "Dengan pembaruan ini, kartu kontak setiap orang membawa kunci baru, sehingga kode kontak setiap orang berubah satu kali. Kode ini tetap terdiri dari 16 karakter dalam empat kelompok. Bagikan lagi kartu kontak Anda kepada orang-orang yang berkirim pesan dengan Anda, dan bandingkan lagi kodenya saat kontak mengirimi Anda kartu barunya."
+  "faq.code.a": "Dengan pembaruan ini, kartu kontak setiap orang membawa kunci baru, sehingga kode kontak setiap orang berubah satu kali. Kode ini tetap terdiri dari 16 karakter dalam empat kelompok. Bagikan lagi kartu kontak Anda kepada orang-orang yang berkirim pesan dengan Anda, dan bandingkan lagi kodenya saat kontak mengirimi Anda kartu barunya.",
+  "features.cta.text": "Enkripsi file dan teks di perangkat Anda sendiri, dan bagikan hanya kepada orang yang Anda pilih.",
+  "meta.features.title": "Fitur: enkripsi file, folder, dan teks tanpa akun | Doughnut Forge"
 }

@@ -25,12 +25,12 @@
   "technical.limits.sender.label": "证明某项内容由谁发送。",
   "technical.limits.sender.text": "Doughnut Forge 目前尚不能证明某项内容由谁发送。",
   "technical.limits.visible.label": "大小、收件人数量和文件名。",
-  "meta.home.description": "Doughnut Forge：适用于 iPhone、iPad、Mac 和 PC 的离线文件加密。为您选择的人加密文件和文本。无需账户，没有服务器，无需订阅。",
-  "home.lead": "Doughnut Forge 在您的 iPhone、iPad 或电脑上锁定文件和文本，并让您与信任的人分享。",
-  "home.what.text": "Doughnut Forge 是一款适用于 Mac、iPhone、iPad 和 Windows 的离线文件加密应用。它在您自己的设备上锁定文件和文本，您只与自己选择的人分享。",
-  "meta.features.description": "在自己的 iPhone、iPad 或电脑上加密文件和文本，并与您信任的人分享，所用加密旨在抵御未来的量子计算机。无需账户，没有服务器。",
-  "features.lead": "Doughnut Forge 在您的 iPhone、iPad 或电脑上锁定文件和文本，并让您与信任的人分享。无论以何种方式发送，只有他们才能打开。",
-  "blog.cta.text": "Encrypt files on your own iPhone, iPad or computer and share them with the people you trust.",
+  "meta.home.description": "Doughnut Forge：适用于 iPhone、iPad、Android、Mac 和 PC 的离线文件加密。为您选择的人加密文件和文本。无需账户，没有服务器，无需订阅。",
+  "home.lead": "Doughnut Forge 在您的 iPhone、iPad、Android 或电脑上锁定文件和文本，并让您与信任的人分享。",
+  "home.what.text": "Doughnut Forge 是一款适用于 iPhone、iPad、Android、Mac 和 Windows 的离线文件加密应用。它在您自己的设备上锁定文件和文本，您只与自己选择的人分享。",
+  "meta.features.description": "在自己的 iPhone、iPad、Android 或电脑上加密文件和文本，并与您信任的人分享，所用加密旨在抵御未来的量子计算机。无需账户，没有服务器。",
+  "features.lead": "Doughnut Forge 在您的 iPhone、iPad、Android 或电脑上锁定文件和文本，并让您与信任的人分享。无论以何种方式发送，只有他们才能打开。",
+  "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "一次性购买，绝非订阅。",
   "home.pricing.text": "您使用的每个平台都需要在该平台的商店购买一次 Doughnut Forge。商店会显示您所在地区的价格。",
   "meta.pricing.title": "价格：一次性购买，绝非订阅 | Doughnut Forge",
@@ -66,5 +66,7 @@
   "meta.privacy.description": "Doughnut Forge 如何处理您的数据。应用将您的文件和密钥保存在您的设备上，不收集任何内容。本网站只保留匿名的每日页面浏览量总数。",
   "security.keys.title": "密钥始终在您手中",
   "security.keys.text": "您的密码和密钥保留在您的设备上，绝不会存储在服务器上或通过网络发送。",
-  "faq.code.a": "这次更新后，每个人的联系人卡片都带有新的密钥，因此每个人的联系人代码都变更了一次。代码仍为 16 个字符，分为四组。请重新向与您通信的人分享您的联系人卡片，并在联系人发来新卡片时再次比对代码。"
+  "faq.code.a": "这次更新后，每个人的联系人卡片都带有新的密钥，因此每个人的联系人代码都变更了一次。代码仍为 16 个字符，分为四组。请重新向与您通信的人分享您的联系人卡片，并在联系人发来新卡片时再次比对代码。",
+  "features.cta.text": "在您自己的设备上加密文件和文本，只与您选择的人分享。",
+  "meta.features.title": "功能：无需账户即可加密文件、文件夹和文本 | Doughnut Forge"
 }

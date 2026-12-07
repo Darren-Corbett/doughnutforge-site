@@ -25,12 +25,12 @@
   "technical.limits.sender.label": "アイテムを誰が送ったかの証明。",
   "technical.limits.sender.text": "Doughnut Forgeは、アイテムを誰が送ったかをまだ証明しません。",
   "technical.limits.visible.label": "サイズ、受信者の数、ファイル名。",
-  "meta.home.description": "Doughnut Forge：iPhone、iPad、Mac、PC向けオフラインファイル暗号化。ファイルとテキストを、あなたが選んだ相手に向けて暗号化できます。アカウントなし、サーバーなし、サブスクなし。",
-  "home.lead": "Doughnut Forgeは、iPhone、iPad、コンピュータ上のファイルとテキストをロックし、信頼できる相手と共有できるようにします。",
-  "home.what.text": "Doughnut Forgeは、Mac、iPhone、iPad、Windows向けのオフラインファイル暗号化アプリです。ファイルとテキストを自分のデバイス上でロックし、共有するのは自分が選んだ相手だけです。",
-  "meta.features.description": "自分のiPhone、iPad、コンピュータ上でファイルとテキストを暗号化し、信頼できる相手と共有できます。暗号化は将来の量子コンピュータに耐えるように設計されています。アカウントもサーバーも不要です。",
-  "features.lead": "Doughnut Forgeは、iPhone、iPad、コンピュータ上のファイルとテキストをロックし、信頼できる相手と共有できるようにします。どんな方法で送っても、開けるのはその相手だけです。",
-  "blog.cta.text": "Encrypt files on your own iPhone, iPad or computer and share them with the people you trust.",
+  "meta.home.description": "Doughnut Forge：iPhone、iPad、Android、Mac、PC向けオフラインファイル暗号化。ファイルとテキストを、あなたが選んだ相手に向けて暗号化できます。アカウントなし、サーバーなし、サブスクなし。",
+  "home.lead": "Doughnut Forgeは、iPhone、iPad、Android、コンピュータ上のファイルとテキストをロックし、信頼できる相手と共有できるようにします。",
+  "home.what.text": "Doughnut Forgeは、iPhone、iPad、Android、Mac、Windows向けのオフラインファイル暗号化アプリです。ファイルとテキストを自分のデバイス上でロックし、共有するのは自分が選んだ相手だけです。",
+  "meta.features.description": "自分のiPhone、iPad、Android、コンピュータ上でファイルとテキストを暗号化し、信頼できる相手と共有できます。暗号化は将来の量子コンピュータに耐えるように設計されています。アカウントもサーバーも不要です。",
+  "features.lead": "Doughnut Forgeは、iPhone、iPad、Android、コンピュータ上のファイルとテキストをロックし、信頼できる相手と共有できるようにします。どんな方法で送っても、開けるのはその相手だけです。",
+  "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "買い切り。サブスクリプションではありません。",
   "home.pricing.text": "Doughnut Forgeは、お使いのプラットフォームごとに、そのプラットフォームのストアで一度購入します。お住まいの地域での価格はストアに表示されます。",
   "meta.pricing.title": "価格：買い切り、サブスクリプションなし | Doughnut Forge",
@@ -66,5 +66,7 @@
   "meta.privacy.description": "Doughnut Forgeによるデータの取り扱い。アプリはファイルとキーをデバイス上に保ち、何も収集しません。このウェブサイトが保持するのは、匿名の日ごとのページビュー合計だけです。",
   "security.keys.title": "キーは手元に",
   "security.keys.text": "パスワードとキーはデバイス上にとどまります。サーバーに保存されたり、ネットワーク経由で送信されたりすることはありません。",
-  "faq.code.a": "今回のアップデートで、すべての人の連絡先カードに新しいキーが入ったため、すべての人の連絡先コードが一度だけ変わりました。コードは引き続き、4つのグループに分かれた16文字です。やり取りしている相手に連絡先カードをもう一度共有し、連絡先から新しいカードが届いたら、もう一度コードを照らし合わせてください。"
+  "faq.code.a": "今回のアップデートで、すべての人の連絡先カードに新しいキーが入ったため、すべての人の連絡先コードが一度だけ変わりました。コードは引き続き、4つのグループに分かれた16文字です。やり取りしている相手に連絡先カードをもう一度共有し、連絡先から新しいカードが届いたら、もう一度コードを照らし合わせてください。",
+  "features.cta.text": "自分のデバイス上でファイルとテキストを暗号化し、自分が選んだ相手とだけ共有できます。",
+  "meta.features.title": "機能：アカウント不要でファイル、フォルダ、テキストを暗号化 | Doughnut Forge"
 }

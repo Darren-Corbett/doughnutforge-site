@@ -25,12 +25,12 @@
   "technical.limits.sender.label": "Prova de quem enviou um item.",
   "technical.limits.sender.text": "O Doughnut Forge ainda não prova quem enviou um item.",
   "technical.limits.visible.label": "Tamanho, número de destinatários e nome do arquivo.",
-  "meta.home.description": "Doughnut Forge: criptografia de arquivos offline para iPhone, iPad, Mac e PC. Criptografe arquivos e textos para quem você escolher. Sem conta, servidores ou assinatura.",
-  "home.lead": "Doughnut Forge protege seus arquivos e textos no seu iPhone, iPad ou computador e permite compartilhá-los com as pessoas em quem você confia.",
-  "home.what.text": "O Doughnut Forge é um aplicativo de criptografia offline de arquivos para Mac, iPhone, iPad e Windows. Ele protege seus arquivos e textos no seu próprio dispositivo, e você os compartilha só com as pessoas que escolher.",
-  "meta.features.description": "Criptografe arquivos e textos no seu iPhone, iPad ou computador e compartilhe com quem você confia, com criptografia projetada para resistir a futuros computadores quânticos. Sem conta e sem servidores.",
-  "features.lead": "Doughnut Forge protege seus arquivos e textos no seu iPhone, iPad ou computador e permite compartilhá-los com as pessoas em quem você confia. Não importa como você os envie, só elas podem abri-los.",
-  "blog.cta.text": "Encrypt files on your own iPhone, iPad or computer and share them with the people you trust.",
+  "meta.home.description": "Doughnut Forge: criptografia de arquivos offline para iPhone, iPad, Android, Mac e PC. Criptografe arquivos e textos para quem você escolher. Sem conta, servidores ou assinatura.",
+  "home.lead": "Doughnut Forge protege seus arquivos e textos no seu iPhone, iPad, Android ou computador e permite compartilhá-los com as pessoas em quem você confia.",
+  "home.what.text": "O Doughnut Forge é um aplicativo de criptografia offline de arquivos para iPhone, iPad, Android, Mac e Windows. Ele protege seus arquivos e textos no seu próprio dispositivo, e você os compartilha só com as pessoas que escolher.",
+  "meta.features.description": "Criptografe arquivos e textos no seu iPhone, iPad, Android ou computador e compartilhe com quem você confia, com criptografia projetada para resistir a futuros computadores quânticos. Sem conta e sem servidores.",
+  "features.lead": "Doughnut Forge protege seus arquivos e textos no seu iPhone, iPad, Android ou computador e permite compartilhá-los com as pessoas em quem você confia. Não importa como você os envie, só elas podem abri-los.",
+  "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "Pagamento único, nunca uma assinatura.",
   "home.pricing.text": "Compre o Doughnut Forge uma vez para cada plataforma que você usa, na loja dessa plataforma. A loja mostra o preço do lugar onde você mora.",
   "meta.pricing.title": "Preços: pagamento único, nunca uma assinatura | Doughnut Forge",
@@ -66,5 +66,7 @@
   "meta.privacy.description": "Como o Doughnut Forge trata os seus dados. O app mantém seus arquivos e chaves no seu dispositivo e não coleta nada. Este site guarda apenas totais diários anônimos de visualizações de página.",
   "security.keys.title": "Suas chaves ficam com você",
   "security.keys.text": "Sua senha e chaves ficam no seu dispositivo. Elas nunca são armazenadas em um servidor ou enviadas pela rede.",
-  "faq.code.a": "Com esta atualização, o cartão de contato de todo mundo passou a ter novas chaves, então o código de contato de todo mundo mudou uma vez. Ele continua com 16 caracteres em quatro grupos. Compartilhe de novo seu cartão de contato com as pessoas com quem você troca mensagens e compare os códigos de novo quando um contato enviar o novo cartão dele."
+  "faq.code.a": "Com esta atualização, o cartão de contato de todo mundo passou a ter novas chaves, então o código de contato de todo mundo mudou uma vez. Ele continua com 16 caracteres em quatro grupos. Compartilhe de novo seu cartão de contato com as pessoas com quem você troca mensagens e compare os códigos de novo quando um contato enviar o novo cartão dele.",
+  "features.cta.text": "Criptografe arquivos e textos no seu próprio dispositivo e compartilhe só com as pessoas que você escolher.",
+  "meta.features.title": "Recursos: criptografe arquivos, pastas e textos sem conta | Doughnut Forge"
 }

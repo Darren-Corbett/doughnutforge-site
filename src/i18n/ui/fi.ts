@@ -5,7 +5,7 @@ import type { Translation } from "../index";
 
 export default {
   "meta.home.title": "Doughnut Forge: tiedostojen offline-salaus iPhonelle, iPadille, Androidille, Macille ja Windowsille",
-  "meta.home.description": "Doughnut Forge: tiedostojen offline-salaus iPhonelle, iPadille, Androidille, Macille ja PC:lle. Salaa tiedostot ja tekstit valitsemillesi ihmisille. Ei tiliä, ei palvelimia, ei tilausta.",
+  "meta.home.description": "Doughnut Forge: tiedostojen offline-salaus iPhonelle, iPadille, Androidille, Macille ja PC:lle. Salaa tiedostot ja viestit valitsemillesi ihmisille. Ei tiliä, ei palvelimia, ei tilausta.",
   "nav.label": "Päävalikko",
   "nav.features": "Ominaisuudet",
   "nav.pricing": "Hinnat",
@@ -21,10 +21,10 @@ export default {
   "home.freeLine": "{free} -laitteissa Doughnut Forgen lataaminen ja käyttö on maksutonta.",
   "home.summary": "Tiedostojen offline-salaus iPhonelle, iPadille, Androidille, Macille ja Windowsille.",
   "home.tagline": "Vain valitsemasi ihmiset voivat avata ne.",
-  "home.lead": "Doughnut Forge lukitsee tiedostosi ja tekstisi iPhonellasi, iPadillasi, Androidillasi tai tietokoneellasi ja antaa sinun jakaa ne luotettujen ihmisten kanssa.",
+  "home.lead": "Doughnut Forge lukitsee tiedostosi ja viestisi iPhonellasi, iPadillasi, Androidillasi tai tietokoneellasi ja antaa sinun jakaa ne luotettujen ihmisten kanssa.",
   "home.what.title": "Mikä Doughnut Forge on?",
   "home.what.text":
-    "Doughnut Forge on tiedostojen offline-salaussovellus iPhonelle, iPadille, Androidille, Macille ja Windowsille. Se lukitsee tiedostosi ja tekstisi omalla laitteellasi, ja jaat ne vain valitsemillesi ihmisille.",
+    "Doughnut Forge on tiedostojen offline-salaussovellus iPhonelle, iPadille, Androidille, Macille ja Windowsille. Se lukitsee tiedostosi ja viestisi omalla laitteellasi, ja vain valitsemasi ihmiset voivat avata ne, lähetitpä ne miten tahansa.",
   "home.cta.primary": "Hanki Doughnut Forge",
   "home.cta.secondary": "Katso, mitä se tekee",
   "home.specimen.stranger": "Mitä kaikki muut näkevät",
@@ -65,11 +65,11 @@ export default {
   "go.tap": "Avaa {store} napauttamalla alta.",
   "go.tap.googlePlay": "Avaa Google Play napauttamalla alta.",
   "go.offline": "Toimii ilman internetiä.",
-  "meta.features.title": "Ominaisuudet: salaa tiedostot, kansiot ja tekstit ilman tiliä | Doughnut Forge",
-  "meta.features.description": "Salaa tiedostot ja tekstit omalla iPhonellasi, iPadillasi, Androidillasi tai tietokoneellasi ja jaa ne luotettujen ihmisten kanssa salauksella, joka on suunniteltu kestämään tulevaisuuden kvanttitietokoneet. Ei tiliä eikä palvelimia.",
+  "meta.features.title": "Ominaisuudet: salaa tiedostot, kansiot ja viestit ilman tiliä | Doughnut Forge",
+  "meta.features.description": "Salaa tiedostot ja viestit omalla iPhonellasi, iPadillasi, Androidillasi tai tietokoneellasi ja jaa ne luotettujen ihmisten kanssa salauksella, joka on suunniteltu kestämään tulevaisuuden kvanttitietokoneet. Ei tiliä eikä palvelimia.",
   "features.title": "Kaikki, mitä Doughnut Forge tekee",
   "features.folders": "iPhone, iPad ja Android -laitteissa salaat ja avaat tiedostoja, kuvia ja videoita. Kansiot salataan ja avataan Macissa ja Windowsissa.",
-  "features.lead": "Doughnut Forge lukitsee tiedostosi ja tekstisi iPhonellasi, iPadillasi, Androidillasi tai tietokoneellasi ja antaa sinun jakaa ne luotettujen ihmisten kanssa. Lähetitpä ne miten tahansa, vain he voivat avata ne.",
+  "features.lead": "Doughnut Forge lukitsee tiedostosi ja viestisi iPhonellasi, iPadillasi, Androidillasi tai tietokoneellasi ja antaa sinun jakaa ne luotettujen ihmisten kanssa. Lähetitpä ne miten tahansa, vain he voivat avata ne.",
   "features.identity.more":
     "Henkilöllisyytesi on tallennettu vain tälle laitteelle ja suojattu salasanallasi. Säilytä 24 palautussanaasi tallessa: ne ovat ainoa tapa palauttaa henkilöllisyytesi tai nollata unohtunut salasana.",
   "features.private.title": "Yksityinen alusta alkaen",
@@ -91,7 +91,7 @@ export default {
   "features.ios.altIpad":
     "Doughnut Forge 2 iPadilla: Tiedostot-näkymä, jossa ovat painikkeet Salaa tiedosto ja Pura tiedoston salaus",
   "features.cta.title": "Valmis pitämään tiedostosi yksityisinä?",
-  "features.cta.text": "Salaa tiedostot ja tekstit omalla laitteellasi ja jaa ne vain valitsemillesi ihmisille.",
+  "features.cta.text": "Salaa tiedostot ja viestit omalla laitteellasi ja jaa ne vain valitsemillesi ihmisille.",
   "meta.pricing.title": "Hinnat: ei tilausta | Doughnut Forge",
   "meta.pricing.description": "{free} -laitteissa Doughnut Forgen lataaminen ja käyttö on maksutonta, mukaan lukien tekstin salaus ja kaiken sinulle lähetetyn avaaminen. Tiedostojen, kuvien ja videoiden salaaminen on kertaostos. {paid} ovat maksullisia sovelluksia, jotka ostetaan kerran omista kaupoistaan.",
   "pricing.where.title": "Mistä ostaa",

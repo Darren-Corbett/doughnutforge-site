@@ -25,12 +25,12 @@
   "technical.limits.sender.label": "항목을 누가 보냈는지에 대한 증명.",
   "technical.limits.sender.text": "Doughnut Forge는 아직 항목을 누가 보냈는지 증명하지 않습니다.",
   "technical.limits.visible.label": "크기, 수신자 수, 파일 이름.",
-  "meta.home.description": "Doughnut Forge: iPhone, iPad, Mac, PC용 오프라인 파일 암호화. 내가 선택한 사람을 위해 파일과 텍스트를 암호화하세요. 계정도, 서버도, 구독도 없습니다.",
-  "home.lead": "Doughnut Forge는 iPhone, iPad 또는 컴퓨터의 파일과 텍스트를 잠그고 신뢰하는 사람과 공유할 수 있게 해 줍니다.",
-  "home.what.text": "Doughnut Forge는 Mac, iPhone, iPad, Windows용 오프라인 파일 암호화 앱입니다. 파일과 텍스트를 내 기기에서 잠그고, 내가 선택한 사람과만 공유합니다.",
-  "meta.features.description": "내 iPhone, iPad 또는 컴퓨터에서 파일과 텍스트를 암호화하고 신뢰하는 사람과 공유하세요. 미래의 양자 컴퓨터에 견디도록 설계된 암호화를 사용합니다. 계정도 서버도 없습니다.",
-  "features.lead": "Doughnut Forge는 iPhone, iPad 또는 컴퓨터의 파일과 텍스트를 잠그고 신뢰하는 사람과 공유할 수 있게 해 줍니다. 어떤 방법으로 보내든 그 사람만 열 수 있습니다.",
-  "blog.cta.text": "Encrypt files on your own iPhone, iPad or computer and share them with the people you trust.",
+  "meta.home.description": "Doughnut Forge: iPhone, iPad, Android, Mac, PC용 오프라인 파일 암호화. 내가 선택한 사람을 위해 파일과 텍스트를 암호화하세요. 계정도, 서버도, 구독도 없습니다.",
+  "home.lead": "Doughnut Forge는 iPhone, iPad, Android 또는 컴퓨터의 파일과 텍스트를 잠그고 신뢰하는 사람과 공유할 수 있게 해 줍니다.",
+  "home.what.text": "Doughnut Forge는 iPhone, iPad, Android, Mac, Windows용 오프라인 파일 암호화 앱입니다. 파일과 텍스트를 내 기기에서 잠그고, 내가 선택한 사람과만 공유합니다.",
+  "meta.features.description": "내 iPhone, iPad, Android 또는 컴퓨터에서 파일과 텍스트를 암호화하고 신뢰하는 사람과 공유하세요. 미래의 양자 컴퓨터에 견디도록 설계된 암호화를 사용합니다. 계정도 서버도 없습니다.",
+  "features.lead": "Doughnut Forge는 iPhone, iPad, Android 또는 컴퓨터의 파일과 텍스트를 잠그고 신뢰하는 사람과 공유할 수 있게 해 줍니다. 어떤 방법으로 보내든 그 사람만 열 수 있습니다.",
+  "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "구독이 아닌 한 번 구매입니다.",
   "home.pricing.text": "사용하는 플랫폼마다 해당 플랫폼의 스토어에서 Doughnut Forge를 한 번 구매하세요. 거주 지역의 가격은 스토어에 표시됩니다.",
   "meta.pricing.title": "가격: 구독 없는 한 번 구매 | Doughnut Forge",
@@ -66,5 +66,7 @@
   "meta.privacy.description": "Doughnut Forge의 데이터 처리 방식. 앱은 파일과 키를 내 기기에 보관하며 아무것도 수집하지 않습니다. 이 웹사이트는 익명의 일별 페이지 조회수 합계만 보관합니다.",
   "security.keys.title": "키는 내 손에",
   "security.keys.text": "비밀번호와 키는 내 기기에 보관됩니다. 서버에 저장되거나 네트워크를 통해 전송되지 않습니다.",
-  "faq.code.a": "이번 업데이트로 모든 사람의 연락처 카드에 새 키가 들어가서, 모든 사람의 연락처 코드가 한 번 바뀌었습니다. 코드는 여전히 네 그룹으로 나뉜 16자입니다. 연락을 주고받는 사람들에게 연락처 카드를 다시 공유하고, 연락처가 새 카드를 보내오면 코드를 다시 비교하세요."
+  "faq.code.a": "이번 업데이트로 모든 사람의 연락처 카드에 새 키가 들어가서, 모든 사람의 연락처 코드가 한 번 바뀌었습니다. 코드는 여전히 네 그룹으로 나뉜 16자입니다. 연락을 주고받는 사람들에게 연락처 카드를 다시 공유하고, 연락처가 새 카드를 보내오면 코드를 다시 비교하세요.",
+  "features.cta.text": "내 기기에서 파일과 텍스트를 암호화하고, 내가 선택한 사람과만 공유하세요.",
+  "meta.features.title": "기능: 계정 없이 파일, 폴더, 텍스트 암호화 | Doughnut Forge"
 }

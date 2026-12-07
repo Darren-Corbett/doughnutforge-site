@@ -25,12 +25,12 @@
   "technical.limits.sender.label": "La preuve de qui a envoyé un élément.",
   "technical.limits.sender.text": "Doughnut Forge ne prouve pas encore qui a envoyé un élément.",
   "technical.limits.visible.label": "La taille, le nombre de destinataires et le nom du fichier.",
-  "meta.home.description": "Doughnut Forge : chiffrement de fichiers hors ligne pour iPhone, iPad, Mac et PC. Chiffrez fichiers et textes pour les personnes de votre choix. Sans compte, serveur ni abonnement.",
-  "home.lead": "Doughnut Forge verrouille vos fichiers et textes sur votre iPhone, votre iPad ou votre ordinateur et vous permet de les partager avec les personnes en qui vous avez confiance.",
-  "home.what.text": "Doughnut Forge est une application de chiffrement de fichiers hors ligne pour Mac, iPhone, iPad et Windows. Elle verrouille vos fichiers et textes sur votre propre appareil, et vous ne les partagez qu'avec les personnes de votre choix.",
-  "meta.features.description": "Chiffrez fichiers et textes sur votre propre iPhone, iPad ou ordinateur, et partagez-les avec des personnes de confiance, avec un chiffrement conçu pour résister aux futurs ordinateurs quantiques. Sans compte ni serveur.",
-  "features.lead": "Doughnut Forge verrouille vos fichiers et textes sur votre iPhone, votre iPad ou votre ordinateur et vous permet de les partager avec les personnes en qui vous avez confiance. Quelle que soit la façon dont vous les envoyez, elles seules peuvent les ouvrir.",
-  "blog.cta.text": "Encrypt files on your own iPhone, iPad or computer and share them with the people you trust.",
+  "meta.home.description": "Doughnut Forge : chiffrement de fichiers hors ligne pour iPhone, iPad, Android, Mac et PC. Chiffrez fichiers et textes pour les personnes de votre choix. Sans compte, serveur ni abonnement.",
+  "home.lead": "Doughnut Forge verrouille vos fichiers et textes sur votre iPhone, votre iPad, votre Android ou votre ordinateur et vous permet de les partager avec les personnes en qui vous avez confiance.",
+  "home.what.text": "Doughnut Forge est une application de chiffrement de fichiers hors ligne pour iPhone, iPad, Android, Mac et Windows. Elle verrouille vos fichiers et textes sur votre propre appareil, et vous ne les partagez qu'avec les personnes de votre choix.",
+  "meta.features.description": "Chiffrez fichiers et textes sur votre propre iPhone, iPad, Android ou ordinateur, et partagez-les avec des personnes de confiance, avec un chiffrement conçu pour résister aux futurs ordinateurs quantiques. Sans compte ni serveur.",
+  "features.lead": "Doughnut Forge verrouille vos fichiers et textes sur votre iPhone, votre iPad, votre Android ou votre ordinateur et vous permet de les partager avec les personnes en qui vous avez confiance. Quelle que soit la façon dont vous les envoyez, elles seules peuvent les ouvrir.",
+  "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "Achat unique, jamais d'abonnement.",
   "home.pricing.text": "Achetez Doughnut Forge une fois pour chaque plateforme que vous utilisez, dans la boutique de cette plateforme. La boutique affiche le prix en vigueur là où vous vivez.",
   "meta.pricing.title": "Tarifs : achat unique, jamais d'abonnement | Doughnut Forge",
@@ -66,5 +66,7 @@
   "meta.privacy.description": "Comment Doughnut Forge traite vos données. L'app garde vos fichiers et vos clés sur votre appareil et ne collecte rien. Ce site ne conserve que des totaux quotidiens anonymes de pages vues.",
   "security.keys.title": "Vos clés restent avec vous",
   "security.keys.text": "Votre mot de passe et vos clés restent sur votre appareil. Ils ne sont jamais stockés sur un serveur ni envoyés sur le réseau.",
-  "faq.code.a": "Avec cette mise à jour, la carte de contact de chacun contient de nouvelles clés, donc le code de contact de chacun a changé une fois. Il compte toujours 16 caractères en quatre groupes. Partagez de nouveau votre carte de contact avec les personnes avec qui vous échangez, et comparez de nouveau les codes lorsqu'un contact vous envoie sa nouvelle carte."
+  "faq.code.a": "Avec cette mise à jour, la carte de contact de chacun contient de nouvelles clés, donc le code de contact de chacun a changé une fois. Il compte toujours 16 caractères en quatre groupes. Partagez de nouveau votre carte de contact avec les personnes avec qui vous échangez, et comparez de nouveau les codes lorsqu'un contact vous envoie sa nouvelle carte.",
+  "features.cta.text": "Chiffrez fichiers et textes sur votre propre appareil, et partagez-les uniquement avec les personnes de votre choix.",
+  "meta.features.title": "Fonctions : chiffrez fichiers, dossiers et textes sans compte | Doughnut Forge"
 }

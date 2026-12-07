@@ -25,12 +25,12 @@
   "technical.limits.sender.label": "Bewijs van wie een item heeft verstuurd.",
   "technical.limits.sender.text": "Doughnut Forge bewijst nog niet wie een item heeft verstuurd.",
   "technical.limits.visible.label": "Grootte, aantal ontvangers en bestandsnaam.",
-  "meta.home.description": "Doughnut Forge: offline bestandsversleuteling voor iPhone, iPad, Mac en pc. Versleutel bestanden en tekst voor wie u kiest. Geen account, geen servers, geen abonnement.",
-  "home.lead": "Doughnut Forge vergrendelt uw bestanden en tekst op uw iPhone, iPad of computer en laat u ze delen met de mensen die u vertrouwt.",
-  "home.what.text": "Doughnut Forge is een app voor offline bestandsversleuteling voor Mac, iPhone, iPad en Windows. De app vergrendelt uw bestanden en tekst op uw eigen apparaat, en u deelt ze alleen met de mensen die u kiest.",
-  "meta.features.description": "Versleutel bestanden en tekst op uw eigen iPhone, iPad of computer en deel ze met wie u vertrouwt, met versleuteling die is ontworpen om bestand te zijn tegen toekomstige kwantumcomputers. Geen account en geen servers.",
-  "features.lead": "Doughnut Forge vergrendelt uw bestanden en tekst op uw iPhone, iPad of computer en laat u ze delen met de mensen die u vertrouwt. Hoe u ze ook verstuurt, alleen zij kunnen ze openen.",
-  "blog.cta.text": "Encrypt files on your own iPhone, iPad or computer and share them with the people you trust.",
+  "meta.home.description": "Doughnut Forge: offline bestandsversleuteling voor iPhone, iPad, Android, Mac en pc. Versleutel bestanden en tekst voor wie u kiest. Geen account, geen servers, geen abonnement.",
+  "home.lead": "Doughnut Forge vergrendelt uw bestanden en tekst op uw iPhone, iPad, Android of computer en laat u ze delen met de mensen die u vertrouwt.",
+  "home.what.text": "Doughnut Forge is een app voor offline bestandsversleuteling voor iPhone, iPad, Android, Mac en Windows. De app vergrendelt uw bestanden en tekst op uw eigen apparaat, en u deelt ze alleen met de mensen die u kiest.",
+  "meta.features.description": "Versleutel bestanden en tekst op uw eigen iPhone, iPad, Android of computer en deel ze met wie u vertrouwt, met versleuteling die is ontworpen om bestand te zijn tegen toekomstige kwantumcomputers. Geen account en geen servers.",
+  "features.lead": "Doughnut Forge vergrendelt uw bestanden en tekst op uw iPhone, iPad, Android of computer en laat u ze delen met de mensen die u vertrouwt. Hoe u ze ook verstuurt, alleen zij kunnen ze openen.",
+  "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "Eenmalig kopen, nooit een abonnement.",
   "home.pricing.text": "Koop Doughnut Forge één keer voor elk platform dat u gebruikt, in de store van dat platform. De store toont de prijs die geldt waar u woont.",
   "meta.pricing.title": "Prijzen: eenmalig kopen, geen abonnement | Doughnut Forge",
@@ -66,5 +66,7 @@
   "meta.privacy.description": "Hoe Doughnut Forge met uw gegevens omgaat. De app houdt uw bestanden en sleutels op uw apparaat en verzamelt niets. Deze website bewaart alleen anonieme dagtotalen van paginaweergaven.",
   "security.keys.title": "Uw sleutels blijven bij u",
   "security.keys.text": "Uw wachtwoord en sleutels blijven op uw apparaat. Ze worden nooit opgeslagen op een server of verzonden via het netwerk.",
-  "faq.code.a": "Met deze update bevat ieders contactkaart nieuwe sleutels, dus ieders contactcode is één keer veranderd. De code heeft nog steeds 16 tekens in vier groepen. Deel uw contactkaart opnieuw met de mensen met wie u berichten uitwisselt, en vergelijk de codes opnieuw wanneer u van een contact een nieuwe kaart ontvangt."
+  "faq.code.a": "Met deze update bevat ieders contactkaart nieuwe sleutels, dus ieders contactcode is één keer veranderd. De code heeft nog steeds 16 tekens in vier groepen. Deel uw contactkaart opnieuw met de mensen met wie u berichten uitwisselt, en vergelijk de codes opnieuw wanneer u van een contact een nieuwe kaart ontvangt.",
+  "features.cta.text": "Versleutel bestanden en tekst op uw eigen apparaat, en deel ze alleen met de mensen die u kiest.",
+  "meta.features.title": "Functies: bestanden, mappen en tekst versleutelen zonder account | Doughnut Forge"
 }
