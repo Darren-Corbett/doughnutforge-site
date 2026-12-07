@@ -97,3 +97,33 @@ test("fails when the English record says handed over instead of naming the text 
   expect(result.code).not.toBe(0);
   expect(result.output).toContain("is not the PDF of the current en.md");
 });
+
+// The 3.1 paper is translated from drafts (step 10a, Darren, 7 December 2026): no
+// draft marker may reach the published text in any language, and the English never
+// says "quantum-proof", "unbreakable" or any form of "verify"
+for (const [what, line, shown] of [
+  ["a [waits] marker", "The tick is shown [waits].", "[waits]"],
+  ["a DRAFT marker", "DRAFT: this section is still being written.", "DRAFT"],
+  ["quantum-proof", "The format is quantum-proof.", "quantum-proof"],
+  ["unbreakable", "The encryption is unbreakable.", "unbreakable"],
+  ["verified", "The sender is verified.", "verified"],
+  ["verification", "Contact verification uses a code.", "verification"],
+] as const)
+  test(`fails on ${what} in the English text`, async () => {
+    const text = `${TEXT}\n${line}\n`;
+    const result = await check(site({ text, record: { en: { source: sha(text), pdf: sha(PDF) } } }));
+    expect(result.code).not.toBe(0);
+    expect(result.output).toContain(shown);
+  });
+
+test("the English words rule is for the English: another language's own words pass", async () => {
+  const dir = site();
+  const de = "---\ntitle: Sicherheits-Whitepaper\n---\n\n## 1. Grundsätze\n\nDie Absenderin ist verifiziert.\n";
+  writeFileSync(join(dir, "src/content/white-paper/de.md"), de);
+  writeFileSync(join(dir, "src/data/white-paper-pdfs.json"), JSON.stringify({ en: { source: sha(TEXT), pdf: sha(PDF) }, de: { source: sha(de), pdf: sha(PDF) } }));
+  mkdirSync(join(dir, "dist/de/security/white-paper"), { recursive: true });
+  writeFileSync(join(dir, "dist/de/security/white-paper/doughnut-forge-white-paper-de.pdf"), PDF);
+  writeFileSync(join(dir, "dist/de/security/white-paper/index.html"), PAGE);
+  const result = await check(dir);
+  expect(result.output).not.toContain("verifiziert");
+});
