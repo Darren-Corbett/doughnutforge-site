@@ -100,7 +100,7 @@ test("press kit: the short description is the home page's first sentence", async
 test("features page: four questions answered, no second FAQPage", async ({ page }) => {
   await page.goto("/features/");
   for (const id of ["offline", "storage", "restore", "subscription"]) {
-    await expect(page.locator(`#faq-${id} summary`)).toHaveText(en[`faq.${id}.q`]!);
+    await expect(page.locator(`#faq-${id} summary`)).toHaveText(await uiNow("en", `faq.${id}.q`));
   }
   await expect(page.locator('a[href="/support/#faq"]')).toHaveText(en["pricing.questionsLink"]!);
   expect((await jsonLd(page)).some((d) => d["@type"] === "FAQPage")).toBe(false);
