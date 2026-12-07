@@ -75,6 +75,16 @@ Every plan must say how it serves both goals.
 - Prices change (iOS launch pricing ends 11 December 2026), so keep prices in one data file, never hard-coded in pages.
 - Use official App Store, Microsoft Store and Google Play badges as their guidelines require.
 
+### The mum test (from 3.1; Darren, 7 December 2026)
+Applies to everything a normal visitor reads: home, features, pricing, download, badge captions, support and FAQ, /hello, the blog's call to action and the everyday posts, page titles and descriptions, the press short text. It does not apply to the white paper, the Security page's technical sections or the technical explainer posts (they keep their precise words, still with no hype), and it never changes the roadmap.
+- "Would my mum manage this?" Anyone reads it once and knows what it means for them and what to do.
+- Say what the person does and gets, never how it works.
+- No words they would have to look up: "second lock", "normal protection", "keys", "suite", "slots", "handover", "lattice", "hybrid", "post-quantum". ("fingerprint unlock" is fine.)
+- Nothing that sounds like a warning they cannot act on.
+- Warm, short sentences, talking to "you"; calm rather than scary; no fear-selling about hackers or breaches; never talking down.
+- One name for each thing, the same as the app, in every language (take each language's word from the app's strings): identity, recovery words, contact card, contact code, one-time code, checked, the tick, messages, Chats (the tab), conversations (in sentences about the list), Encrypt file, Decrypt file, "extra protection, set up automatically". Never a second word for the same thing: never "verified" or "verify" (say "checked"), never "key" for the identity, never "vault", never "notes" or "text" for messages, never "backup phrase", "recovery phrase", "seed", "verification code", "contact file". Never call the extra protection "quantum" protection, "double" or "stronger". If the app uses a different name in some language, follow the app.
+- `scripts/check-copy.mjs` checks the words; approved exceptions are in `scripts/mum-test-known.json`, each with a reason and Darren's yes.
+
 ## Blog
 - Each post answers a real question people search for, gives genuinely useful help, and links to the app only where it fits.
 - Launch posts (drafts for approval):
