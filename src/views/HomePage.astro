@@ -305,6 +305,29 @@ const jsonLd = [softwareApplication(lang, "/", t("meta.home.description")), orga
     box-shadow: 0 0 18px #1da1f2;
     animation: scan 1.8s cubic-bezier(0.65, 0, 0.35, 1) 0.6s both;
   }
+  /* Right to left: the scan runs from the right, so the text hides and appears from the right too */
+  :global([dir="rtl"]) .layer-plain {
+    animation-name: hide-plain-rtl;
+  }
+  :global([dir="rtl"] .layer-cipher) {
+    animation-name: show-cipher-rtl;
+  }
+  @keyframes hide-plain-rtl {
+    from {
+      clip-path: inset(0 0 0 0);
+    }
+    to {
+      clip-path: inset(0 100% 0 0);
+    }
+  }
+  @keyframes show-cipher-rtl {
+    from {
+      clip-path: inset(0 0 0 100%);
+    }
+    to {
+      clip-path: inset(0 0 0 0);
+    }
+  }
   @keyframes show-cipher {
     from {
       clip-path: inset(0 100% 0 0);
@@ -323,14 +346,14 @@ const jsonLd = [softwareApplication(lang, "/", t("meta.home.description")), orga
   }
   @keyframes scan {
     from {
-      left: 0;
+      inset-inline-start: 0;
       opacity: 1;
     }
     90% {
       opacity: 1;
     }
     to {
-      left: 100%;
+      inset-inline-start: 100%;
       opacity: 0;
     }
   }
