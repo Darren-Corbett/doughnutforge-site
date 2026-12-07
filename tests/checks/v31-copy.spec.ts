@@ -130,3 +130,16 @@ test("files and messages: held until v31, English exactly, today's words kept un
     expect(before("en")[key], key).not.toContain("messages");
   }
 });
+
+// The tab is named as the app names it from 3.1 (app side, 7 December 2026: final):
+// "Chats" in most languages, held until v31
+test("the Chats tab: held until v31, named as the app names it", async () => {
+  const stages = await gated();
+  expect(stages["tabs.text"]).toBe("v31");
+  expect((await strings("en"))["tabs.text"]).toBe("Chats");
+  expect((await strings("fr"))["tabs.text"]).toBe("Messages");
+  expect((await strings("hu"))["tabs.text"]).toBe("Beszélgetések");
+  expect((await strings("ms"))["tabs.text"]).toBe("Chat");
+  expect((await strings("ar"))["tabs.text"]).toBe("المحادثات");
+  expect(before("en")["tabs.text"]).toBe("Text");
+});
