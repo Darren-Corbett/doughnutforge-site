@@ -64,6 +64,10 @@ export default {
   // {platforms} is one platform or a list, such as "Android"
   "download.coming": "Planned: {platforms}.",
   "download.availability": "Availability depends on your country or region.",
+  // The first-contact page /hello. DRAFT: waiting on the app's copy check and Darren's yes (7 December 2026)
+  "hello.title": "Someone you know sent you their contact card",
+  "hello.card": "With their card, you can send them files that only they can open.",
+  "hello.next": "Get the app, then open this card in it.",
 
   // ===================================================================
   // NEW COPY: for approval. Everything from here to the footer strings was

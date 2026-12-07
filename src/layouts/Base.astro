@@ -24,8 +24,10 @@ interface Props {
   feed?: boolean;
   /** Safari's Smart App Banner for the iPhone and iPad app, on the pages that sell it */
   appBanner?: boolean;
+  /** False leaves the page counter out (the unlisted /hello pages) */
+  counted?: boolean;
 }
-const { lang, title, description, jsonLd, noindex, image, article, feed, appBanner = false } = Astro.props;
+const { lang, title, description, jsonLd, noindex, image, article, feed, appBanner = false, counted = true } = Astro.props;
 const { t } = useStrings(lang.code);
 
 // A draft translation is built and reachable from the language switcher, but not
@@ -60,7 +62,7 @@ const ogImage =
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <FreshCheck />
-    <PageCount />
+    {counted && <PageCount />}
     <SEO
       title={title}
       description={description}

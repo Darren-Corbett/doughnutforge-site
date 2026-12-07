@@ -1,0 +1,29 @@
+---
+// The first-contact page: someone who may never have heard of the app opens a
+// friend's shared contact card link and lands here. What the app is, that the
+// card came from someone they know, and what to do next, with the store buttons.
+// Unlisted (scripts/check-held-urls.mjs): noindex, no page counter, so it can never
+// look like tracking invitations, and no page but another /hello page links here.
+import PageHero from "../components/PageHero.astro";
+import PlatformCards from "../components/PlatformCards.astro";
+import { site } from "../data/site";
+import { useStrings, type Language } from "../i18n";
+import Base from "../layouts/Base.astro";
+
+interface Props {
+  lang: Language;
+}
+const { lang } = Astro.props;
+const { t } = useStrings(lang.code);
+---
+
+<Base lang={lang} title={`${t("hello.title")} | ${site.name}`} description={t("home.lead")} noindex counted={false} appBanner>
+  <PageHero title={t("hello.title")} lead={t("home.lead")} />
+
+  <section class="section" aria-labelledby="hello-next">
+    <p class="section-text">{t("hello.card")}</p>
+    <h2 id="hello-next" class="section-title">{t("hello.next")}</h2>
+    <PlatformCards lang={lang} mode="download" heading="h3" />
+    <p class="section-text">{t("download.availability")}</p>
+  </section>
+</Base>

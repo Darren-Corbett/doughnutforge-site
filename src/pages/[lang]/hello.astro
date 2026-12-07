@@ -1,0 +1,12 @@
+---
+// The first-contact page in every language but English (English: src/pages/[hello].astro),
+// built once its switch is on ("hello" in src/data/release.json)
+import { reached } from "../../data/stages";
+import { otherLanguagePaths, type Language } from "../../i18n";
+import HelloPage from "../../views/HelloPage.astro";
+
+export const getStaticPaths = () => (reached("hello") ? otherLanguagePaths() : []);
+const { lang } = Astro.props as { lang: Language };
+---
+
+<HelloPage lang={lang} />

@@ -13,7 +13,8 @@ interface Props {
 const { lang } = Astro.props;
 const { app } = useStrings(lang.code);
 const { page } = splitPath(Astro.url.pathname);
-const samePage = translatedPages.includes(page);
+// The unlisted /hello page is in every language too, but has no hreflang (src/views/HelloPage.astro)
+const samePage = translatedPages.includes(page) || page === "hello/";
 
 // The app's region groups, in the app's order, with its translated names
 const REGIONS: [string, AppKey][] = [

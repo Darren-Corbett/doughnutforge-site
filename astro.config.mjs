@@ -71,6 +71,8 @@ const inSitemap = (page) => {
   if (path === "/404/" || path.endsWith("/404/")) return false;
   // The pages that forward to a store when a blocker hides its badge (src/pages/go/)
   if (path.startsWith("/go/")) return false;
+  // The unlisted first-contact page, reached only from shared contact cards (src/views/HelloPage.astro)
+  if (splitPath(path).page === "hello/") return false;
   if (/\/blog\/$/.test(path)) return published.length > 0;
   if (/\/blog\/.+/.test(path)) return published.includes(path);
   return true;

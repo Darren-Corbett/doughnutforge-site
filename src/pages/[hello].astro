@@ -1,0 +1,11 @@
+---
+// The English first-contact page, /hello/: a shared contact card links here.
+// Built only once Darren turns on its own switch ("hello" in src/data/release.json).
+import { reached } from "../data/stages";
+import { getLanguage } from "../i18n";
+import HelloPage from "../views/HelloPage.astro";
+
+export const getStaticPaths = () => (reached("hello") ? [{ params: { hello: "hello" } }] : []);
+---
+
+<HelloPage lang={getLanguage("en")} />
