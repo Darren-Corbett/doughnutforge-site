@@ -3,10 +3,10 @@
 // listing's "stays protected", which promises more than any encryption can.
 import { expect, test } from "../support/browser";
 import { readFileSync } from "node:fs";
-import languageData from "../../src/i18n/languages.json" with { type: "json" };
+import { siteLanguages } from "../../src/i18n/site-languages";
 
 // LANGS narrows the run, as in the other layout tests ("en" for English)
-const languages = languageData.languages.filter((l) => !process.env.LANGS || process.env.LANGS.split(",").includes(l.path));
+const languages = siteLanguages.filter((l) => !process.env.LANGS || process.env.LANGS.split(",").includes(l.path));
 const prefix = (l: (typeof languages)[number]) => (l.code === "en" ? "" : `/${l.path}`);
 const ui = async (code: string) => (await import(`../../src/i18n/ui/${code}.ts`)).default as Record<string, string>;
 const store = (code: string) => JSON.parse(readFileSync(`src/i18n/store/${code}.json`, "utf8")) as { mac: { features: { title: string; text: string }[] } };

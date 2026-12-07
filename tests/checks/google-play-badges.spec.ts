@@ -5,12 +5,13 @@
 import { expect, test } from "@playwright/test";
 import { createHash } from "node:crypto";
 import { readdirSync, readFileSync } from "node:fs";
+import { siteLanguages } from "../../src/i18n/site-languages";
 
 const DIR = "src/assets/badges";
 const files = readdirSync(`${DIR}/google-play`).filter((f) => f.endsWith(".svg"));
 const sources = JSON.parse(readFileSync(`${DIR}/sources.json`, "utf8")) as Record<string, string>;
 const alts = JSON.parse(readFileSync(`${DIR}/alt.json`, "utf8"))["google-play"] as Record<string, string>;
-const { languages } = JSON.parse(readFileSync("src/i18n/languages.json", "utf8")) as { languages: { code: string }[] };
+const languages = siteLanguages;
 
 test("Google Play has an official English badge and no placeholder", () => {
   expect(files).toContain("en.svg");

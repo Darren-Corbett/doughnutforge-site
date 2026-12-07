@@ -4,13 +4,13 @@
 // and the older-versions answer no longer ties the .vlt2 name to earlier versions,
 // since 3.0 files end in .vlt2 too.
 import { expect, test } from "@playwright/test";
-import languageData from "../../src/i18n/languages.json" with { type: "json" };
+import { siteLanguages } from "../../src/i18n/site-languages";
 import { readFileSync } from "node:fs";
 import { gated } from "../../src/i18n/gated";
 // The sender check's approved lines (scripts/sender-claims-approved.json), read when the tests run
 const senderApproved: { keys: string[]; lines: Record<string, string[]> } = JSON.parse(readFileSync(new URL("../../scripts/sender-claims-approved.json", import.meta.url), "utf8"));
 
-const codes = languageData.languages.map((l) => l.code);
+const codes = siteLanguages.map((l) => l.code);
 const strings = async (code: string): Promise<Record<string, string>> => (await import(`../../src/i18n/ui/${code}.ts`)).default;
 
 test("the English lines are the approved words", async () => {

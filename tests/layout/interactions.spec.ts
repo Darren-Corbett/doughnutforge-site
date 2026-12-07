@@ -1,12 +1,12 @@
 // What people click and press: the language menu, the FAQ, keyboard focus, the
 // store badges in every language, and the 404 page.
 import { expect, test } from "../support/browser";
-import languageData from "../../src/i18n/languages.json" with { type: "json" };
+import { siteLanguages } from "../../src/i18n/site-languages";
 import alts from "../../src/assets/badges/alt.json" with { type: "json" };
 import sameAsEnglish from "../../src/i18n/same-as-english.json" with { type: "json" };
 import { each } from "../support/each";
 
-const languages = languageData.languages;
+const languages = siteLanguages;
 const prefix = (l: (typeof languages)[number]) => (l.code === "en" ? "" : `/${l.path}`);
 // What screen readers hear after a store badge's name (the owner's wording)
 const NEW_TAB_EN = "(opens in a new tab)";

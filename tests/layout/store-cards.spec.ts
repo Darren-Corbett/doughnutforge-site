@@ -6,9 +6,9 @@
 // browser's own word segmenter).
 import { expect, test } from "../support/browser";
 import { each } from "../support/each";
-import languageData from "../../src/i18n/languages.json" with { type: "json" };
+import { siteLanguages } from "../../src/i18n/site-languages";
 
-const languages = languageData.languages.filter((l) => !process.env.LANGS || process.env.LANGS.split(",").includes(l.path));
+const languages = siteLanguages.filter((l) => !process.env.LANGS || process.env.LANGS.split(",").includes(l.path));
 const prefix = (l: (typeof languages)[number]) => (l.code === "en" ? "" : `/${l.path}`);
 
 test("Finnish: “App Store -kaupasta” stays on one line", async ({ page }) => {

@@ -11,6 +11,7 @@ import { dist } from "../support/site";
 import { BOTH, block, RULES, type Rule } from "./simulations";
 import { standIn, withStandIns } from "../support/no-stores";
 import { ui } from "../support/ui";
+import { siteLanguages } from "../../src/i18n/site-languages";
 
 const LANGS = ["en", "de", "ja", "pl", "es-mx", "th"];
 const STORES: Record<string, { name: string; platform: string }> = {
@@ -21,7 +22,7 @@ const STORES: Record<string, { name: string; platform: string }> = {
 };
 const NONE: Rule = { name: "no blocker" };
 
-const languages = JSON.parse(readFileSync("src/i18n/languages.json", "utf8")).languages as { code: string; path: string }[];
+const languages = siteLanguages;
 
 /** The /go/ pages for the sampled languages: path, language and the store it forwards to */
 const goPages = () => {

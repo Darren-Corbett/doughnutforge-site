@@ -5,7 +5,7 @@
 // advisories, never to public issues, and the technical details page is linked
 // from the security page and the FAQ and keeps every algorithm name in English.
 import { expect, test } from "../support/browser";
-import languageData from "../../src/i18n/languages.json" with { type: "json" };
+import { siteLanguages } from "../../src/i18n/site-languages";
 import { each } from "../support/each";
 import { ui } from "../support/ui";
 import { reached, uiNow } from "../support/release";
@@ -15,7 +15,7 @@ import { securityReviewPath } from "../../src/data/roadmap";
 const senderApproved: { keys: string[]; lines: Record<string, string[]> } = JSON.parse(readFileSync(new URL("../../scripts/sender-claims-approved.json", import.meta.url), "utf8"));
 
 // LANGS narrows the run, as in the other layout tests ("en" for English)
-const languages = languageData.languages.filter((l) => !process.env.LANGS || process.env.LANGS.split(",").includes(l.path));
+const languages = siteLanguages.filter((l) => !process.env.LANGS || process.env.LANGS.split(",").includes(l.path));
 const prefix = (l: (typeof languages)[number]) => (l.code === "en" ? "" : `/${l.path}`);
 const ADVISORIES = "https://github.com/Darren-Corbett/forge-privacy/security/advisories/new";
 const SECURITY_EMAIL = "support@doughnut-forge.app";
@@ -88,7 +88,7 @@ for (const lang of languages) {
       for (const path of ["/roadmap/", "/security/", "/security/technical-details/"]) {
         await page.goto(`${prefix(lang)}${path}`);
         await expect(page.locator('link[rel="alternate"][hreflang="x-default"]'), `${path} x-default`).toHaveAttribute("href", `https://doughnut-forge.app${path}`);
-        for (const l of languageData.languages) {
+        for (const l of siteLanguages) {
           await expect(page.locator(`link[rel="alternate"][hreflang="${l.hreflang}"]`), `${path} hreflang ${l.hreflang}`).toHaveAttribute(
             "href",
             `https://doughnut-forge.app${prefix(l)}${path}`,

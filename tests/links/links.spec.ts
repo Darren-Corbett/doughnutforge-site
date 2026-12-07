@@ -7,11 +7,11 @@
 import { expect, test } from "../support/browser";
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
-import languageData from "../../src/i18n/languages.json" with { type: "json" };
+import { siteLanguages } from "../../src/i18n/site-languages";
 import { dist } from "../support/site";
 
 const LIVE = "https://doughnut-forge.app";
-const languages = languageData.languages;
+const languages = siteLanguages;
 
 const htmlFiles = (dir: string): string[] =>
   readdirSync(dir).flatMap((f) => {

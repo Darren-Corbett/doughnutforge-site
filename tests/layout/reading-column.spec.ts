@@ -4,7 +4,7 @@
 // the text, centred together, that marks the section being read. Phones and tablets
 // keep their layout, and no other page changes.
 import { type Page } from "@playwright/test";
-import languageData from "../../src/i18n/languages.json" with { type: "json" };
+import { siteLanguages } from "../../src/i18n/site-languages";
 import { expect, test } from "../support/browser";
 import { reached } from "../support/release";
 
@@ -114,7 +114,7 @@ test.describe("white paper", () => {
   }
 
   // Tables fill the text column on wide screens, and none runs past it, in any language
-  for (const lang of languageData.languages) {
+  for (const lang of siteLanguages) {
     const path = lang.code === "en" ? "/security/white-paper/" : `/${lang.path}/security/white-paper/`;
     test(`${path}: tables fill the text column at 1280px`, async ({ page }) => {
       await open(page, path, 1280);

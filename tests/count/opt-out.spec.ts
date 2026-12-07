@@ -1,11 +1,11 @@
 // The opt-out on /stats/: one click stores a single flag in localStorage, and the
 // page script sends nothing while it is there. If storage cannot be read or
 // written, nothing is counted at all. In every language.
-import { readFileSync } from "node:fs";
 import { expect, test } from "../support/browser";
 import { serveSite, SITE, type Beacon } from "./site";
+import { siteLanguages } from "../../src/i18n/site-languages";
 
-const languages = JSON.parse(readFileSync("src/i18n/languages.json", "utf8")).languages as { code: string; path: string }[];
+const languages = siteLanguages;
 const prefix = (path: string) => (path === "en" ? "" : `/${path}`);
 
 /** One UI string in a language, falling back to English as the site does */

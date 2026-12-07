@@ -5,12 +5,14 @@
 //   first3   the first store sells 3.0: the FAQs on new contact codes and older apps
 //   all3     every store on sale sells 3.0: the new format's copy and the white paper
 //   live3    3.0 is live: all3, and Android is on sale (the roadmap's 3.1 and 4.0)
+//   v31      3.1 is released: set by hand on release day ("v31" in release.json)
 // Until a stage is reached, its strings keep their earlier text (src/i18n/before/).
 import { expect, test } from "@playwright/test";
 import { existsSync, readFileSync } from "node:fs";
 import languageData from "../../src/i18n/languages.json" with { type: "json" };
 import english from "../../src/i18n/ui/en";
-import { stageReached } from "../../src/data/stages";
+import { reached, stageReached } from "../../src/data/stages";
+import { heldUntilV31, siteLanguages } from "../../src/i18n/site-languages";
 import { gated } from "../../src/i18n/gated";
 
 type Status = "available" | "coming";
@@ -86,4 +88,14 @@ test("every language keeps the earlier text of the same gated keys", () => {
     expect(Object.keys(own).sort(), lang.code).toEqual(keys);
     for (const key of keys) expect(own[key]!.trim(), `${lang.code} ${key}`).not.toBe("");
   }
+});
+
+// Arabic, Hebrew, Persian and Urdu go live with 3.1 (src/i18n/site-languages.ts)
+test("the site builds the four 3.1 languages only from the v31 stage", () => {
+  const codes = siteLanguages.map((l) => l.code);
+  for (const code of heldUntilV31) {
+    expect(languageData.languages.find((l) => l.code === code)?.dir, code).toBe("rtl");
+    expect(codes.includes(code), code).toBe(reached("v31"));
+  }
+  for (const l of languageData.languages.filter((l) => !heldUntilV31.includes(l.code))) expect(codes, l.code).toContain(l.code);
 });

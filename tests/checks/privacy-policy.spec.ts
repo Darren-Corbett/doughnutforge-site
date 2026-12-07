@@ -6,12 +6,13 @@ import { expect, test } from "@playwright/test";
 import { execFile } from "node:child_process";
 import { readdirSync, readFileSync } from "node:fs";
 import { promisify } from "node:util";
+import { siteLanguages } from "../../src/i18n/site-languages";
 
 const root = new URL("../../", import.meta.url).pathname;
 const dir = `${root}src/content/legal/privacy/`;
 type Policy = { links: Record<string, string>; strings: Record<string, string> };
 const read = (code: string): Policy => JSON.parse(readFileSync(`${dir}${code}.json`, "utf8"));
-const languages = JSON.parse(readFileSync(`${root}src/i18n/languages.json`, "utf8")).languages as { code: string; path: string }[];
+const languages = siteLanguages;
 const en = read("en");
 const tokens = (s: string) => [...s.matchAll(/\[\[\/?(\w+)\]\]/g)].map((m) => m[0]).join("");
 const ui = async (code: string, key: string): Promise<string> => {

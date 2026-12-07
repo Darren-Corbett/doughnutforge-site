@@ -3,10 +3,11 @@
 // so. count-pages.json lists exactly the sitemap's pages. Build first.
 import { readFileSync } from "node:fs";
 import { expect, test } from "../support/browser";
+import { siteLanguages } from "../../src/i18n/site-languages";
 
 const dist = new URL("../../dist/", import.meta.url).pathname;
 const COUNTER = "https://doughnut-forge-counter.doughnutforge.workers.dev";
-const languages = JSON.parse(readFileSync("src/i18n/languages.json", "utf8")).languages as { code: string; path: string }[];
+const languages = siteLanguages;
 const prefix = (path: string) => (path === "en" ? "" : `/${path}`);
 const ui = async (code: string, key: string): Promise<string> => {
   const own = (await import(`../../src/i18n/ui/${code}.ts`)).default as Record<string, string>;

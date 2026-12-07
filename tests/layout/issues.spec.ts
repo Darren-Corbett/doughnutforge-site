@@ -5,7 +5,7 @@
 // no usernames, avatars or links to anyone's profile.
 import { expect, test } from "../support/browser";
 import { readFileSync } from "node:fs";
-import languageData from "../../src/i18n/languages.json" with { type: "json" };
+import { siteLanguages } from "../../src/i18n/site-languages";
 import { dist } from "../support/site";
 
 type Item = { number: number; slug: string; title: string; question: string; answer: string; url: string };
@@ -14,7 +14,7 @@ const issues = JSON.parse(readFileSync(process.env.ISSUES_FILE ?? `${root}src/da
 const LISTS = { answered: "support/answered/", known: "support/known-issues/" } as const;
 
 // LANGS narrows the run, as in the other layout tests ("en" for English)
-const languages = languageData.languages.filter((l) => !process.env.LANGS || process.env.LANGS.split(",").includes(l.path));
+const languages = siteLanguages.filter((l) => !process.env.LANGS || process.env.LANGS.split(",").includes(l.path));
 const prefix = (l: (typeof languages)[number]) => (l.code === "en" ? "" : `/${l.path}`);
 const FORM = (template: string) => `https://github.com/Darren-Corbett/forge-privacy/issues/new?template=${template}`;
 const sitemap = readFileSync(`${dist}/sitemap-0.xml`, "utf8");

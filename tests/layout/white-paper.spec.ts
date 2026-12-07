@@ -2,7 +2,7 @@
 // first, each "How this is checked" note folded away, and a PDF of the same text
 // to download, served from this site.
 import { existsSync, readdirSync } from "node:fs";
-import languageData from "../../src/i18n/languages.json" with { type: "json" };
+import { siteLanguages } from "../../src/i18n/site-languages";
 import { expect, test } from "../support/browser";
 import { each } from "../support/each";
 import { reached } from "../support/release";
@@ -60,7 +60,7 @@ for (const width of [320, 360])
 // Every language links to the white paper from the footer, Security and
 // Technical details: to its own translation once there is one, otherwise to the
 // English paper, marked as English (hreflang), as the footer does for the blog
-const languages = languageData.languages.filter((l) => !process.env.LANGS || process.env.LANGS.split(",").includes(l.path));
+const languages = siteLanguages.filter((l) => !process.env.LANGS || process.env.LANGS.split(",").includes(l.path));
 const texts = "src/content/white-paper";
 const translated = new Set(existsSync(texts) ? readdirSync(texts).map((f) => f.replace(/\.md$/, "")) : []);
 for (const lang of languages)
@@ -117,7 +117,7 @@ test("white paper: every language's page builds", async ({ request }) => {
   const codes = [...translated];
   expect(codes.length, "paper texts").toBeGreaterThan(1);
   for (const code of codes) {
-    const lang = languageData.languages.find((l) => l.code === code);
+    const lang = siteLanguages.find((l) => l.code === code);
     expect(lang, `${code} is a site language`).toBeTruthy();
     const path = code === "en" ? "/security/white-paper/" : `/${lang!.path}/security/white-paper/`;
     expect((await request.get(path)).status(), path).toBe(200);

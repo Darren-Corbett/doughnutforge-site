@@ -3,7 +3,7 @@
 // structured data names the app as security software and the organisation
 // behind it, and the plain summary line sits under the heading in every language.
 import { expect, test } from "../support/browser";
-import languageData from "../../src/i18n/languages.json" with { type: "json" };
+import { siteLanguages } from "../../src/i18n/site-languages";
 import english from "../../src/i18n/ui/en";
 import { reached, uiNow } from "../support/release";
 
@@ -71,7 +71,7 @@ test("download page and blog posts point at the same Organization", async ({ pag
 });
 
 test("home page: the summary line sits under the heading in every language", async ({ page }) => {
-  for (const lang of languageData.languages) {
+  for (const lang of siteLanguages) {
     const path = lang.code === "en" ? "/" : `/${lang.path}/`;
     await page.goto(path);
     // Once a phone store sells 3.0, the free line comes between them (Home only)
@@ -80,7 +80,7 @@ test("home page: the summary line sits under the heading in every language", asy
 });
 
 test("home page: a plain answer to what Doughnut Forge is, first after the hero, in every language", async ({ page }) => {
-  for (const lang of languageData.languages) {
+  for (const lang of siteLanguages) {
     const path = lang.code === "en" ? "/" : `/${lang.path}/`;
     const own = (await import(`../../src/i18n/ui/${lang.code}.ts`)).default as Record<string, string>;
     await page.goto(path);

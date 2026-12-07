@@ -7,11 +7,11 @@
 // attribute only on span, div and section, so links are wrapped in a span.
 import { type Page } from "@playwright/test";
 import { expect, test } from "../support/browser";
-import languageData from "../../src/i18n/languages.json" with { type: "json" };
+import { siteLanguages } from "../../src/i18n/site-languages";
 import { each } from "../support/each";
 import { platforms } from "../../src/data/stores";
 
-const languages = languageData.languages.filter((l) => !process.env.LANGS || process.env.LANGS.split(",").includes(l.path));
+const languages = siteLanguages.filter((l) => !process.env.LANGS || process.env.LANGS.split(",").includes(l.path));
 const prefix = (l: (typeof languages)[number]) => (l.code === "en" ? "" : `/${l.path}`);
 
 // Every element allowed to carry data-nosnippet, wherever it appears

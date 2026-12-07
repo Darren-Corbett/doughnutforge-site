@@ -9,6 +9,7 @@ import { cpSync, existsSync, mkdtempSync, readdirSync, readFileSync, rmSync } fr
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { promisify } from "node:util";
+import { siteLanguages } from "../../src/i18n/site-languages";
 
 const root = new URL("../../", import.meta.url).pathname;
 const run = promisify(execFile);
@@ -55,7 +56,7 @@ test("every language's preview images are drawn from build-fonts, with no missin
   const result = await makeOg(["--langs", "all", "--out", out]);
   expect(result.output).toContain("every title's characters are in build-fonts");
   expect(result.code, result.output.slice(-2000)).toBe(0);
-  const { languages } = JSON.parse(readFileSync(`${root}src/i18n/languages.json`, "utf8")) as { languages: { code: string; path: string }[] };
+  const languages = siteLanguages;
   for (const lang of languages.filter((l) => l.code !== "en")) {
     const images = readdirSync(join(out, lang.path)).filter((f) => f.endsWith(".png"));
     expect(images.length, `${lang.code} images`).toBeGreaterThanOrEqual(10);
