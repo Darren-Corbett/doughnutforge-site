@@ -135,3 +135,28 @@ test("verify in its technical meaning passes: checking a signature or a key", as
   const result = await check(site({ text, record: { en: { source: sha(text), pdf: sha(PDF) } } }));
   expect(result.code, result.output).toBe(0);
 });
+
+// Earlier versions (step 10): on release day the 3.0 PDFs are copied byte for byte to
+// doughnut-forge-white-paper-3.0-<code>.pdf and their fingerprints recorded in
+// src/data/white-paper-archive.json; an archived PDF that is missing or changed fails
+test("passes when an archived PDF matches its recorded fingerprint", async () => {
+  const dir = site();
+  const OLD = "%PDF-1.7 white paper 3.0";
+  writeFileSync(join(dir, "src/data/white-paper-archive.json"), JSON.stringify({ "3.0": { en: sha(OLD) } }));
+  writeFileSync(join(dir, "dist/security/white-paper/doughnut-forge-white-paper-3.0-en.pdf"), OLD);
+  const result = await check(dir);
+  expect(result.code, result.output).toBe(0);
+});
+
+for (const [what, body] of [
+  ["changed", "%PDF-1.7 something else"],
+  ["missing", null],
+] as const)
+  test(`fails when an archived PDF is ${what}`, async () => {
+    const dir = site();
+    writeFileSync(join(dir, "src/data/white-paper-archive.json"), JSON.stringify({ "3.0": { en: sha("%PDF-1.7 white paper 3.0") } }));
+    if (body !== null) writeFileSync(join(dir, "dist/security/white-paper/doughnut-forge-white-paper-3.0-en.pdf"), body);
+    const result = await check(dir);
+    expect(result.code).not.toBe(0);
+    expect(result.output).toContain("doughnut-forge-white-paper-3.0-en.pdf");
+  });
