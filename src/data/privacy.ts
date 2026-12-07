@@ -11,6 +11,7 @@ export type PolicyKey =
   | "hero"
   | "sec1Title"
   | "sec1Desc"
+  | "sec1Permissions"
   | "sec2Title"
   | "sec2Desc"
   | "sec2Purchase"

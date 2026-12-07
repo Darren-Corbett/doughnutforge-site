@@ -15,12 +15,14 @@ const { lang } = Astro.props;
 const { t } = useStrings(lang.code);
 const { html } = getPolicy(lang.code);
 const held = heldParts();
-// Sections 1 to 5 are one paragraph each, and section 2 adds the in-app purchase
-// line once a phone store sells it; section 6, the website, has several
+// Sections 1 to 5 are one paragraph each; section 1 adds what the app asks
+// permission for from 3.1, and section 2 the in-app purchase line once a phone
+// store sells it; section 6, the website, has several
+const extra: Partial<Record<number, PolicyKey[]>> = { 1: ["sec1Permissions"], 2: ["sec2Purchase"] };
 const sections: { title: PolicyKey; texts: PolicyKey[] }[] = [
   ...[1, 2, 3, 4, 5].map((n) => ({
     title: `sec${n}Title` as PolicyKey,
-    texts: [`sec${n}Desc` as PolicyKey, ...(n === 2 ? (["sec2Purchase"] as PolicyKey[]) : [])].filter((key) => !held.includes(key)),
+    texts: [`sec${n}Desc` as PolicyKey, ...(extra[n] ?? [])].filter((key) => !held.includes(key)),
   })),
   {
     title: "sec6Title",

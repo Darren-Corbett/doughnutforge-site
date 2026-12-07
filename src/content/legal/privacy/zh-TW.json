@@ -14,6 +14,7 @@
     "hero": "<strong>Doughnut Forge App 在您的裝置上運作，不需要帳號，也不使用伺服器。</strong>App 不會收集任何內容：它不會收集、傳輸或儲存您的任何資料，開發者也無法存取這些資料，但您選擇直接傳送的資訊除外（見第 3 節）。本網站另於第 6 節說明。",
     "sec1Title": "1. 資料儲存與刪除",
     "sec1Desc": "Doughnut Forge 產生的所有加密金鑰、<code class=\"k1\">.vltc2</code> 聯絡人卡片和 <code class=\"k2\">.vlt2</code> 檔案僅儲存在您的本機裝置上。除非您自行匯出並分享檔案，否則任何資訊都不會離開您的裝置。在 iPhone、iPad 和 Android 上，如果您開啟 Face ID、Touch ID、指紋解鎖或人臉解鎖，您的密碼會保存在裝置上：存放在 iOS 鑰匙圈中，或以 Android Keystore 金鑰加密。在 iPhone 和 iPad 上，刪除 App 後，iOS 可能仍會將這個已儲存的密碼保留在裝置上。它絕不會包含在備份中，也不會轉移到其他裝置，並會在您下次設定 Doughnut Forge 時被移除。在 Android 上，解除安裝 App 時它會被移除。在 Mac 和 Windows 上，您的身分僅儲存在 App 本身的設定檔中，並以由您的密碼產生的金鑰加密。它絕不會被放入鑰匙圈或認證管理員。解除安裝 App 會移除軟體本身，但不會刪除您儲存在裝置其他位置的檔案。您可以手動刪除這些內容。",
+    "sec1Permissions": "App 只在需要時才要求權限，並用一行字說明原因。它不會要求取用您的照片圖庫：當您在訊息中加入照片或影片時，您在裝置內建的選擇器中挑選，App 只看得到您選取的項目。在 iPhone 和 iPad 上，只有當您點一下拍攝照片或影片時，它才會要求使用相機和麥克風。如果您拒絕，其他功能都能正常使用。除非您自己傳送，否則您選取或拍攝的任何內容都不會離開您的裝置。",
     "sec2Title": "2. App 中的分析與遙測",
     "sec2Desc": "Doughnut Forge App 不包含任何追蹤指令碼、分析引擎或當機報告工具。如果您從 Apple App Store、Microsoft Store 或 Google Play 下載本 App，Apple、Microsoft 或 Google 可能會提供開發者彙總統計資料，例如下載次數和當機統計。這些報告不包含可識別個人身分的資訊。您可以在裝置設定中控制診斷資料的分享。",
     "sec2Purchase": "如果您進行 App 內購買，Apple 或 Google 會依其自身的隱私權政策保留該購買紀錄。開發者不會收到您的檔案、金鑰或聯絡人。",
