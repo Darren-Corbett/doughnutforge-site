@@ -1,5 +1,6 @@
 {
   "androidOnSale": true,
   "storesWith3": ["ios", "android", "mac", "windows"],
-  "v31": false
+  "v31": false,
+  "hello": false
 }
