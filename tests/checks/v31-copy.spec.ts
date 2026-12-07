@@ -45,3 +45,66 @@ for (const [slug, live, next] of [
     expect(text).toContain(live);
     expect(text).toContain(`<Stage from="v31">${next}`);
   });
+
+// The approved everyday lines of 3 December 2026 (step 6d), English exactly; the
+// support warning leaves out the identity backup, as there is no such file (Darren, 7 December)
+const EVERYDAY: Record<string, [string, string]> = {
+  "features.longTerm.text": ["Uses post-quantum encryption, designed to resist attacks from future quantum computers.", "Designed to keep your files private even against future quantum computers."],
+  "support.ask.warning": [
+    "Never attach vault files, identity files, your recovery words, passwords or passphrases, or screenshots that show them.",
+    "Never attach your encrypted files, your recovery words, your password, or screenshots that show any of them.",
+  ],
+  "faq.storage.q": ["Where are my files and keys kept?", "Where are my files kept?"],
+  "faq.storage.a": [
+    "On your device. Your password and keys are never stored on a server or sent across the network. Encrypted files go wherever you choose to save or send them.",
+    "On your device. Your password and identity are never stored on a server or sent over the internet. Encrypted files go wherever you choose to save or send them.",
+  ],
+  "faq.recipient.a": [
+    "Yes. They open it in Doughnut Forge with their own identity. That is what keeps it private: no one without one of the chosen identities can open it.",
+    "Yes. They open it in Doughnut Forge. Only the people you chose can open it, because it is locked to them.",
+  ],
+  "meta.privacy.description": [
+    "How Doughnut Forge handles your data. The app keeps your files and keys on your device and collects nothing. This website keeps only anonymous daily page counts.",
+    "How Doughnut Forge handles your data. The app keeps your files and identity on your device and collects nothing. This website keeps only anonymous daily page counts.",
+  ],
+  "security.quantum.title": ["Encrypt and share privately, with protection designed for the quantum age.", "Built for the long term"],
+  "security.quantum.text": [
+    "Doughnut Forge is designed to resist attacks by future quantum computers, using NIST-standardised post-quantum algorithms alongside classical ones, to protect files and to sign them.",
+    "Doughnut Forge is designed to keep files private even against future quantum computers. It combines newer methods, published as standards, with long-trusted ones.",
+  ],
+  "security.keys.title": ["Your keys stay with you", "Your identity stays with you"],
+  "security.keys.text": [
+    "Your password and keys stay on your device. They are never stored on a server or sent across the network.",
+    "Your password and identity stay on your device. They are never stored on a server or sent over the internet.",
+  ],
+};
+
+test("the approved everyday lines: held until v31, with today's words kept until then", async () => {
+  const en = await strings("en");
+  const stages = await gated();
+  for (const [key, [live, next]] of Object.entries(EVERYDAY)) {
+    expect(stages[key], key).toBe("v31");
+    expect(before("en")[key], key).toBe(live);
+    expect(en[key], key).toBe(next);
+  }
+  // Only one sentence changes in these two answers
+  expect(stages["faq.code.a"]).toBe("v31");
+  expect(en["faq.code.a"]).toMatch(/^With this update, everyone's contact card changed, so everyone's contact code changed once\. It still has 16 characters in four groups\./);
+  expect(stages["faq.quantum.a"]).toBe("v31");
+  expect(en["faq.quantum.a"]).toMatch(/It uses them to lock files and to mark who made them, so the app can show which of your contacts made a file\.$/);
+  expect(before("en")["faq.quantum.a"]).toMatch(/It uses them to lock files, and to sign them, so the app can show which of your contacts made a file\.$/);
+});
+
+for (const [slug, live, next] of [
+  ["how-to-encrypt-a-file-on-your-phone", "Only someone with the right key can turn it back into the file.", "Only the people it was locked for can turn it back into the file."],
+  [
+    "protect-personal-files-from-data-breaches",
+    "Your password and keys are never stored on a server or sent across the network, so there is no Doughnut Forge server holding your files or keys.",
+    "Your password and identity are never stored on a server or sent over the internet, so there is no Doughnut Forge server holding your files.",
+  ],
+  ["protect-personal-files-from-data-breaches", "**It cannot rescue lost keys.**", "**It cannot get you back in without your recovery words.**"],
+] as const)
+  test(`${slug}: "${next.slice(0, 40)}…" comes in at v31`, () => {
+    const text = post(slug);
+    expect(text).toContain(`<Stage until="v31">${live}</Stage><Stage from="v31">${next}</Stage>`);
+  });
