@@ -48,7 +48,7 @@ export default {
     "A Mégse leállítja egy fájl titkosítását vagy visszafejtését, és semmi sem mentődik. Macen és Windowson egy mappát is leállít: a már elkészült fájlok megmaradnak.",
   "home.features.title": "Zárd le az eszközödön. Oszd meg, ahogy szeretnéd.",
   "tabs.files": "Fájlok",
-  "tabs.text": "Szöveg",
+  "tabs.text": "Beszélgetések",
   "home.pricing.title": "Nincs előfizetés.",
   "home.pricing.text": "{free} eszközökön a Doughnut Forge ingyenesen letölthető és használható, beleértve a szövegtitkosítást és minden neked küldött tartalom megnyitását. A fájlok, fotók és videók titkosítása egyszeri vásárlás. {paid} rendszeren a Doughnut Forge fizetős alkalmazás, amelyet egyszer veszel meg a saját áruházában. Az áruház a lakóhelyed szerinti árat mutatja.",
   "download.coming": "Tervezett: {platforms}.",

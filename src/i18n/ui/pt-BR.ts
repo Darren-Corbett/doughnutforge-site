@@ -43,7 +43,7 @@ export default {
   "home.v2.cancel.text": "Cancelar interrompe a criptografia ou a descriptografia de um arquivo, e nada é salvo. No Mac e no Windows, também interrompe uma pasta: os arquivos já concluídos são mantidos.",
   "home.features.title": "Proteja no seu dispositivo. Compartilhe como quiser.",
   "tabs.files": "Arquivos",
-  "tabs.text": "Texto",
+  "tabs.text": "Conversas",
   "home.pricing.title": "Sem assinatura.",
   "home.pricing.text": "No {free}, o Doughnut Forge é gratuito para baixar e usar, incluindo a criptografia de texto e a abertura de tudo o que enviam para você. Criptografar arquivos, fotos e vídeos é uma compra única. {paid} são apps pagos, comprados uma vez em suas lojas. A loja mostra o preço do seu país.",
   "download.coming": "Planejado: {platforms}.",

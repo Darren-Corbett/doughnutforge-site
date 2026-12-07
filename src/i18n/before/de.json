@@ -68,5 +68,6 @@
   "security.keys.text": "Ihr Passwort und Ihre Schlüssel bleiben auf Ihrem Gerät. Sie werden niemals auf einem Server gespeichert oder über das Netzwerk gesendet.",
   "faq.code.a": "Mit diesem Update enthält jede Kontaktkarte neue Schlüssel, deshalb hat sich jeder Kontaktcode einmal geändert. Er hat weiterhin 16 Zeichen in vier Gruppen. Teilen Sie Ihre Kontaktkarte erneut mit den Personen, mit denen Sie schreiben, und vergleichen Sie die Codes erneut, wenn Ihnen ein Kontakt seine neue Karte sendet.",
   "features.cta.text": "Verschlüsseln Sie Dateien und Texte auf Ihrem eigenen Gerät und teilen Sie sie nur mit den Menschen, die Sie auswählen.",
-  "meta.features.title": "Funktionen: Dateien, Ordner und Texte ohne Konto verschlüsseln | Doughnut Forge"
+  "meta.features.title": "Funktionen: Dateien, Ordner und Texte ohne Konto verschlüsseln | Doughnut Forge",
+  "tabs.text": "Texte"
 }

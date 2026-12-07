@@ -68,5 +68,6 @@
   "security.keys.text": "Mật khẩu và khóa của bạn ở trên thiết bị của bạn. Chúng không bao giờ được lưu trữ trên máy chủ hoặc gửi qua mạng.",
   "faq.code.a": "Với bản cập nhật này, thẻ liên hệ của mọi người đều mang khóa mới, nên mã liên hệ của mọi người đã thay đổi một lần. Mã vẫn có 16 ký tự chia thành bốn nhóm. Hãy chia sẻ lại thẻ liên hệ của bạn với những người bạn trao đổi, và so sánh lại mã khi một liên hệ gửi cho bạn thẻ mới của họ.",
   "features.cta.text": "Mã hóa tệp và văn bản ngay trên thiết bị của bạn, và chỉ chia sẻ chúng với những người bạn chọn.",
-  "meta.features.title": "Tính năng: mã hóa tệp, thư mục và văn bản, không cần tài khoản | Doughnut Forge"
+  "meta.features.title": "Tính năng: mã hóa tệp, thư mục và văn bản, không cần tài khoản | Doughnut Forge",
+  "tabs.text": "Văn bản"
 }

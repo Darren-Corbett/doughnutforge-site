@@ -48,7 +48,7 @@ export default {
     "Peruuta lopettaa tiedoston salauksen tai salauksen purun, eikä mitään tallenneta. Macissa ja Windowsissa se lopettaa myös kansion käsittelyn: jo valmiit tiedostot säilyvät.",
   "home.features.title": "Lukitse se laitteellasi. Jaa se haluamallasi tavalla.",
   "tabs.files": "Tiedostot",
-  "tabs.text": "Teksti",
+  "tabs.text": "Keskustelut",
   "home.pricing.title": "Ei tilausta.",
   "home.pricing.text": "{free} -laitteissa Doughnut Forgen lataaminen ja käyttö on maksutonta, mukaan lukien tekstin salaus ja kaiken sinulle lähetetyn avaaminen. Tiedostojen, kuvien ja videoiden salaaminen on kertaostos. {paid} ovat maksullisia sovelluksia, jotka ostetaan kerran omista kaupoistaan. Kauppa näyttää hinnan asuinmaasi mukaan.",
   "download.coming": "Suunnitteilla: {platforms}.",

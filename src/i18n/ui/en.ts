@@ -56,7 +56,7 @@ export default {
 
   "home.features.title": "Lock it on your device. Share it any way you like.",
   "tabs.files": "Files",
-  "tabs.text": "Text",
+  "tabs.text": "Chats",
 
   "home.pricing.title": "No subscription.",
   "home.pricing.text": "On {free}, Doughnut Forge is free to download and use, including text encryption and opening anything sent to you. Encrypting files, photos and videos is a one-time purchase. {paid} are paid apps, bought once in their stores. The store shows the price where you live.",

@@ -68,5 +68,6 @@
   "security.keys.text": "Parolanız ve anahtarlarınız cihazınızda kalır. Asla bir sunucuda saklanmaz veya ağ üzerinden gönderilmez.",
   "faq.code.a": "Bu güncellemeyle herkesin kişi kartı yeni anahtarlar taşıyor, bu yüzden herkesin kişi kodu bir kez değişti. Kod hâlâ dört gruptan oluşan 16 karakterdir. Kişi kartınızı yazıştığınız kişilerle yeniden paylaşın ve bir kişi size yeni kartını gönderdiğinde kodları yeniden karşılaştırın.",
   "features.cta.text": "Dosyaları ve metinleri kendi cihazınızda şifreleyin ve yalnızca seçtiğiniz kişilerle paylaşın.",
-  "meta.features.title": "Özellikler: hesap olmadan dosya, klasör ve metin şifreleme | Doughnut Forge"
+  "meta.features.title": "Özellikler: hesap olmadan dosya, klasör ve metin şifreleme | Doughnut Forge",
+  "tabs.text": "Metin"
 }

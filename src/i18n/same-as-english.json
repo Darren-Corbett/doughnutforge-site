@@ -26,7 +26,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "tabs.text"
   ],
   "nl": [
     "press.facts.website",
@@ -53,7 +54,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "tabs.text"
   ],
   "da": [
     "nav.download",
@@ -74,7 +76,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "tabs.text"
   ],
   "tr": [
     "press.shots.label",
@@ -384,7 +387,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "tabs.text"
   ],
   "es-MX": [
     "technical.encryption.nonces.label",
@@ -402,7 +406,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "tabs.text"
   ],
   "pt-BR": [
     "technical.encryption.nonces.label",

@@ -68,5 +68,6 @@
   "security.keys.text": "Twoje hasło i klucze pozostają na Twoim urządzeniu. Nigdy nie są przechowywane na serwerze ani przesyłane przez sieć.",
   "faq.code.a": "W tej aktualizacji karta kontaktowa każdej osoby zawiera nowe klucze, więc kod kontaktu każdej osoby zmienił się jeden raz. Nadal ma 16 znaków w czterech grupach. Udostępnij ponownie swoją kartę kontaktową osobom, z którymi korespondujesz, i ponownie porównaj kody, gdy kontakt prześle Ci swoją nową kartę.",
   "features.cta.text": "Szyfruj pliki i tekst na własnym urządzeniu i udostępniaj je tylko wybranym osobom.",
-  "meta.features.title": "Funkcje: szyfruj pliki, foldery i tekst bez konta | Doughnut Forge"
+  "meta.features.title": "Funkcje: szyfruj pliki, foldery i tekst bez konta | Doughnut Forge",
+  "tabs.text": "Tekst"
 }

@@ -47,7 +47,7 @@ export default {
     "Hủy dừng việc mã hóa hoặc giải mã một tệp, và không có gì được lưu. Trên Mac và Windows, Hủy cũng dừng một thư mục: các tệp đã xong được giữ lại.",
   "home.features.title": "Khóa tệp ngay trên thiết bị của bạn. Chia sẻ theo cách bạn muốn.",
   "tabs.files": "Tệp",
-  "tabs.text": "Văn bản",
+  "tabs.text": "Đoạn chat",
   "home.pricing.title": "Không có gói đăng ký.",
   "home.pricing.text": "Trên {free}, bạn có thể tải xuống và sử dụng Doughnut Forge miễn phí, bao gồm mã hóa văn bản và mở mọi thứ được gửi cho bạn. Mã hóa tệp, ảnh và video là giao dịch mua một lần. {paid} là ứng dụng trả phí, được mua một lần trong cửa hàng của từng nền tảng. Cửa hàng hiển thị giá theo nơi bạn sống.",
   "download.coming": "Đã lên kế hoạch: {platforms}.",

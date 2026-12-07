@@ -68,5 +68,6 @@
   "security.keys.text": "Ditt lösenord och dina nycklar stannar på din enhet. De sparas aldrig på en server och skickas aldrig över nätverket.",
   "faq.code.a": "Med den här uppdateringen har allas kontaktkort nya nycklar, så allas kontaktkod har ändrats en gång. Den har fortfarande 16 tecken i fyra grupper. Dela ditt kontaktkort igen med dem du skriver med, och jämför koderna igen när en kontakt skickar sitt nya kort till dig.",
   "features.cta.text": "Kryptera filer och text på din egen enhet och dela dem bara med dem du väljer.",
-  "meta.features.title": "Funktioner: kryptera filer, mappar och text utan konto | Doughnut Forge"
+  "meta.features.title": "Funktioner: kryptera filer, mappar och text utan konto | Doughnut Forge",
+  "tabs.text": "Texter"
 }

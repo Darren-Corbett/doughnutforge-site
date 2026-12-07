@@ -68,5 +68,6 @@
   "security.keys.text": "La tua password e le tue chiavi restano sul tuo dispositivo. Non vengono mai archiviate su un server o inviate attraverso la rete.",
   "faq.code.a": "Con questo aggiornamento, la scheda contatto di ognuno contiene nuove chiavi, quindi il codice contatto di ognuno è cambiato una volta. Ha ancora 16 caratteri in quattro gruppi. Condividi di nuovo la tua scheda contatto con le persone con cui scrivi e confronta di nuovo i codici quando un contatto ti invia la sua nuova scheda.",
   "features.cta.text": "Crittografa file e testo sul tuo dispositivo e condividili solo con le persone che scegli.",
-  "meta.features.title": "Funzioni: crittografa file, cartelle e testo senza account | Doughnut Forge"
+  "meta.features.title": "Funzioni: crittografa file, cartelle e testo senza account | Doughnut Forge",
+  "tabs.text": "Testo"
 }

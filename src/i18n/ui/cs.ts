@@ -48,7 +48,7 @@ export default {
     "Zrušit zastaví šifrování nebo dešifrování souboru a nic se neuloží. Na Macu a ve Windows zastaví i složku: už hotové soubory zůstanou.",
   "home.features.title": "Zamkněte je ve svém zařízení. Sdílejte je, jak chcete.",
   "tabs.files": "Soubory",
-  "tabs.text": "Texty",
+  "tabs.text": "Chaty",
   "home.pricing.title": "Žádné předplatné.",
   "home.pricing.text": "Na zařízeních {free} je Doughnut Forge zdarma ke stažení i používání, včetně šifrování textu a otevírání všeho, co vám někdo pošle. Šifrování souborů, fotek a videí je jednorázový nákup. Verze pro {paid} jsou placené aplikace, které se kupují jednou ve vlastních obchodech. Obchod ukazuje cenu pro vaši zemi.",
   "download.coming": "Plánováno: {platforms}.",

@@ -68,5 +68,6 @@
   "security.keys.text": "Tu contraseña y tus claves se quedan en tu dispositivo. Nunca se almacenan en un servidor ni se envían a través de la red.",
   "faq.code.a": "Con esta actualización, la tarjeta de contacto de cada persona lleva claves nuevas, así que el código de contacto de todos ha cambiado una vez. Sigue teniendo 16 caracteres en cuatro grupos. Vuelve a compartir tu tarjeta de contacto con las personas con las que te escribes y vuelve a comparar los códigos cuando un contacto te envíe su nueva tarjeta.",
   "features.cta.text": "Cifra archivos y texto en tu propio dispositivo, y compártelos solo con las personas que elijas.",
-  "meta.features.title": "Funciones: cifra archivos, carpetas y texto sin cuenta | Doughnut Forge"
+  "meta.features.title": "Funciones: cifra archivos, carpetas y texto sin cuenta | Doughnut Forge",
+  "tabs.text": "Texto"
 }

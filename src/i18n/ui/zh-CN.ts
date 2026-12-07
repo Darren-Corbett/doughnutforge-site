@@ -43,7 +43,7 @@ export default {
   "home.v2.cancel.text": "“取消”会停止加密或解密文件，不会保存任何内容。在 Mac 和 Windows 上，它也可以停止处理文件夹：已完成的文件会保留。",
   "home.features.title": "在设备上锁定，用任何方式分享。",
   "tabs.files": "文件",
-  "tabs.text": "文本",
+  "tabs.text": "聊天",
   "home.pricing.title": "无需订阅。",
   "home.pricing.text": "在 {free} 上，Doughnut Forge 可免费下载和使用，包括文本加密以及打开发送给您的任何内容。加密文件、照片和视频是一次性购买。{paid} 版是付费应用，在各自的商店购买一次。商店会显示您所在地区的价格。",
   "download.coming": "计划中：{platforms}。",

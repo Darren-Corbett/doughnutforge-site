@@ -46,7 +46,7 @@ export default {
     "Avbryt stoppar kryptering eller dekryptering av en fil, och inget sparas. På Mac och Windows stoppar det även en mapp: de filer som redan är klara behålls.",
   "home.features.title": "Lås det på din enhet. Dela det hur du vill.",
   "tabs.files": "Filer",
-  "tabs.text": "Texter",
+  "tabs.text": "Chattar",
   "home.pricing.title": "Ingen prenumeration.",
   "home.pricing.text": "På {free} är Doughnut Forge gratis att ladda ned och använda, inklusive textkryptering och öppning av allt som skickas till dig. Att kryptera filer, foton och videor är ett engångsköp. {paid} är betalda appar, köpta en gång i sina egna butiker. Butiken visar priset där du bor.",
   "download.coming": "Planerad: {platforms}.",

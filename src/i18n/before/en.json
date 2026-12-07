@@ -68,5 +68,6 @@
   "security.keys.text": "Your password and keys stay on your device. They are never stored on a server or sent across the network.",
   "faq.code.a": "With this update, everyone's contact card carries new keys, so everyone's contact code changed once. It still has 16 characters in four groups. Share your contact card again with the people you write to, and compare codes again when a contact sends you their new card.",
   "features.cta.text": "Encrypt files and text on your own device, and share them only with the people you choose.",
-  "meta.features.title": "Features: encrypt files, folders and text without an account | Doughnut Forge"
+  "meta.features.title": "Features: encrypt files, folders and text without an account | Doughnut Forge",
+  "tabs.text": "Text"
 }

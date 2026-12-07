@@ -68,5 +68,6 @@
   "security.keys.text": "Uw wachtwoord en sleutels blijven op uw apparaat. Ze worden nooit opgeslagen op een server of verzonden via het netwerk.",
   "faq.code.a": "Met deze update bevat ieders contactkaart nieuwe sleutels, dus ieders contactcode is één keer veranderd. De code heeft nog steeds 16 tekens in vier groepen. Deel uw contactkaart opnieuw met de mensen met wie u berichten uitwisselt, en vergelijk de codes opnieuw wanneer u van een contact een nieuwe kaart ontvangt.",
   "features.cta.text": "Versleutel bestanden en tekst op uw eigen apparaat, en deel ze alleen met de mensen die u kiest.",
-  "meta.features.title": "Functies: bestanden, mappen en tekst versleutelen zonder account | Doughnut Forge"
+  "meta.features.title": "Functies: bestanden, mappen en tekst versleutelen zonder account | Doughnut Forge",
+  "tabs.text": "Tekst"
 }

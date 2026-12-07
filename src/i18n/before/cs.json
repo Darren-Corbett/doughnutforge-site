@@ -68,5 +68,6 @@
   "security.keys.text": "Vaše heslo a klíče zůstávají ve vašem zařízení. Nikdy se neukládají na server ani se neposílají po síti.",
   "faq.code.a": "S touto aktualizací nese kontaktní karta každého nové klíče, takže se kód kontaktu každého jednou změnil. Stále má 16 znaků ve čtyřech skupinách. Znovu sdílejte svou kontaktní kartu s lidmi, se kterými si píšete, a až vám kontakt pošle svou novou kartu, znovu porovnejte kódy.",
   "features.cta.text": "Šifrujte soubory a text ve vlastním zařízení a sdílejte je jen s lidmi, které si vyberete.",
-  "meta.features.title": "Funkce: šifrujte soubory, složky a text bez účtu | Doughnut Forge"
+  "meta.features.title": "Funkce: šifrujte soubory, složky a text bez účtu | Doughnut Forge",
+  "tabs.text": "Texty"
 }

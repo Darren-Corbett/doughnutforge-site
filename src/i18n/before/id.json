@@ -68,5 +68,6 @@
   "security.keys.text": "Kata sandi dan kunci Anda tetap berada di perangkat Anda. Keduanya tidak pernah disimpan di server atau dikirim melalui jaringan.",
   "faq.code.a": "Dengan pembaruan ini, kartu kontak setiap orang membawa kunci baru, sehingga kode kontak setiap orang berubah satu kali. Kode ini tetap terdiri dari 16 karakter dalam empat kelompok. Bagikan lagi kartu kontak Anda kepada orang-orang yang berkirim pesan dengan Anda, dan bandingkan lagi kodenya saat kontak mengirimi Anda kartu barunya.",
   "features.cta.text": "Enkripsi file dan teks di perangkat Anda sendiri, dan bagikan hanya kepada orang yang Anda pilih.",
-  "meta.features.title": "Fitur: enkripsi file, folder, dan teks tanpa akun | Doughnut Forge"
+  "meta.features.title": "Fitur: enkripsi file, folder, dan teks tanpa akun | Doughnut Forge",
+  "tabs.text": "Teks"
 }

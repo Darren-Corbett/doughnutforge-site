@@ -45,7 +45,7 @@ export default {
     "Batal menghentikan enkripsi atau dekripsi file, dan tidak ada yang disimpan. Di Mac dan Windows, Batal juga menghentikan folder: file yang sudah selesai tetap ada.",
   "home.features.title": "Kunci file di perangkat Anda. Bagikan dengan cara apa pun.",
   "tabs.files": "File",
-  "tabs.text": "Teks",
+  "tabs.text": "Chat",
   "home.pricing.title": "Tanpa langganan.",
   "home.pricing.text": "Di {free}, Doughnut Forge gratis diunduh dan digunakan, termasuk enkripsi teks dan membuka apa pun yang dikirim kepada Anda. Mengenkripsi file, foto, dan video adalah pembelian satu kali. {paid} adalah aplikasi berbayar, dibeli sekali di tokonya masing-masing. Toko menampilkan harga untuk negara tempat Anda tinggal.",
   "download.coming": "Direncanakan: {platforms}.",

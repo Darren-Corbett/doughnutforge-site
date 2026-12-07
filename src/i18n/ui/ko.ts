@@ -45,7 +45,7 @@ export default {
     "취소를 누르면 파일 암호화나 복호화가 중지되고 아무것도 저장되지 않습니다. Mac과 Windows에서는 폴더 작업도 중지할 수 있으며, 이미 완료된 파일은 유지됩니다.",
   "home.features.title": "기기에서 잠그고, 원하는 방법으로 공유하세요.",
   "tabs.files": "파일",
-  "tabs.text": "텍스트",
+  "tabs.text": "채팅",
   "home.pricing.title": "구독은 없습니다.",
   "home.pricing.text": "{free}에서는 텍스트 암호화와 전송받은 모든 항목 열기를 포함해 Doughnut Forge를 무료로 다운로드하고 사용할 수 있습니다. 파일, 사진, 동영상 암호화는 1회 구입입니다. {paid}용 앱은 유료 앱이며, 각 스토어에서 한 번 구입합니다. 가격은 거주 지역의 스토어에 표시됩니다.",
   "download.coming": "계획 중: {platforms}.",

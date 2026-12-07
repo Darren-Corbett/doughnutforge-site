@@ -68,5 +68,6 @@
   "security.keys.text": "A jelszavad és a kulcsaid a te eszközödön maradnak. Soha nem kerülnek szerverre, és nem mennek át a hálózaton.",
   "faq.code.a": "Ezzel a frissítéssel mindenki névjegykártyája új kulcsokat kapott, ezért mindenki névjegykódja egyszer megváltozott. Továbbra is 16 karakterből áll, négy csoportban. Oszd meg újra a névjegykártyádat azokkal, akikkel levelezel, és hasonlítsd össze újra a kódokat, amikor egy kapcsolatod elküldi az új kártyáját.",
   "features.cta.text": "Titkosíts fájlokat és szöveget a saját eszközödön, és csak azokkal oszd meg őket, akiket te választasz.",
-  "meta.features.title": "Funkciók: fájlok, mappák és szöveg titkosítása fiók nélkül | Doughnut Forge"
+  "meta.features.title": "Funkciók: fájlok, mappák és szöveg titkosítása fiók nélkül | Doughnut Forge",
+  "tabs.text": "Szöveg"
 }

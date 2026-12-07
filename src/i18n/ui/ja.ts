@@ -44,7 +44,7 @@ export default {
   "home.v2.cancel.text": "「キャンセル」でファイルの暗号化や復号を止められ、何も保存されません。MacとWindowsでは、フォルダの処理も止められます。完了済みのファイルは残ります。",
   "home.features.title": "デバイス上でロック。共有の方法は自由です。",
   "tabs.files": "ファイル",
-  "tabs.text": "テキスト",
+  "tabs.text": "チャット",
   "home.pricing.title": "サブスクリプションはありません。",
   "home.pricing.text": "{free} では、テキストの暗号化や送られてきたものを開くことも含めて、Doughnut Forge を無料でダウンロードして使えます。ファイル、写真、ビデオの暗号化は1回限りの購入です。{paid} は有料アプリで、それぞれのストアで一度購入します。価格はお住まいの地域のストアに表示されます。",
   "download.coming": "計画中：{platforms}。",

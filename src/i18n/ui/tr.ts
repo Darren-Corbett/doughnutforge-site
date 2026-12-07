@@ -45,7 +45,7 @@ export default {
     "İptal, bir dosyanın şifrelenmesini veya şifresinin çözülmesini durdurur ve hiçbir şey kaydedilmez. Mac ve Windows'ta bir klasör işlemini de durdurur: tamamlanmış dosyalar kalır.",
   "home.features.title": "Cihazınızda kilitleyin. İstediğiniz gibi paylaşın.",
   "tabs.files": "Dosyalar",
-  "tabs.text": "Metin",
+  "tabs.text": "Sohbetler",
   "home.pricing.title": "Abonelik yok.",
   "home.pricing.text": "{free} cihazlarda Doughnut Forge, metin şifreleme ve size gönderilen her şeyi açma dahil, ücretsiz indirilip kullanılabilir. Dosya, fotoğraf ve videoları şifrelemek tek seferlik bir satın alımdır. {paid} sürümleri ücretli uygulamalardır ve kendi mağazalarından bir kez satın alınır. Mağaza, yaşadığınız yerdeki fiyatı gösterir.",
   "download.coming": "Planlanıyor: {platforms}.",

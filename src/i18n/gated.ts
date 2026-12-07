@@ -138,4 +138,7 @@ export const gated: Partial<Record<UiKey, Stage>> = {
 
   // 3.1: files and messages (Darren, 3 December 2026)
   "meta.features.title": "v31",
+
+  // 3.1: the tab is named as the app names it (app side, 7 December 2026, final)
+  "tabs.text": "v31",
 };

@@ -43,7 +43,7 @@ export default {
   "home.v2.cancel.text": "Abbrechen stoppt das Verschlüsseln oder Entschlüsseln einer Datei, und es wird nichts gespeichert. Auf Mac und Windows stoppt es auch einen Ordner: Die bereits fertigen Dateien bleiben erhalten.",
   "home.features.title": "Auf Ihrem Gerät verschlüsseln. Teilen, wie Sie möchten.",
   "tabs.files": "Dateien",
-  "tabs.text": "Texte",
+  "tabs.text": "Chats",
   "home.pricing.title": "Kein Abo.",
   "home.pricing.text": "Auf {free} können Sie Doughnut Forge kostenlos laden und nutzen, einschließlich Textverschlüsselung und Öffnen von allem, was Ihnen gesendet wird. Das Verschlüsseln von Dateien, Fotos und Videos ist ein einmaliger Kauf. {paid} sind kostenpflichtige Apps, einmal gekauft im jeweiligen Store. Der Store zeigt den Preis für Ihr Land.",
   "download.coming": "Geplant: {platforms}.",

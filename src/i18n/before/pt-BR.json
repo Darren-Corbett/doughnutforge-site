@@ -68,5 +68,6 @@
   "security.keys.text": "Sua senha e chaves ficam no seu dispositivo. Elas nunca são armazenadas em um servidor ou enviadas pela rede.",
   "faq.code.a": "Com esta atualização, o cartão de contato de todo mundo passou a ter novas chaves, então o código de contato de todo mundo mudou uma vez. Ele continua com 16 caracteres em quatro grupos. Compartilhe de novo seu cartão de contato com as pessoas com quem você troca mensagens e compare os códigos de novo quando um contato enviar o novo cartão dele.",
   "features.cta.text": "Criptografe arquivos e textos no seu próprio dispositivo e compartilhe só com as pessoas que você escolher.",
-  "meta.features.title": "Recursos: criptografe arquivos, pastas e textos sem conta | Doughnut Forge"
+  "meta.features.title": "Recursos: criptografe arquivos, pastas e textos sem conta | Doughnut Forge",
+  "tabs.text": "Texto"
 }

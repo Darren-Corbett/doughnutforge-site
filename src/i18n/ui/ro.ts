@@ -45,7 +45,7 @@ export default {
     "Anulează oprește criptarea sau decriptarea unui fișier și nu se salvează nimic. Pe Mac și Windows, oprește și un dosar: fișierele deja terminate se păstrează.",
   "home.features.title": "Blochează-le pe dispozitivul tău. Partajează-le cum vrei.",
   "tabs.files": "Fișiere",
-  "tabs.text": "Texte",
+  "tabs.text": "Conversații",
   "home.pricing.title": "Fără abonament.",
   "home.pricing.text": "Pe dispozitivele {free}, Doughnut Forge este gratuit de descărcat și de folosit, inclusiv criptarea textului și deschiderea a tot ce ți se trimite. Criptarea fișierelor, fotografiilor și videoclipurilor este o achiziție unică. Versiunile pentru {paid} sunt aplicații cu plată, cumpărate o dată din magazinele lor. Magazinul arată prețul pentru țara ta.",
   "download.coming": "Planificat: {platforms}.",

@@ -43,7 +43,7 @@ export default {
   "home.v2.cancel.text": "Annuler arrête le chiffrement ou le déchiffrement d'un fichier, et rien n'est enregistré. Sur Mac et Windows, il arrête aussi un dossier : les fichiers déjà terminés sont conservés.",
   "home.features.title": "Verrouillez-les sur votre appareil. Partagez-les comme vous le souhaitez.",
   "tabs.files": "Fichiers",
-  "tabs.text": "Texte",
+  "tabs.text": "Messages",
   "home.pricing.title": "Sans abonnement.",
   "home.pricing.text": "Sur {free}, Doughnut Forge est gratuit à télécharger et à utiliser, y compris le chiffrement de texte et l’ouverture de tout ce qui vous est envoyé. Le chiffrement de fichiers, photos et vidéos est un achat unique. {paid} sont des apps payantes, achetées une fois dans leur boutique. La boutique affiche le prix de votre pays.",
   "download.coming": "Prévu : {platforms}.",

@@ -46,7 +46,7 @@ export default {
     "Annuller stopper kryptering eller dekryptering af en fil, og intet bliver gemt. På Mac og Windows stopper den også en mappe: de filer, der allerede er færdige, bliver beholdt.",
   "home.features.title": "Lås det på din enhed. Del det, som du vil.",
   "tabs.files": "Filer",
-  "tabs.text": "Tekst",
+  "tabs.text": "Chats",
   "home.pricing.title": "Intet abonnement.",
   "home.pricing.text": "På {free} er Doughnut Forge gratis at hente og bruge, inklusive tekstkryptering og åbning af alt, der sendes til dig. Kryptering af filer, fotos og videoer er et engangskøb. {paid} er betalte apps, købt én gang i deres egne butikker. Butikken viser prisen, der hvor du bor.",
   "download.coming": "Planlagt: {platforms}.",

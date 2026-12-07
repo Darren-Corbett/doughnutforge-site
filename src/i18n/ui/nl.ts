@@ -43,7 +43,7 @@ export default {
   "home.v2.cancel.text": "Annuleren stopt het versleutelen of ontsleutelen van een bestand, en er wordt niets bewaard. Op Mac en Windows stopt het ook een map: de al voltooide bestanden blijven bewaard.",
   "home.features.title": "Vergrendel het op uw apparaat. Deel het zoals u wilt.",
   "tabs.files": "Bestanden",
-  "tabs.text": "Tekst",
+  "tabs.text": "Chats",
   "home.pricing.title": "Geen abonnement.",
   "home.pricing.text": "Op {free} is Doughnut Forge gratis te downloaden en te gebruiken, inclusief tekstversleuteling en het openen van alles wat naar u is gestuurd. Het versleutelen van bestanden, foto’s en video’s is een eenmalige aankoop. {paid} zijn betaalde apps, één keer gekocht in hun eigen store. De store toont de prijs voor uw land.",
   "download.coming": "Gepland: {platforms}.",

@@ -47,7 +47,7 @@ export default {
     "Anuluj zatrzymuje szyfrowanie lub odszyfrowywanie pliku i nic nie zostaje zapisane. Na Macu i w Windows zatrzymuje też folder: już ukończone pliki zostają.",
   "home.features.title": "Zablokuj na urządzeniu. Udostępnij, jak chcesz.",
   "tabs.files": "Pliki",
-  "tabs.text": "Tekst",
+  "tabs.text": "Czaty",
   "home.pricing.title": "Bez subskrypcji.",
   "home.pricing.text": "Na urządzeniach {free} Doughnut Forge można bezpłatnie pobrać i używać, w tym szyfrować tekst i otwierać wszystko, co ktoś Ci wyśle. Szyfrowanie plików, zdjęć i filmów to jednorazowy zakup. {paid} to płatne aplikacje, kupowane raz w ich własnych sklepach. Sklep pokazuje cenę dla Twojego kraju.",
   "download.coming": "Planowane: {platforms}.",

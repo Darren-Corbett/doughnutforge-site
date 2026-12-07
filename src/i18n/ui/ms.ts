@@ -47,7 +47,7 @@ export default {
     "Batal menghentikan penyulitan atau penyahsulitan fail, dan tiada apa-apa disimpan. Pada Mac dan Windows, ia juga menghentikan folder: fail yang sudah siap dikekalkan.",
   "home.features.title": "Kunci fail pada peranti anda. Kongsi mengikut cara anda.",
   "tabs.files": "Fail",
-  "tabs.text": "Teks",
+  "tabs.text": "Chat",
   "home.pricing.title": "Tiada langganan.",
   "home.pricing.text": "Pada {free}, Doughnut Forge percuma untuk dimuat turun dan digunakan, termasuk penyulitan teks dan membuka apa sahaja yang dihantar kepada anda. Menyulitkan fail, foto dan video ialah pembelian sekali sahaja. {paid} ialah aplikasi berbayar, dibeli sekali di kedai masing-masing. Kedai menunjukkan harga untuk negara tempat anda tinggal.",
   "download.coming": "Dirancang: {platforms}.",

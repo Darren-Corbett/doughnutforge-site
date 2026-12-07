@@ -68,5 +68,6 @@
   "security.keys.text": "Salasanasi ja avaimesi pysyvät laitteellasi. Niitä ei koskaan tallenneta palvelimelle tai lähetetä verkkoon.",
   "faq.code.a": "Tämän päivityksen myötä jokaisen yhteystietokortissa on uudet avaimet, joten jokaisen yhteystietokoodi muuttui kerran. Siinä on edelleen 16 merkkiä neljässä ryhmässä. Jaa yhteystietokorttisi uudelleen niille, joiden kanssa viestit, ja vertaa koodeja uudelleen, kun yhteystieto lähettää sinulle uuden korttinsa.",
   "features.cta.text": "Salaa tiedostot ja tekstit omalla laitteellasi ja jaa ne vain valitsemillesi ihmisille.",
-  "meta.features.title": "Ominaisuudet: salaa tiedostot, kansiot ja tekstit ilman tiliä | Doughnut Forge"
+  "meta.features.title": "Ominaisuudet: salaa tiedostot, kansiot ja tekstit ilman tiliä | Doughnut Forge",
+  "tabs.text": "Teksti"
 }

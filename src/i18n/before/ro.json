@@ -68,5 +68,6 @@
   "security.keys.text": "Parola și cheile tale rămân pe dispozitivul tău. Nu sunt niciodată stocate pe un server și nu sunt trimise prin rețea.",
   "faq.code.a": "Cu această actualizare, cardul de contact al fiecăruia conține chei noi, așa că și codul de contact al fiecăruia s-a schimbat o dată. Are în continuare 16 caractere, în patru grupuri. Partajează din nou cardul tău de contact cu persoanele cu care corespondezi și compară din nou codurile când un contact îți trimite noul său card.",
   "features.cta.text": "Criptează fișiere și text pe propriul dispozitiv și partajează-le doar cu oamenii pe care îi alegi.",
-  "meta.features.title": "Funcții: criptează fișiere, dosare și text fără cont | Doughnut Forge"
+  "meta.features.title": "Funcții: criptează fișiere, dosare și text fără cont | Doughnut Forge",
+  "tabs.text": "Texte"
 }

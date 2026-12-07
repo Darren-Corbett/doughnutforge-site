@@ -43,7 +43,7 @@ export default {
   "home.v2.cancel.text": "Cancelar detiene el cifrado o descifrado de un archivo, y no se guarda nada. En Mac y Windows, también detiene una carpeta: los archivos ya terminados se conservan.",
   "home.features.title": "Bloquéalo en tu dispositivo. Compártelo como quieras.",
   "tabs.files": "Archivos",
-  "tabs.text": "Texto",
+  "tabs.text": "Chats",
   "home.pricing.title": "Sin suscripción.",
   "home.pricing.text": "En {free}, Doughnut Forge es gratis para descargar y usar, incluidos el cifrado de texto y la apertura de todo lo que te envíen. Cifrar archivos, fotos y videos es una compra única. {paid} son apps de pago, que se compran una vez en sus tiendas. La tienda muestra el precio de tu país.",
   "download.coming": "Planeado: {platforms}.",
