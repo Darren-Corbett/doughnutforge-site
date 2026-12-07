@@ -48,5 +48,14 @@
   "security.audit.title": "尚未经过审计",
   "technical.text.title": "将加密消息复制为文本",
   "technical.text.intro": "加密消息是纯文本：位于 BEGIN FORGE ENCLAVE 行和 END FORGE ENCLAVE 行之间的标准 Base64。它可以粘贴到电子邮件、聊天或帖子中。",
-  "home.specimen.cipherLabel": "同一条笔记加密后的样子：无法阅读的随机字符。"
+  "home.specimen.cipherLabel": "同一条笔记加密后的样子：无法阅读的随机字符。",
+  "roadmap.v31.check": "用您自己传递的简短代码验证一次联系人，就能确认对方确实是本人。",
+  "roadmap.v31.layer": "此后，您发给对方的一切都会加上第二把锁。这把锁通过应用现有的加密来设置。",
+  "roadmap.v32.text": "分片，以及不断变化的密钥。",
+  "roadmap.v32.messages": "如果您愿意，可以把一条消息分成三片，通过不同途径发送。只要这些分片分开传送，即使有一天加密被破解，消息仍然保持私密。",
+  "roadmap.v32.files": "将文件分成三片，保存在不同的设备上。只要这些分片分开存放，文件也同样保持私密。",
+  "roadmap.v32.keys": "发给已验证联系人的消息使用不断变化的密钥，因此即使您的身份密钥日后被盗，记录下这些消息的人仍然无法读取。",
+  "roadmap.v32.proof": "在与已验证联系人的一对一对话中，消息会向你们两人证明是谁发送的，而不会向其他任何人证明。",
+  "roadmap.v32.forget": "让您的设备在您选择的时间过后忘记与已验证联系人之间的消息。",
+  "roadmap.v33.text": "这一版本着重于稳固，而非新功能。"
 }

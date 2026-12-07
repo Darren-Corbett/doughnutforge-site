@@ -19,9 +19,13 @@ export const roadmapStatuses: RoadmapStatus[] = ["shipped", "next", "then", "lat
 // formerly 3.2), 4.0 (the terminal tool) and 4.1 (groups, formerly 3.3), each with a
 // summary line. Until then the new format and Android ship by stage (src/data/stages.ts).
 const v3 = reached("live3");
+// On release day (v31): 3.1 shipped, 3.2 next, the new 3.3 then, and the old 3.3, the
+// security review, later as 3.4 with its words unchanged (Darren, 3 and 6 December 2026).
+// Until then the roadmap of 30 November stays as it is (src/i18n/gated.ts).
+const v31 = reached("v31");
 
 /** Anchors on single points, so other pages can link to them */
-export const pointIds: Partial<Record<UiKey, string>> = { "roadmap.v33.review": "security-review" };
+export const pointIds: Partial<Record<UiKey, string>> = { "roadmap.v34.review": "security-review" };
 
 /** Where the audit line on the Security and Technical details pages links: the security review once it is on the roadmap */
 export const securityReviewPath = v3 ? "roadmap/#security-review" : "roadmap/";
@@ -32,20 +36,31 @@ const V3: RoadmapItem = {
   points: ["roadmap.v3.android", "roadmap.v3.free", "roadmap.v3.format", "roadmap.v3.sender", "roadmap.v3.sealed", "roadmap.v3.cards", "roadmap.v3.older"],
 };
 
+const V31: RoadmapItem = {
+  status: v31 ? "shipped" : "next",
+  title: "roadmap.v31.title",
+  text: "roadmap.v31.text",
+  points: ["roadmap.v31.rtl", "roadmap.v31.messages", "roadmap.v31.unlocked", "roadmap.v31.check", "roadmap.v31.layer"],
+};
+
+const V32: RoadmapItem = {
+  status: v31 ? "next" : "then",
+  title: "roadmap.v32.title",
+  text: "roadmap.v32.text",
+  points: ["roadmap.v32.messages", "roadmap.v32.files", "roadmap.v32.keys", "roadmap.v32.proof", "roadmap.v32.forget"],
+};
+
+const SECURITY_REVIEW: UiKey[] = ["roadmap.v34.review", "roadmap.v34.fixes", "roadmap.v34.paper"];
+
+const V33_AND_V34: RoadmapItem[] = [
+  { status: "then", title: "roadmap.v33.title", text: "roadmap.v33.text", points: ["roadmap.v33.list", "roadmap.v33.storage", "roadmap.v33.cloud", "roadmap.v33.shareSheet"] },
+  { status: "later", title: "roadmap.v34.title", text: "roadmap.v34.text", points: SECURITY_REVIEW },
+];
+
 const AFTER_3: RoadmapItem[] = [
-  {
-    status: "next",
-    title: "roadmap.v31.title",
-    text: "roadmap.v31.text",
-    points: ["roadmap.v31.rtl", "roadmap.v31.messages", "roadmap.v31.unlocked", "roadmap.v31.verify", "roadmap.v31.layer"],
-  },
-  {
-    status: "then",
-    title: "roadmap.v32.title",
-    text: "roadmap.v32.text",
-    points: ["roadmap.v32.messages", "roadmap.v32.files", "roadmap.v32.keys", "roadmap.v32.proof", "roadmap.v32.forget"],
-  },
-  { status: "later", title: "roadmap.v33.title", text: "roadmap.v33.text", points: ["roadmap.v33.review", "roadmap.v33.fixes", "roadmap.v33.paper"] },
+  ...(v31 ? [] : [V31]),
+  V32,
+  ...(v31 ? V33_AND_V34 : [{ status: "later", title: "roadmap.v33.title", text: "roadmap.v33.text", points: SECURITY_REVIEW } satisfies RoadmapItem]),
   { status: "later", title: "roadmap.v4.title", text: "roadmap.v4.text", points: ["roadmap.v4.cli", "roadmap.v4.identity", "roadmap.v4.split", "roadmap.v4.both", "roadmap.v4.free"] },
   { status: "later", title: "roadmap.v41.title", text: "roadmap.v41.text", points: ["roadmap.v41.make", "roadmap.v41.encrypt", "roadmap.v41.only"] },
 ];
@@ -56,6 +71,7 @@ const BEFORE_3: RoadmapItem[] = [
 ];
 
 export const roadmap: RoadmapItem[] = [
+  ...(v31 ? [V31] : []),
   ...(v3 ? [V3] : []),
   ...(reached("all3") && !v3 ? [{ status: "shipped", title: "roadmap.format.title", text: "roadmap.format.text" } as const] : []),
   ...(reached("android") && !v3 ? [{ status: "shipped", title: "roadmap.android.title" } as const] : []),

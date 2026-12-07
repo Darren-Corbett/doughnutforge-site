@@ -48,5 +48,14 @@
   "security.audit.title": "Noch kein Audit",
   "technical.text.title": "Eine verschlüsselte Nachricht als Text kopieren",
   "technical.text.intro": "Eine verschlüsselte Nachricht ist reiner Text: Standard-Base64 zwischen einer Zeile BEGIN FORGE ENCLAVE und einer Zeile END FORGE ENCLAVE. Sie lässt sich in eine E-Mail, einen Chat oder einen Beitrag einfügen.",
-  "home.specimen.cipherLabel": "Dieselbe Notiz, verschlüsselt: unlesbare, zufällige Zeichen."
+  "home.specimen.cipherLabel": "Dieselbe Notiz, verschlüsselt: unlesbare, zufällige Zeichen.",
+  "roadmap.v31.check": "Verifizieren Sie einen Kontakt einmal mit einem kurzen Code, den Sie selbst weitergeben, und Sie wissen, dass es wirklich diese Person ist.",
+  "roadmap.v31.layer": "Alles, was Sie diesem Kontakt danach senden, erhält ein zweites Schloss. Es wird über die bestehende Verschlüsselung der App eingerichtet.",
+  "roadmap.v32.text": "Teile und Schlüssel, die sich ständig ändern.",
+  "roadmap.v32.messages": "Wenn Sie möchten, senden Sie eine Nachricht als drei Teile auf verschiedenen Wegen. Solange sie getrennt unterwegs sind, bleibt sie privat, selbst wenn die Verschlüsselung eines Tages gebrochen wird.",
+  "roadmap.v32.files": "Teilen Sie eine Datei in drei Teile auf, die Sie auf verschiedenen Geräten aufbewahren. Solange sie getrennt aufbewahrt werden, bleibt sie auf dieselbe Weise privat.",
+  "roadmap.v32.keys": "Nachrichten an einen verifizierten Kontakt verwenden Schlüssel, die sich ständig ändern, sodass jemand, der sie aufzeichnet, sie auch dann nicht lesen kann, wenn Ihre Identitätsschlüssel später in fremde Hände geraten.",
+  "roadmap.v32.proof": "In Gesprächen zu zweit mit einem verifizierten Kontakt beweisen Nachrichten Ihnen beiden, wer sie gesendet hat, und sonst niemandem.",
+  "roadmap.v32.forget": "Lassen Sie Ihr Gerät Nachrichten mit einem verifizierten Kontakt nach einer von Ihnen gewählten Zeit vergessen.",
+  "roadmap.v33.text": "Eine Version, die auf Stärke setzt, nicht auf neue Funktionen."
 }

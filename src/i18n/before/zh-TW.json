@@ -48,5 +48,14 @@
   "security.audit.title": "尚未經過稽核",
   "technical.text.title": "將加密訊息複製為文字",
   "technical.text.intro": "加密訊息是純文字：位於 BEGIN FORGE ENCLAVE 行和 END FORGE ENCLAVE 行之間的標準 Base64。它可以貼到電子郵件、聊天或貼文中。",
-  "home.specimen.cipherLabel": "同一則筆記加密後的樣子：無法閱讀的隨機字元。"
+  "home.specimen.cipherLabel": "同一則筆記加密後的樣子：無法閱讀的隨機字元。",
+  "roadmap.v31.check": "用您自己傳遞的簡短代碼驗證一次聯絡人，就能確認對方確實是本人。",
+  "roadmap.v31.layer": "此後，您傳給對方的一切都會加上第二道鎖。這道鎖透過 App 現有的加密來設定。",
+  "roadmap.v32.text": "分片，以及不斷變換的金鑰。",
+  "roadmap.v32.messages": "如果您願意，可以把一則訊息分成三片，透過不同途徑傳送。只要這些分片分開傳送，即使有一天加密被破解，訊息仍然保持私密。",
+  "roadmap.v32.files": "將檔案分成三片，存放在不同的裝置上。只要這些分片分開存放，檔案也同樣保持私密。",
+  "roadmap.v32.keys": "傳給已驗證聯絡人的訊息使用不斷變換的金鑰，因此即使您的身分金鑰日後遭竊，記錄下這些訊息的人仍然無法讀取。",
+  "roadmap.v32.proof": "在與已驗證聯絡人的一對一對話中，訊息會向你們兩人證明是誰傳送的，而不會向其他任何人證明。",
+  "roadmap.v32.forget": "讓您的裝置在您選擇的時間過後忘記與已驗證聯絡人之間的訊息。",
+  "roadmap.v33.text": "這個版本著重於穩固，而非新功能。"
 }

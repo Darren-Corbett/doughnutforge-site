@@ -887,10 +887,6 @@
     "en": "0f7c810c551a",
     "text": "34d4cd9d73dd"
   },
-  "roadmap.v31.verify": {
-    "en": "91c8aecdab83",
-    "text": "7482ff07436d"
-  },
   "roadmap.v32.files": {
     "en": "ecb98b6d0291",
     "text": "7cce46727dbe"
@@ -918,18 +914,6 @@
   "roadmap.v32.title": {
     "en": "a0f955952cf0",
     "text": "a0f955952cf0"
-  },
-  "roadmap.v33.fixes": {
-    "en": "35e9d50f6eb4",
-    "text": "aa3e3cf4ab1f"
-  },
-  "roadmap.v33.paper": {
-    "en": "2f179e4cbd4a",
-    "text": "48da950d3847"
-  },
-  "roadmap.v33.review": {
-    "en": "adde907ad1d6",
-    "text": "a1b9257abb8f"
   },
   "roadmap.v33.text": {
     "en": "018aeb0cc4fe",
@@ -1882,5 +1866,25 @@
   "v2.privacy.title": {
     "en": "31366e9afa66",
     "text": "52f13dba10a0"
+  },
+  "roadmap.v34.review": {
+    "en": "adde907ad1d6",
+    "text": "a1b9257abb8f"
+  },
+  "roadmap.v34.fixes": {
+    "en": "35e9d50f6eb4",
+    "text": "aa3e3cf4ab1f"
+  },
+  "roadmap.v34.paper": {
+    "en": "2f179e4cbd4a",
+    "text": "48da950d3847"
+  },
+  "roadmap.v34.text": {
+    "en": "018aeb0cc4fe",
+    "text": "6ec0d007accc"
+  },
+  "roadmap.v34.title": {
+    "en": "8684caad9c18",
+    "text": "8684caad9c18"
   }
 }

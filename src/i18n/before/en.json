@@ -48,5 +48,14 @@
   "security.audit.title": "Not audited yet",
   "technical.text.title": "Copying an encrypted message as text",
   "technical.text.intro": "An encrypted message is plain text: standard Base64 between a BEGIN FORGE ENCLAVE line and an END FORGE ENCLAVE line. It can be pasted into an email, a chat or a post.",
-  "home.specimen.cipherLabel": "The same note, encrypted: unreadable random characters."
+  "home.specimen.cipherLabel": "The same note, encrypted: unreadable random characters.",
+  "roadmap.v31.check": "Verify a contact once with a short code you pass on yourself, and know it is really them.",
+  "roadmap.v31.layer": "Everything you send them then gets a second lock. It is set up through the app's existing encryption.",
+  "roadmap.v32.text": "Pieces, and keys that keep changing.",
+  "roadmap.v32.messages": "If you choose, send a message as three pieces by different routes. As long as they travel separately, it stays private even if encryption is one day broken.",
+  "roadmap.v32.files": "Split a file into three pieces to keep on different devices. As long as they are kept apart, it stays private in the same way.",
+  "roadmap.v32.keys": "Messages to a verified contact use keys that keep changing, so someone who records them still cannot read them if your identity keys are taken later.",
+  "roadmap.v32.proof": "In one-to-one conversations with a verified contact, messages prove to the two of you who sent them, and to no one else.",
+  "roadmap.v32.forget": "Have your device forget messages with a verified contact after a time you choose.",
+  "roadmap.v33.text": "A release about strength, not new features."
 }

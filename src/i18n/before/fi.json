@@ -48,5 +48,14 @@
   "security.audit.title": "Ei vielä auditoitu",
   "technical.text.title": "Salatun viestin kopioiminen tekstinä",
   "technical.text.intro": "Salattu viesti on pelkkää tekstiä: tavallista Base64-koodausta BEGIN FORGE ENCLAVE -rivin ja END FORGE ENCLAVE -rivin välissä. Sen voi liittää sähköpostiin, chattiin tai julkaisuun.",
-  "home.specimen.cipherLabel": "Sama muistiinpano salattuna: lukukelvottomia satunnaisia merkkejä."
+  "home.specimen.cipherLabel": "Sama muistiinpano salattuna: lukukelvottomia satunnaisia merkkejä.",
+  "roadmap.v31.check": "Varmenna yhteystieto kerran lyhyellä koodilla, jonka välität itse, ja tiedät, että kyse on todella hänestä.",
+  "roadmap.v31.layer": "Kaikki, mitä sen jälkeen lähetät hänelle, saa toisen lukon. Se otetaan käyttöön sovelluksen nykyisen salauksen kautta.",
+  "roadmap.v32.text": "Osia ja jatkuvasti vaihtuvia avaimia.",
+  "roadmap.v32.messages": "Halutessasi voit lähettää viestin kolmena osana eri reittejä. Niin kauan kuin osat kulkevat erikseen, viesti pysyy yksityisenä, vaikka salaus joskus murrettaisiin.",
+  "roadmap.v32.files": "Jaa tiedosto kolmeen osaan, joita säilytät eri laitteilla. Niin kauan kuin osat pidetään erillään, tiedosto pysyy yksityisenä samalla tavalla.",
+  "roadmap.v32.keys": "Viestit varmennetulle yhteystiedolle käyttävät jatkuvasti vaihtuvia avaimia, joten joku, joka tallentaa ne, ei silti pysty lukemaan niitä, vaikka henkilöllisyytesi avaimet vietäisiin myöhemmin.",
+  "roadmap.v32.proof": "Kahdenkeskisissä keskusteluissa varmennetun yhteystiedon kanssa viestit todistavat teille kahdelle, kuka ne lähetti, eikä kenellekään muulle.",
+  "roadmap.v32.forget": "Anna laitteesi unohtaa viestit varmennetun yhteystiedon kanssa valitsemasi ajan kuluttua.",
+  "roadmap.v33.text": "Julkaisu, joka keskittyy vahvuuteen eikä uusiin ominaisuuksiin."
 }

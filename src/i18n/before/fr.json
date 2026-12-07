@@ -48,5 +48,14 @@
   "security.audit.title": "Pas encore audité",
   "technical.text.title": "Copier un message chiffré sous forme de texte",
   "technical.text.intro": "Un message chiffré est du texte brut : du Base64 standard entre une ligne BEGIN FORGE ENCLAVE et une ligne END FORGE ENCLAVE. Il peut être collé dans un e-mail, une conversation ou une publication.",
-  "home.specimen.cipherLabel": "La même note, chiffrée : des caractères aléatoires illisibles."
+  "home.specimen.cipherLabel": "La même note, chiffrée : des caractères aléatoires illisibles.",
+  "roadmap.v31.check": "Vérifiez un contact une fois avec un code court que vous transmettez vous-même, et ayez la certitude qu’il s’agit bien de cette personne.",
+  "roadmap.v31.layer": "Tout ce que vous lui envoyez ensuite reçoit un second verrou. Il est mis en place grâce au chiffrement existant de l’app.",
+  "roadmap.v32.text": "Des morceaux, et des clés qui changent sans cesse.",
+  "roadmap.v32.messages": "Si vous le souhaitez, envoyez un message en trois morceaux par des chemins différents. Tant qu’ils voyagent séparément, il reste privé, même si le chiffrement est un jour cassé.",
+  "roadmap.v32.files": "Divisez un fichier en trois morceaux à garder sur des appareils différents. Tant qu’ils sont gardés à part, il reste privé de la même façon.",
+  "roadmap.v32.keys": "Les messages envoyés à un contact vérifié utilisent des clés qui changent sans cesse, si bien qu’une personne qui les enregistre ne peut toujours pas les lire si vos clés d’identité sont dérobées plus tard.",
+  "roadmap.v32.proof": "Dans les conversations en tête-à-tête avec un contact vérifié, les messages prouvent à vous deux qui les a envoyés, et à personne d’autre.",
+  "roadmap.v32.forget": "Faites oublier à votre appareil les messages échangés avec un contact vérifié après un délai que vous choisissez.",
+  "roadmap.v33.text": "Une version axée sur la solidité, pas sur de nouvelles fonctions."
 }

@@ -48,5 +48,14 @@
   "security.audit.title": "Endnu ikke auditeret",
   "technical.text.title": "Kopiering af en krypteret besked som tekst",
   "technical.text.intro": "En krypteret besked er almindelig tekst: standard-Base64 mellem en BEGIN FORGE ENCLAVE-linje og en END FORGE ENCLAVE-linje. Den kan indsættes i en e-mail, en chat eller et opslag.",
-  "home.specimen.cipherLabel": "Den samme note, krypteret: ulæselige, tilfældige tegn."
+  "home.specimen.cipherLabel": "Den samme note, krypteret: ulæselige, tilfældige tegn.",
+  "roadmap.v31.check": "Verificer en kontakt én gang med en kort kode, som du selv giver videre, og vid, at det virkelig er vedkommende.",
+  "roadmap.v31.layer": "Alt, hvad du derefter sender til vedkommende, får endnu en lås. Den sættes op via appens eksisterende kryptering.",
+  "roadmap.v32.text": "Stykker, og nøgler, der hele tiden skifter.",
+  "roadmap.v32.messages": "Hvis du vil, kan du sende en besked som tre stykker ad forskellige veje. Så længe de rejser hver for sig, forbliver den privat, selv hvis krypteringen en dag bliver brudt.",
+  "roadmap.v32.files": "Del en fil i tre stykker, som du gemmer på forskellige enheder. Så længe de holdes adskilt, forbliver den privat på samme måde.",
+  "roadmap.v32.keys": "Beskeder til en verificeret kontakt bruger nøgler, der hele tiden skifter, så en, der optager dem, stadig ikke kan læse dem, hvis dine identitetsnøgler senere bliver taget.",
+  "roadmap.v32.proof": "I samtaler mellem to med en verificeret kontakt beviser beskederne over for jer to, hvem der sendte dem, og over for ingen andre.",
+  "roadmap.v32.forget": "Lad din enhed glemme beskeder med en verificeret kontakt efter et tidsrum, du selv vælger.",
+  "roadmap.v33.text": "En udgivelse om styrke, ikke om nye funktioner."
 }

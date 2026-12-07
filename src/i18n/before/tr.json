@@ -48,5 +48,14 @@
   "security.audit.title": "Henüz denetlenmedi",
   "technical.text.title": "Şifreli bir mesajı metin olarak kopyalama",
   "technical.text.intro": "Şifreli bir mesaj düz metindir: bir BEGIN FORGE ENCLAVE satırı ile bir END FORGE ENCLAVE satırı arasında standart Base64. Bir e-postaya, sohbete veya gönderiye yapıştırılabilir.",
-  "home.specimen.cipherLabel": "Aynı notun şifrelenmiş hâli: okunamayan rastgele karakterler."
+  "home.specimen.cipherLabel": "Aynı notun şifrelenmiş hâli: okunamayan rastgele karakterler.",
+  "roadmap.v31.check": "Bir kişiyi, kendiniz ilettiğiniz kısa bir kodla bir kez doğrulayın ve gerçekten o kişi olduğunu bilin.",
+  "roadmap.v31.layer": "Bundan sonra o kişiye gönderdiğiniz her şey ikinci bir kilit alır. Bu, uygulamanın mevcut şifrelemesi aracılığıyla kurulur.",
+  "roadmap.v32.text": "Parçalar ve sürekli değişen anahtarlar.",
+  "roadmap.v32.messages": "İsterseniz bir mesajı farklı yollardan üç parça olarak gönderin. Parçalar ayrı ayrı gittiği sürece, şifreleme bir gün kırılsa bile mesaj gizli kalır.",
+  "roadmap.v32.files": "Bir dosyayı farklı cihazlarda saklamak üzere üç parçaya bölün. Parçalar ayrı tutulduğu sürece dosya aynı şekilde gizli kalır.",
+  "roadmap.v32.keys": "Doğrulanmış bir kişiye giden mesajlar sürekli değişen anahtarlar kullanır; böylece onları kaydeden biri, kimlik anahtarlarınız daha sonra ele geçirilse bile yine de okuyamaz.",
+  "roadmap.v32.proof": "Doğrulanmış bir kişiyle bire bir konuşmalarda mesajlar, onları kimin gönderdiğini ikinize kanıtlar, başka kimseye değil.",
+  "roadmap.v32.forget": "Cihazınızın, doğrulanmış bir kişiyle olan mesajları seçtiğiniz bir sürenin ardından unutmasını sağlayın.",
+  "roadmap.v33.text": "Yeni özellikler değil, sağlamlık üzerine bir sürüm."
 }

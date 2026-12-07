@@ -48,5 +48,14 @@
   "security.audit.title": "Belum diaudit",
   "technical.text.title": "Menyalin mesej tersulit sebagai teks",
   "technical.text.intro": "Mesej yang disulitkan ialah teks biasa: Base64 standard di antara baris BEGIN FORGE ENCLAVE dan baris END FORGE ENCLAVE. Ia boleh ditampal ke dalam e-mel, sembang atau hantaran.",
-  "home.specimen.cipherLabel": "Nota yang sama, disulitkan: aksara rawak yang tidak boleh dibaca."
+  "home.specimen.cipherLabel": "Nota yang sama, disulitkan: aksara rawak yang tidak boleh dibaca.",
+  "roadmap.v31.check": "Sahkan kenalan sekali dengan kod pendek yang anda sampaikan sendiri, dan ketahui bahawa itu benar-benar orangnya.",
+  "roadmap.v31.layer": "Semua yang anda hantar kepadanya selepas itu mendapat mangga kedua. Ia disediakan melalui penyulitan sedia ada aplikasi.",
+  "roadmap.v32.text": "Kepingan, dan kunci yang sentiasa berubah.",
+  "roadmap.v32.messages": "Jika anda mahu, hantar mesej sebagai tiga kepingan melalui laluan berbeza. Selagi kepingan itu dihantar berasingan, mesej kekal peribadi walaupun penyulitan dipecahkan suatu hari nanti.",
+  "roadmap.v32.files": "Bahagikan fail kepada tiga kepingan untuk disimpan pada peranti berbeza. Selagi kepingan itu disimpan berasingan, fail kekal peribadi dengan cara yang sama.",
+  "roadmap.v32.keys": "Mesej kepada kenalan yang disahkan menggunakan kunci yang sentiasa berubah, jadi sesiapa yang merakamnya tetap tidak dapat membacanya jika kunci identiti anda diambil kemudian.",
+  "roadmap.v32.proof": "Dalam perbualan empat mata dengan kenalan yang disahkan, mesej membuktikan kepada anda berdua siapa yang menghantarnya, dan tidak kepada orang lain.",
+  "roadmap.v32.forget": "Biarkan peranti anda melupakan mesej dengan kenalan yang disahkan selepas tempoh yang anda pilih.",
+  "roadmap.v33.text": "Keluaran yang memberi tumpuan kepada kekuatan, bukan ciri baharu."
 }

@@ -48,5 +48,14 @@
   "security.audit.title": "Még nem auditált",
   "technical.text.title": "Titkosított üzenet másolása szövegként",
   "technical.text.intro": "A titkosított üzenet egyszerű szöveg: szabványos Base64 egy BEGIN FORGE ENCLAVE sor és egy END FORGE ENCLAVE sor között. Beilleszthető e-mailbe, csevegésbe vagy bejegyzésbe.",
-  "home.specimen.cipherLabel": "Ugyanaz a jegyzet titkosítva: olvashatatlan, véletlenszerű karakterek."
+  "home.specimen.cipherLabel": "Ugyanaz a jegyzet titkosítva: olvashatatlan, véletlenszerű karakterek.",
+  "roadmap.v31.check": "Ellenőrizz egy kapcsolatot egyszer egy rövid kóddal, amelyet te magad adsz át, és biztos lehetsz benne, hogy tényleg ő az.",
+  "roadmap.v31.layer": "Ezután minden, amit neki küldesz, kap egy második zárat. Ezt az alkalmazás meglévő titkosításán keresztül állítja be.",
+  "roadmap.v32.text": "Darabok és folyamatosan változó kulcsok.",
+  "roadmap.v32.messages": "Ha szeretnéd, küldj el egy üzenetet három darabban, különböző utakon. Amíg külön utaznak, privát marad, még ha a titkosítást egy nap fel is törik.",
+  "roadmap.v32.files": "Oszts fel egy fájlt három darabra, amelyeket különböző eszközökön tartasz. Amíg külön tartod őket, ugyanígy privát marad.",
+  "roadmap.v32.keys": "Az ellenőrzött kapcsolatnak küldött üzenetek folyamatosan változó kulcsokat használnak, így aki rögzíti őket, akkor sem tudja elolvasni, ha az identitáskulcsaidat később megszerzik.",
+  "roadmap.v32.proof": "Egy ellenőrzött kapcsolattal folytatott kétszemélyes beszélgetésekben az üzenetek kettőtöknek bizonyítják, ki küldte őket, és senki másnak.",
+  "roadmap.v32.forget": "Hagyd, hogy az eszközöd az általad választott idő után elfelejtse az ellenőrzött kapcsolattal váltott üzeneteket.",
+  "roadmap.v33.text": "Kiadás, amely az erősségre összpontosít, nem új funkciókra."
 }

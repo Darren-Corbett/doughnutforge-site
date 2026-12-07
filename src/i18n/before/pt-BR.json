@@ -48,5 +48,14 @@
   "security.audit.title": "Ainda sem auditoria",
   "technical.text.title": "Copiar uma mensagem criptografada como texto",
   "technical.text.intro": "Uma mensagem criptografada é texto simples: Base64 padrão entre uma linha BEGIN FORGE ENCLAVE e uma linha END FORGE ENCLAVE. Ela pode ser colada em um e-mail, um chat ou um post.",
-  "home.specimen.cipherLabel": "A mesma nota, criptografada: caracteres aleatórios ilegíveis."
+  "home.specimen.cipherLabel": "A mesma nota, criptografada: caracteres aleatórios ilegíveis.",
+  "roadmap.v31.check": "Verifique um contato uma vez com um código curto que você repassa por conta própria, e tenha certeza de que é realmente essa pessoa.",
+  "roadmap.v31.layer": "Tudo o que você enviar a esse contato depois passa a ter um segundo cadeado. Ele é configurado por meio da criptografia que o app já usa.",
+  "roadmap.v32.text": "Partes, e chaves que mudam o tempo todo.",
+  "roadmap.v32.messages": "Se quiser, envie uma mensagem em três partes por caminhos diferentes. Enquanto elas viajarem separadas, a mensagem continua privada mesmo que um dia a criptografia seja quebrada.",
+  "roadmap.v32.files": "Divida um arquivo em três partes para guardar em dispositivos diferentes. Enquanto elas forem mantidas separadas, ele continua privado da mesma forma.",
+  "roadmap.v32.keys": "Mensagens para um contato verificado usam chaves que mudam o tempo todo, então quem as gravar continua sem conseguir lê-las se suas chaves de identidade caírem em outras mãos mais tarde.",
+  "roadmap.v32.proof": "Em conversas individuais com um contato verificado, as mensagens provam a vocês dois quem as enviou, e a mais ninguém.",
+  "roadmap.v32.forget": "Faça seu dispositivo esquecer as mensagens com um contato verificado depois de um tempo que você escolher.",
+  "roadmap.v33.text": "Uma versão focada em solidez, não em novos recursos."
 }

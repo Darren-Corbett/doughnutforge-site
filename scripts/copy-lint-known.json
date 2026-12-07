@@ -913,5 +913,10 @@
     "rule": "long",
     "text": "Messages to a verified contact use keys that keep changing, so someone who records them still cannot read them if your identity keys are taken later.",
     "approved": "Darren, 30 Nov 14:40, fixed wording"
+  },
+  {
+    "rule": "contraction",
+    "text": "Messages between you and a checked contact prove to the two of you who sent them, and can’t be used to prove it to anyone else.",
+    "approved": "Darren, 3 Dec: final roadmap text"
   }
 ]

@@ -17,13 +17,16 @@
 // (sender-claims-approved.json). A page in a language with no table fails, so a new
 // language cannot slip through unchecked.
 //
-//   node scripts/check-sender-claims.mjs [--dist <dir>]
+//   node scripts/check-sender-claims.mjs [--dist <dir>] [--release <release.json>]
 import { readdirSync, readFileSync } from "node:fs";
 import { parseArgs } from "node:util";
 import { blocksOf, langOf } from "./page-text.mjs";
 
 const root = new URL("..", import.meta.url).pathname;
-const dist = (parseArgs({ options: { dist: { type: "string" } } }).values.dist ?? `${root}dist`).replace(/\/?$/, "/");
+const { values: args } = parseArgs({ options: { dist: { type: "string" }, release: { type: "string" } } });
+const dist = (args.dist ?? `${root}dist`).replace(/\/?$/, "/");
+// The roadmap's contact lines change on release day ("v31" in src/data/release.json)
+const v31 = JSON.parse(readFileSync(args.release ?? `${root}src/data/release.json`, "utf8")).v31 === true;
 
 // A whole word or phrase: no letter or digit just before or after. "\w" stands
 // for any letter, in every script.
@@ -156,11 +159,12 @@ const QUOTED_APP_TEXTS = [
   "Dacă nu te așteptai la asta, verifică cu persoana care l-a trimis înainte să îl deschizi sau să îl folosești.",
 ];
 // "Verify a contact" and "verified contacts" are allowed in the roadmap's contact lines
-// only, exactly as listed in sender-claims-approved.json (owner, 30 November 2026). The
-// same words anywhere else, or a line changed by one word, are still checked.
+// only, exactly as listed in sender-claims-approved.json (owner, 30 November 2026), until
+// release day; from v31 only its 3.1 and 3.2 lines ("checked"; "who sent them" in the proof
+// line). The same words anywhere else, or a line changed by one word, are still checked.
 const approved = JSON.parse(readFileSync(new URL("sender-claims-approved.json", import.meta.url), "utf8"));
 // Spaces as the page text has them (scripts/page-text.mjs): any run of spaces, no-break ones too, is one space
-const SET_ASIDE = [...QUOTED_APP_TEXTS, ...Object.values(approved.lines).flat()].map((t) => t.normalize("NFC").replace(/\s+/g, " "));
+const SET_ASIDE = [...QUOTED_APP_TEXTS, ...Object.values(v31 ? approved.v31.lines : approved.lines).flat()].map((t) => t.normalize("NFC").replace(/\s+/g, " "));
 // The build's typesetting turns ' into ’, so either apostrophe matches here, and only here
 const SET_ASIDE_PATTERNS = SET_ASIDE.map(
   (quoted) => new RegExp(quoted.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/'/g, "['\u2019]"), "g"),

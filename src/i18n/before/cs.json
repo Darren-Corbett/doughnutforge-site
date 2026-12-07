@@ -48,5 +48,14 @@
   "security.audit.title": "Zatím bez auditu",
   "technical.text.title": "Kopírování zašifrované zprávy jako textu",
   "technical.text.intro": "Zašifrovaná zpráva je prostý text: standardní Base64 mezi řádkem BEGIN FORGE ENCLAVE a řádkem END FORGE ENCLAVE. Lze ji vložit do e-mailu, chatu nebo příspěvku.",
-  "home.specimen.cipherLabel": "Stejná poznámka po zašifrování: nečitelné náhodné znaky."
+  "home.specimen.cipherLabel": "Stejná poznámka po zašifrování: nečitelné náhodné znaky.",
+  "roadmap.v31.check": "Ověřte kontakt jednou pomocí krátkého kódu, který předáte sami, a budete vědět, že jde opravdu o tuto osobu.",
+  "roadmap.v31.layer": "Vše, co této osobě potom pošlete, dostane druhý zámek. Nastavuje se pomocí stávajícího šifrování aplikace.",
+  "roadmap.v32.text": "Části a klíče, které se neustále mění.",
+  "roadmap.v32.messages": "Pokud chcete, pošlete zprávu jako tři části různými cestami. Dokud putují odděleně, zůstane soukromá, i kdyby šifrování bylo jednou prolomeno.",
+  "roadmap.v32.files": "Rozdělte soubor na tři části, které uložíte na různých zařízeních. Dokud jsou uloženy odděleně, zůstane soukromý stejným způsobem.",
+  "roadmap.v32.keys": "Zprávy ověřenému kontaktu používají klíče, které se neustále mění, takže je ten, kdo je zaznamená, stejně nepřečte, ani když se později někdo zmocní vašich klíčů identity.",
+  "roadmap.v32.proof": "V rozhovorech jeden na jednoho s ověřeným kontaktem zprávy dokazují vám dvěma, kdo je poslal, a nikomu jinému.",
+  "roadmap.v32.forget": "Nechte zařízení zapomenout zprávy s ověřeným kontaktem po době, kterou si zvolíte.",
+  "roadmap.v33.text": "Vydání zaměřené na odolnost, ne na nové funkce."
 }

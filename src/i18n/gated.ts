@@ -108,4 +108,21 @@ export const gated: Partial<Record<UiKey, Stage>> = {
   "technical.text.title": "v31",
   "technical.text.intro": "v31",
   "home.specimen.cipherLabel": "v31",
+
+  // The roadmap on release day (Darren: 3.1 and 3.2 of 3 December, 3.3 of 6 December 2026; the old 3.3 becomes 3.4)
+  "roadmap.v31.check": "v31",
+  "roadmap.v31.layer": "v31",
+  "roadmap.v32.text": "v31",
+  "roadmap.v32.messages": "v31",
+  "roadmap.v32.files": "v31",
+  "roadmap.v32.keys": "v31",
+  "roadmap.v32.proof": "v31",
+  "roadmap.v32.forget": "v31",
+  "roadmap.v33.text": "v31",
+  "roadmap.v33.list": "v31",
+  "roadmap.v33.storage": "v31",
+  "roadmap.v33.cloud": "v31",
+  "roadmap.v33.shareSheet": "v31",
+  "roadmap.v34.title": "v31",
+  "roadmap.v34.text": "v31",
 };

@@ -48,5 +48,14 @@
   "security.audit.title": "Nog niet geaudit",
   "technical.text.title": "Een versleuteld bericht als tekst kopiëren",
   "technical.text.intro": "Een versleuteld bericht is platte tekst: standaard Base64 tussen een regel BEGIN FORGE ENCLAVE en een regel END FORGE ENCLAVE. Het kan in een e-mail, een chat of een post worden geplakt.",
-  "home.specimen.cipherLabel": "Dezelfde notitie, versleuteld: onleesbare, willekeurige tekens."
+  "home.specimen.cipherLabel": "Dezelfde notitie, versleuteld: onleesbare, willekeurige tekens.",
+  "roadmap.v31.check": "Verifieer een contact één keer met een korte code die u zelf doorgeeft, en weet dat het echt die persoon is.",
+  "roadmap.v31.layer": "Alles wat u die persoon daarna stuurt, krijgt een tweede slot. Het wordt ingesteld via de bestaande versleuteling van de app.",
+  "roadmap.v32.text": "Stukken, en sleutels die steeds veranderen.",
+  "roadmap.v32.messages": "Als u wilt, stuurt u een bericht in drie stukken via verschillende wegen. Zolang ze apart reizen, blijft het privé, zelfs als versleuteling ooit wordt gekraakt.",
+  "roadmap.v32.files": "Splits een bestand in drie stukken om op verschillende apparaten te bewaren. Zolang ze apart worden bewaard, blijft het op dezelfde manier privé.",
+  "roadmap.v32.keys": "Berichten aan een geverifieerd contact gebruiken sleutels die steeds veranderen, zodat iemand die ze vastlegt ze nog steeds niet kan lezen als uw identiteitssleutels later in verkeerde handen vallen.",
+  "roadmap.v32.proof": "In één-op-ééngesprekken met een geverifieerd contact bewijzen berichten aan u beiden wie ze heeft verstuurd, en aan niemand anders.",
+  "roadmap.v32.forget": "Laat uw apparaat berichten met een geverifieerd contact vergeten na een tijd die u kiest.",
+  "roadmap.v33.text": "Een versie die draait om sterkte, niet om nieuwe functies."
 }

@@ -48,5 +48,14 @@
   "security.audit.title": "Jeszcze bez audytu",
   "technical.text.title": "Kopiowanie zaszyfrowanej wiadomości jako tekstu",
   "technical.text.intro": "Zaszyfrowana wiadomość to zwykły tekst: standardowy Base64 między wierszem BEGIN FORGE ENCLAVE a wierszem END FORGE ENCLAVE. Można ją wkleić do e-maila, czatu lub posta.",
-  "home.specimen.cipherLabel": "Ta sama notatka po zaszyfrowaniu: nieczytelne, losowe znaki."
+  "home.specimen.cipherLabel": "Ta sama notatka po zaszyfrowaniu: nieczytelne, losowe znaki.",
+  "roadmap.v31.check": "Zweryfikuj kontakt raz, za pomocą krótkiego kodu, który przekazujesz samodzielnie, i miej pewność, że to naprawdę ta osoba.",
+  "roadmap.v31.layer": "Wszystko, co potem wyślesz tej osobie, dostaje drugi zamek. Jest on ustawiany za pomocą istniejącego szyfrowania aplikacji.",
+  "roadmap.v32.text": "Części i klucze, które ciągle się zmieniają.",
+  "roadmap.v32.messages": "Jeśli chcesz, wyślij wiadomość jako trzy części różnymi drogami. Dopóki podróżują osobno, pozostaje prywatna, nawet jeśli szyfrowanie zostanie kiedyś złamane.",
+  "roadmap.v32.files": "Podziel plik na trzy części, które przechowasz na różnych urządzeniach. Dopóki są trzymane osobno, plik pozostaje prywatny w ten sam sposób.",
+  "roadmap.v32.keys": "Wiadomości do zweryfikowanego kontaktu używają kluczy, które ciągle się zmieniają, więc ktoś, kto je zapisuje, nadal ich nie przeczyta, nawet jeśli później ktoś przejmie Twoje klucze tożsamości.",
+  "roadmap.v32.proof": "W rozmowach jeden na jeden ze zweryfikowanym kontaktem wiadomości udowadniają Wam dwojgu, kto je wysłał, i nikomu innemu.",
+  "roadmap.v32.forget": "Pozwól, by urządzenie zapomniało wiadomości ze zweryfikowanym kontaktem po wybranym przez Ciebie czasie.",
+  "roadmap.v33.text": "Wydanie poświęcone wytrzymałości, a nie nowym funkcjom."
 }

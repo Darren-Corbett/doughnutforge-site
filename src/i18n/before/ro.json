@@ -48,5 +48,14 @@
   "security.audit.title": "Încă fără audit",
   "technical.text.title": "Copierea unui mesaj criptat ca text",
   "technical.text.intro": "Un mesaj criptat este text simplu: Base64 standard între o linie BEGIN FORGE ENCLAVE și o linie END FORGE ENCLAVE. Poate fi lipit într-un e-mail, un chat sau o postare.",
-  "home.specimen.cipherLabel": "Aceeași notă, criptată: caractere aleatorii, imposibil de citit."
+  "home.specimen.cipherLabel": "Aceeași notă, criptată: caractere aleatorii, imposibil de citit.",
+  "roadmap.v31.check": "Verifică o dată un contact cu un cod scurt pe care îl transmiți chiar tu și vei ști că este într-adevăr persoana respectivă.",
+  "roadmap.v31.layer": "Tot ce îi trimiți apoi primește un al doilea lacăt. Este configurat prin criptarea existentă a aplicației.",
+  "roadmap.v32.text": "Bucăți și chei care se schimbă mereu.",
+  "roadmap.v32.messages": "Dacă vrei, trimite un mesaj în trei bucăți, pe căi diferite. Cât timp călătoresc separat, rămâne privat chiar dacă într-o zi criptarea este spartă.",
+  "roadmap.v32.files": "Împarte un fișier în trei bucăți pe care să le păstrezi pe dispozitive diferite. Cât timp sunt ținute separat, rămâne privat în același fel.",
+  "roadmap.v32.keys": "Mesajele către un contact verificat folosesc chei care se schimbă mereu, astfel încât cineva care le înregistrează tot nu le poate citi dacă mai târziu îți sunt luate cheile de identitate.",
+  "roadmap.v32.proof": "În conversațiile unu la unu cu un contact verificat, mesajele vă dovedesc vouă celor doi cine le-a trimis, și nimănui altcuiva.",
+  "roadmap.v32.forget": "Lasă dispozitivul să uite mesajele cu un contact verificat după un timp pe care îl alegi.",
+  "roadmap.v33.text": "O versiune dedicată solidității, nu funcțiilor noi."
 }

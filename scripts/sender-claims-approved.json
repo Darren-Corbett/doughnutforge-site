@@ -1,7 +1,7 @@
 {
-  "approved": "Darren, 30 Nov 14:40, fixed wording: the roadmap's contact lines, exactly as listed, in each language as the site shows them. \"Verify a contact\", \"verified contact\", \"really them\" and \"who sent them\" are allowed here only (verifying confirms a contact with a short code). A sender is still never called verified anywhere else.",
+  "approved": "Darren, 30 Nov 14:40, fixed wording: the roadmap's contact lines, exactly as listed, in each language as the site shows them. \"Verify a contact\", \"verified contact\", \"really them\" and \"who sent them\" are allowed here only (verifying confirms a contact with a short code). A sender is still never called verified anywhere else. Until v31 (release day) only.",
   "keys": [
-    "roadmap.v31.verify",
+    "roadmap.v31.check",
     "roadmap.v32.keys",
     "roadmap.v32.proof",
     "roadmap.v32.forget"
@@ -181,5 +181,184 @@
       "在與已驗證聯絡人的一對一對話中，訊息會向你們兩人證明是誰傳送的，而不會向其他任何人證明。",
       "讓您的裝置在您選擇的時間過後忘記與已驗證聯絡人之間的訊息。"
     ]
+  },
+  "v31": {
+    "approved": "Darren, 3 Dec: final 3.1 and 3.2 roadmap text, 'checked' not 'verified'. From v31 (release day) these lines replace the ones above: \"Verify a contact\", \"verified contact\" and \"really them\" leave the allowance; \"who sent them\" stays, for the 3.2 proof line only.",
+    "lines": {
+      "en": [
+        "Check a contact with a short code you pass on yourself.",
+        "Once you and a checked contact have both sent something, your messages use keys that change and are then thrown away. A copy someone saves stays private, even if they get your recovery words later.",
+        "Messages between you and a checked contact prove to the two of you who sent them, and can't be used to prove it to anyone else.",
+        "Choose a time after which your device forgets your messages with a contact."
+      ],
+      "cs": [
+        "Zkontrolujte kontakt krátkým kódem, který sami předáte.",
+        "Jakmile vy a zkontrolovaný kontakt oba něco pošlete, vaše zprávy používají klíče, které se mění a pak se zahodí. Kopie, kterou si někdo uloží, zůstane soukromá, i kdyby později získal vaše obnovovací slova.",
+        "Zprávy mezi vámi a zkontrolovaným kontaktem dokazují vám dvěma, kdo je poslal, a nedají se použít k tomu, aby to dokázaly komukoli jinému.",
+        "Zvolte dobu, po které vaše zařízení zapomene vaše zprávy s kontaktem."
+      ],
+      "da": [
+        "Tjek en kontakt med en kort kode, som du selv giver videre.",
+        "Når du og en tjekket kontakt begge har sendt noget, bruger jeres beskeder nøgler, der skifter og derefter smides væk. En kopi, som nogen gemmer, forbliver privat, selv hvis de senere får fat i dine gendannelsesord.",
+        "Beskeder mellem dig og en tjekket kontakt beviser over for jer to, hvem der sendte dem, og kan ikke bruges til at bevise det over for andre.",
+        "Vælg en tid, hvorefter din enhed glemmer dine beskeder med en kontakt."
+      ],
+      "de": [
+        "Prüfen Sie einen Kontakt mit einem kurzen Code, den Sie selbst weitergeben.",
+        "Sobald Sie und ein geprüfter Kontakt beide etwas gesendet haben, verwenden Ihre Nachrichten Schlüssel, die sich ändern und dann verworfen werden. Eine Kopie, die jemand speichert, bleibt privat, auch wenn diese Person später Ihre Wiederherstellungswörter bekommt.",
+        "Nachrichten zwischen Ihnen und einem geprüften Kontakt beweisen Ihnen beiden, wer sie gesendet hat, und können niemand anderem gegenüber als Beweis dienen.",
+        "Wählen Sie eine Zeit, nach der Ihr Gerät Ihre Nachrichten mit einem Kontakt vergisst."
+      ],
+      "el": [
+        "Ελέγξτε μια επαφή με έναν σύντομο κωδικό που δίνετε εσείς οι ίδιοι.",
+        "Μόλις εσείς και μια ελεγμένη επαφή έχετε στείλει και οι δύο κάτι, τα μηνύματά σας χρησιμοποιούν κλειδιά που αλλάζουν και μετά πετιούνται. Ένα αντίγραφο που αποθηκεύει κάποιος παραμένει ιδιωτικό, ακόμη κι αν αργότερα αποκτήσει τις λέξεις ανάκτησής σας.",
+        "Τα μηνύματα ανάμεσα σε εσάς και μια ελεγμένη επαφή αποδεικνύουν σε εσάς τους δύο ποιος τα έστειλε, και δεν μπορούν να χρησιμοποιηθούν για να το αποδείξουν σε κανέναν άλλον.",
+        "Επιλέξτε έναν χρόνο μετά τον οποίο η συσκευή σας ξεχνά τα μηνύματά σας με μια επαφή."
+      ],
+      "es": [
+        "Comprueba un contacto con un código corto que pasas tú mismo.",
+        "Cuando tú y un contacto comprobado hayáis enviado algo los dos, tus mensajes usan claves que cambian y luego se desechan. Una copia que alguien guarde sigue siendo privada, aunque más adelante consiga tus palabras de recuperación.",
+        "Los mensajes entre tú y un contacto comprobado os demuestran a los dos quién los envió, y no sirven para demostrárselo a nadie más.",
+        "Elige un tiempo tras el cual tu dispositivo olvida tus mensajes con un contacto."
+      ],
+      "es-MX": [
+        "Comprueba un contacto con un código corto que tú mismo compartes.",
+        "Cuando tú y un contacto comprobado hayan enviado algo los dos, tus mensajes usan claves que cambian y luego se desechan. Una copia que alguien guarde sigue siendo privada, aunque más adelante consiga tus palabras de recuperación.",
+        "Los mensajes entre tú y un contacto comprobado les demuestran a los dos quién los envió, y no sirven para demostrárselo a nadie más.",
+        "Elige un tiempo después del cual tu dispositivo olvida tus mensajes con un contacto."
+      ],
+      "fi": [
+        "Tarkista yhteystieto lyhyellä koodilla, jonka välität itse.",
+        "Kun sinä ja tarkistettu yhteystieto olette molemmat lähettäneet jotain, viestisi käyttävät avaimia, jotka vaihtuvat ja heitetään sitten pois. Kopio, jonka joku tallentaa, pysyy yksityisenä, vaikka hän saisi myöhemmin palautussanasi.",
+        "Sinun ja tarkistetun yhteystiedon väliset viestit todistavat teille kahdelle, kuka ne lähetti, eikä niillä voi todistaa sitä kenellekään muulle.",
+        "Valitse aika, jonka jälkeen laitteesi unohtaa viestisi yhteystiedon kanssa."
+      ],
+      "fr": [
+        "Contrôlez un contact avec un court code que vous transmettez vous-même.",
+        "Dès que vous et un contact contrôlé avez tous les deux envoyé quelque chose, vos messages utilisent des clés qui changent puis sont jetées. Une copie enregistrée par quelqu’un reste privée, même s’il obtient plus tard vos mots de récupération.",
+        "Les messages entre vous et un contact contrôlé prouvent à vous deux qui les a envoyés, et ne peuvent servir à le prouver à personne d’autre.",
+        "Choisissez un délai après lequel votre appareil oublie vos messages avec un contact."
+      ],
+      "hi": [
+        "किसी संपर्क को एक छोटे कोड से जाँचें, जिसे आप खुद आगे देते हैं।",
+        "जब आप और कोई जाँचा हुआ संपर्क, दोनों कुछ भेज चुके होते हैं, तो आपके संदेश ऐसी कुंजियों का उपयोग करते हैं जो बदलती हैं और फिर फेंक दी जाती हैं। किसी के द्वारा सहेजी गई कॉपी निजी रहती है, भले ही उसे बाद में आपके पुनर्प्राप्ति शब्द मिल जाएँ।",
+        "आपके और किसी जाँचे हुए संपर्क के बीच के संदेश आप दोनों को साबित करते हैं कि उन्हें किसने भेजा, और इसका उपयोग किसी और को यह साबित करने के लिए नहीं किया जा सकता।",
+        "वह समय चुनें जिसके बाद आपका डिवाइस किसी संपर्क के साथ आपके संदेश भूल जाता है।"
+      ],
+      "hu": [
+        "Ellenőrizz egy kapcsolatot egy rövid kóddal, amelyet te magad adsz át.",
+        "Ha te és egy ellenőrzött kapcsolat már mindketten küldtetek valamit, az üzeneteid olyan kulcsokat használnak, amelyek változnak, majd törlődnek. Az a másolat, amelyet valaki elment, privát marad, még ha később meg is szerzi a helyreállítási szavaidat.",
+        "A közted és egy ellenőrzött kapcsolat közötti üzenetek kettőtöknek bizonyítják, ki küldte őket, de senki másnak nem lehet velük bizonyítani.",
+        "Válassz egy időt, amely után az eszközöd elfelejti az egy kapcsolattal váltott üzeneteidet."
+      ],
+      "id": [
+        "Periksa kontak dengan kode singkat yang Anda sampaikan sendiri.",
+        "Setelah Anda dan kontak yang sudah diperiksa sama-sama mengirim sesuatu, pesan Anda menggunakan kunci yang berubah lalu dibuang. Salinan yang disimpan seseorang tetap pribadi, bahkan jika ia kemudian mendapatkan kata pemulihan Anda.",
+        "Pesan antara Anda dan kontak yang sudah diperiksa membuktikan kepada Anda berdua siapa pengirimnya, dan tidak dapat digunakan untuk membuktikannya kepada orang lain.",
+        "Pilih waktu setelah perangkat Anda melupakan pesan Anda dengan seorang kontak."
+      ],
+      "it": [
+        "Controlla un contatto con un breve codice che passi tu stesso.",
+        "Quando tu e un contatto controllato avete inviato entrambi qualcosa, i tuoi messaggi usano chiavi che cambiano e poi vengono eliminate. Una copia salvata da qualcuno resta privata, anche se in seguito ottiene le tue parole di recupero.",
+        "I messaggi tra te e un contatto controllato dimostrano a voi due chi li ha inviati, e non possono servire a dimostrarlo a nessun altro.",
+        "Scegli un tempo dopo il quale il tuo dispositivo dimentica i tuoi messaggi con un contatto."
+      ],
+      "ja": [
+        "自分で伝える短いコードで、連絡先を確認できます。",
+        "あなたと確認済みの連絡先がお互いに何かを送ると、メッセージは変わったあとで破棄される鍵を使います。誰かが保存したコピーは、その人が後であなたの復元用の単語を手に入れても、プライベートなままです。",
+        "あなたと確認済みの連絡先とのメッセージは、誰が送ったかを2人の間で証明し、ほかの誰かにそれを証明するためには使えません。",
+        "連絡先とのメッセージを端末が忘れるまでの時間を選べます。"
+      ],
+      "ko": [
+        "직접 전달하는 짧은 코드로 연락처를 확인하세요.",
+        "사용자와 확인된 연락처가 모두 무언가를 보내고 나면, 메시지는 바뀐 뒤 폐기되는 키를 사용합니다. 누군가 저장한 사본은 그 사람이 나중에 사용자의 복구 단어를 얻더라도 비공개로 유지됩니다.",
+        "사용자와 확인된 연락처 사이의 메시지는 누가 보냈는지를 두 사람에게 증명하며, 다른 누구에게도 이를 증명하는 데 쓸 수 없습니다.",
+        "기기가 연락처와 주고받은 메시지를 잊는 시간을 선택하세요."
+      ],
+      "ms": [
+        "Semak kenalan dengan kod pendek yang anda sampaikan sendiri.",
+        "Setelah anda dan kenalan yang telah disemak sama-sama menghantar sesuatu, mesej anda menggunakan kunci yang berubah dan kemudian dibuang. Salinan yang disimpan seseorang kekal peribadi, walaupun dia kemudian mendapat perkataan pemulihan anda.",
+        "Mesej antara anda dan kenalan yang telah disemak membuktikan kepada anda berdua siapa yang menghantarnya, dan tidak boleh digunakan untuk membuktikannya kepada orang lain.",
+        "Pilih masa selepas peranti anda melupakan mesej anda dengan seorang kenalan."
+      ],
+      "nl": [
+        "Controleer een contact met een korte code die u zelf doorgeeft.",
+        "Zodra u en een gecontroleerd contact allebei iets hebben gestuurd, gebruiken uw berichten sleutels die veranderen en daarna worden weggegooid. Een kopie die iemand bewaart, blijft privé, ook als die persoon later uw herstelwoorden krijgt.",
+        "Berichten tussen u en een gecontroleerd contact bewijzen aan u beiden wie ze heeft gestuurd, en kunnen niet worden gebruikt om dat aan iemand anders te bewijzen.",
+        "Kies een tijd waarna uw apparaat uw berichten met een contact vergeet."
+      ],
+      "no": [
+        "Sjekk en kontakt med en kort kode som du gir videre selv.",
+        "Når du og en sjekket kontakt begge har sendt noe, bruker meldingene deres nøkler som endres og deretter kastes. En kopi som noen lagrer, forblir privat, selv om de senere får tak i gjenopprettingsordene dine.",
+        "Meldinger mellom deg og en sjekket kontakt beviser for dere to hvem som sendte dem, og kan ikke brukes til å bevise det for noen andre.",
+        "Velg en tid etter at enheten din glemmer meldingene dine med en kontakt."
+      ],
+      "pl": [
+        "Sprawdź kontakt krótkim kodem, który sam przekazujesz.",
+        "Gdy Ty i sprawdzony kontakt oboje coś wyślecie, Twoje wiadomości używają kluczy, które się zmieniają, a potem są wyrzucane. Kopia, którą ktoś zapisze, pozostaje prywatna, nawet jeśli później zdobędzie on Twoje słowa odzyskiwania.",
+        "Wiadomości między Tobą a sprawdzonym kontaktem dowodzą Wam dwojgu, kto je wysłał, i nie mogą posłużyć, aby udowodnić to komukolwiek innemu.",
+        "Wybierz czas, po którym Twoje urządzenie zapomni Twoje wiadomości z danym kontaktem."
+      ],
+      "pt-BR": [
+        "Confira um contato com um código curto que você mesmo passa.",
+        "Depois que você e um contato conferido tiverem enviado algo, suas mensagens usam chaves que mudam e depois são descartadas. Uma cópia que alguém guardar continua privada, mesmo que essa pessoa consiga suas palavras de recuperação mais tarde.",
+        "As mensagens entre você e um contato conferido provam a vocês dois quem as enviou, e não podem ser usadas para provar isso a mais ninguém.",
+        "Escolha um tempo depois do qual seu dispositivo esquece suas mensagens com um contato."
+      ],
+      "ro": [
+        "Controlează un contact cu un cod scurt pe care îl transmiți chiar tu.",
+        "După ce tu și un contact controlat ați trimis amândoi ceva, mesajele tale folosesc chei care se schimbă și apoi sunt aruncate. O copie salvată de cineva rămâne privată, chiar dacă acea persoană obține mai târziu cuvintele tale de recuperare.",
+        "Mesajele dintre tine și un contact controlat vă dovedesc vouă doi cine le-a trimis și nu pot fi folosite pentru a dovedi asta altcuiva.",
+        "Alege un timp după care dispozitivul tău uită mesajele tale cu un contact."
+      ],
+      "ru": [
+        "Проверьте контакт коротким кодом, который вы передаёте сами.",
+        "Когда вы и проверенный контакт оба что-то отправите, ваши сообщения используют ключи, которые меняются, а затем удаляются. Копия, которую кто-то сохранит, остаётся в тайне, даже если позже этот человек получит ваши слова восстановления.",
+        "Сообщения между вами и проверенным контактом доказывают вам двоим, кто их отправил, и не могут служить доказательством для кого-то ещё.",
+        "Выберите срок, после которого ваше устройство забывает ваши сообщения с контактом."
+      ],
+      "sv": [
+        "Kontrollera en kontakt med en kort kod som du själv för vidare.",
+        "När du och en kontrollerad kontakt båda har skickat något använder era meddelanden nycklar som byts och sedan kastas. En kopia som någon sparar förblir privat, även om de senare får tag på dina återställningsord.",
+        "Meddelanden mellan dig och en kontrollerad kontakt bevisar för er två vem som skickade dem, och kan inte användas för att bevisa det för någon annan.",
+        "Välj en tid efter vilken din enhet glömmer dina meddelanden med en kontakt."
+      ],
+      "th": [
+        "ตรวจสอบผู้ติดต่อด้วยรหัสสั้น ๆ ที่คุณส่งต่อด้วยตนเอง",
+        "เมื่อคุณและผู้ติดต่อที่ตรวจสอบแล้วต่างส่งบางอย่างไปแล้ว ข้อความของคุณจะใช้คีย์ที่เปลี่ยนไปแล้วถูกทิ้ง สำเนาที่มีคนบันทึกไว้จะยังเป็นส่วนตัว แม้ภายหลังเขาจะได้คำกู้คืนของคุณไป",
+        "ข้อความระหว่างคุณกับผู้ติดต่อที่ตรวจสอบแล้วพิสูจน์ให้คุณทั้งสองรู้ว่าใครเป็นผู้ส่ง และไม่สามารถใช้พิสูจน์เรื่องนี้กับคนอื่นได้",
+        "เลือกระยะเวลาที่อุปกรณ์ของคุณจะลืมข้อความของคุณกับผู้ติดต่อ"
+      ],
+      "tr": [
+        "Bir kişiyi, kendiniz ilettiğiniz kısa bir kodla kontrol edin.",
+        "Siz ve kontrol ettiğiniz bir kişi ikiniz de bir şey gönderdikten sonra mesajlarınız, değişen ve ardından atılan anahtarlar kullanır. Birinin kaydettiği bir kopya, o kişi kurtarma kelimelerinizi sonradan ele geçirse bile gizli kalır.",
+        "Sizinle kontrol ettiğiniz bir kişi arasındaki mesajlar, ikinize de onları kimin gönderdiğini kanıtlar ve bunu başka birine kanıtlamak için kullanılamaz.",
+        "Cihazınızın bir kişiyle olan mesajlarınızı ne kadar süre sonra unutacağını seçin."
+      ],
+      "uk": [
+        "Перевірте контакт коротким кодом, який ви передаєте самі.",
+        "Щойно ви й перевірений контакт обоє щось надішлете, ваші повідомлення використовують ключі, які змінюються, а потім викидаються. Копія, яку хтось збереже, залишається в таємниці, навіть якщо згодом ця людина отримає ваші слова відновлення.",
+        "Повідомлення між вами й перевіреним контактом доводять вам двом, хто їх надіслав, і не можуть слугувати доказом для когось іще.",
+        "Виберіть час, після якого ваш пристрій забуває ваші повідомлення з контактом."
+      ],
+      "vi": [
+        "Kiểm tra một liên hệ bằng một mã ngắn do chính bạn chuyển.",
+        "Khi bạn và một liên hệ đã kiểm tra đều đã gửi gì đó, tin nhắn của bạn dùng các khóa thay đổi rồi bị bỏ đi. Một bản sao ai đó lưu lại vẫn riêng tư, kể cả nếu sau này họ có được các từ khôi phục của bạn.",
+        "Tin nhắn giữa bạn và một liên hệ đã kiểm tra chứng minh cho hai bạn biết ai đã gửi, và không thể dùng để chứng minh điều đó với bất kỳ ai khác.",
+        "Chọn một khoảng thời gian, sau đó thiết bị của bạn sẽ quên tin nhắn của bạn với một liên hệ."
+      ],
+      "zh-CN": [
+        "用一个您自己传递的简短代码核对联系人。",
+        "您和一位已核对的联系人都发送过内容后，您的消息会使用会变化、随后被丢弃的密钥。即使有人日后拿到了您的恢复单词，其保存的副本也依然私密。",
+        "您与已核对联系人之间的消息能向你们两人证明是谁发送的，但无法用来向其他任何人证明这一点。",
+        "选择一个时间，过后您的设备会忘记您与某位联系人的消息。"
+      ],
+      "zh-TW": [
+        "用一個您自己傳遞的簡短代碼核對聯絡人。",
+        "您和一位已核對的聯絡人都傳送過內容後，您的訊息會使用會變換、隨後被丟棄的金鑰。即使有人日後拿到了您的復原單字，其儲存的副本也依然私密。",
+        "您與已核對聯絡人之間的訊息能向你們兩人證明是誰傳送的，但無法用來向其他任何人證明這一點。",
+        "選擇一個時間，過後您的裝置會忘記您與某位聯絡人的訊息。"
+      ]
+    }
   }
 }

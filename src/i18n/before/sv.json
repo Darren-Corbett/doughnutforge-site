@@ -48,5 +48,14 @@
   "security.audit.title": "Inte granskad än",
   "technical.text.title": "Kopiera ett krypterat meddelande som text",
   "technical.text.intro": "Ett krypterat meddelande är vanlig text: standard-Base64 mellan en BEGIN FORGE ENCLAVE-rad och en END FORGE ENCLAVE-rad. Det kan klistras in i ett e-postmeddelande, en chatt eller ett inlägg.",
-  "home.specimen.cipherLabel": "Samma anteckning, krypterad: oläsliga slumpmässiga tecken."
+  "home.specimen.cipherLabel": "Samma anteckning, krypterad: oläsliga slumpmässiga tecken.",
+  "roadmap.v31.check": "Verifiera en kontakt en gång med en kort kod som du själv skickar vidare, och vet att det verkligen är den personen.",
+  "roadmap.v31.layer": "Allt du sedan skickar till den personen får ett andra lås. Det ställs in via appens befintliga kryptering.",
+  "roadmap.v32.text": "Delar, och nycklar som hela tiden byts.",
+  "roadmap.v32.messages": "Om du vill kan du skicka ett meddelande som tre delar längs olika vägar. Så länge de färdas var för sig förblir det privat, även om krypteringen en dag knäcks.",
+  "roadmap.v32.files": "Dela upp en fil i tre delar att förvara på olika enheter. Så länge de hålls åtskilda förblir den privat på samma sätt.",
+  "roadmap.v32.keys": "Meddelanden till en verifierad kontakt använder nycklar som hela tiden byts, så den som sparar undan dem ändå inte kan läsa dem om dina identitetsnycklar tas senare.",
+  "roadmap.v32.proof": "I samtal mellan två med en verifierad kontakt bevisar meddelandena för er två vem som skickade dem, och för ingen annan.",
+  "roadmap.v32.forget": "Låt din enhet glömma meddelanden med en verifierad kontakt efter en tid du väljer.",
+  "roadmap.v33.text": "En version som handlar om styrka, inte nya funktioner."
 }

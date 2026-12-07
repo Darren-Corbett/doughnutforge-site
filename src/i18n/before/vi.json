@@ -48,5 +48,14 @@
   "security.audit.title": "Chưa được kiểm toán",
   "technical.text.title": "Sao chép tin nhắn đã mã hóa dưới dạng văn bản",
   "technical.text.intro": "Một tin nhắn đã mã hóa là văn bản thuần: Base64 tiêu chuẩn nằm giữa một dòng BEGIN FORGE ENCLAVE và một dòng END FORGE ENCLAVE. Có thể dán nó vào email, cuộc trò chuyện hoặc bài đăng.",
-  "home.specimen.cipherLabel": "Vẫn ghi chú đó, khi đã mã hóa: các ký tự ngẫu nhiên không thể đọc được."
+  "home.specimen.cipherLabel": "Vẫn ghi chú đó, khi đã mã hóa: các ký tự ngẫu nhiên không thể đọc được.",
+  "roadmap.v31.check": "Xác minh một liên hệ một lần bằng một mã ngắn do chính bạn chuyển cho họ, và biết chắc đó thật sự là họ.",
+  "roadmap.v31.layer": "Mọi thứ bạn gửi cho họ sau đó đều có thêm ổ khóa thứ hai. Ổ khóa này được thiết lập qua cơ chế mã hóa sẵn có của ứng dụng.",
+  "roadmap.v32.text": "Các mảnh, và khóa liên tục thay đổi.",
+  "roadmap.v32.messages": "Nếu muốn, bạn có thể gửi tin nhắn thành ba mảnh qua các đường khác nhau. Miễn là chúng đi riêng rẽ, tin nhắn vẫn riêng tư ngay cả khi một ngày nào đó mã hóa bị phá vỡ.",
+  "roadmap.v32.files": "Chia một tệp thành ba mảnh để giữ trên các thiết bị khác nhau. Miễn là chúng được cất riêng, tệp vẫn riêng tư theo cùng cách đó.",
+  "roadmap.v32.keys": "Tin nhắn gửi đến một liên hệ đã xác minh dùng các khóa liên tục thay đổi, nên người ghi lại chúng vẫn không thể đọc được nếu sau này khóa danh tính của bạn bị lấy mất.",
+  "roadmap.v32.proof": "Trong các cuộc trò chuyện một-một với một liên hệ đã xác minh, tin nhắn chứng minh cho hai bạn biết ai đã gửi, và không cho ai khác.",
+  "roadmap.v32.forget": "Để thiết bị của bạn quên các tin nhắn với một liên hệ đã xác minh sau khoảng thời gian bạn chọn.",
+  "roadmap.v33.text": "Một bản phát hành tập trung vào độ vững chắc, không phải tính năng mới."
 }

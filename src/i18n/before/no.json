@@ -48,5 +48,14 @@
   "security.audit.title": "Ikke revidert ennå",
   "technical.text.title": "Kopiere en kryptert melding som tekst",
   "technical.text.intro": "En kryptert melding er ren tekst: standard Base64 mellom en BEGIN FORGE ENCLAVE-linje og en END FORGE ENCLAVE-linje. Den kan limes inn i en e-post, en chat eller et innlegg.",
-  "home.specimen.cipherLabel": "Det samme notatet, kryptert: uleselige tilfeldige tegn."
+  "home.specimen.cipherLabel": "Det samme notatet, kryptert: uleselige tilfeldige tegn.",
+  "roadmap.v31.check": "Verifiser en kontakt én gang med en kort kode du gir videre selv, og vit at det virkelig er vedkommende.",
+  "roadmap.v31.layer": "Alt du sender til vedkommende etter det, får enda en lås. Den settes opp gjennom appens eksisterende kryptering.",
+  "roadmap.v32.text": "Biter, og nøkler som stadig endres.",
+  "roadmap.v32.messages": "Hvis du vil, kan du sende en melding som tre biter langs ulike veier. Så lenge de reiser hver for seg, forblir den privat selv om krypteringen en dag blir knekt.",
+  "roadmap.v32.files": "Del en fil i tre biter som du oppbevarer på ulike enheter. Så lenge de holdes atskilt, forblir den privat på samme måte.",
+  "roadmap.v32.keys": "Meldinger til en verifisert kontakt bruker nøkler som stadig endres, så den som tar opp meldingene, fortsatt ikke kan lese dem hvis identitetsnøklene dine blir tatt senere.",
+  "roadmap.v32.proof": "I samtaler på tomannshånd med en verifisert kontakt beviser meldingene for dere to hvem som sendte dem, og for ingen andre.",
+  "roadmap.v32.forget": "La enheten din glemme meldinger med en verifisert kontakt etter en tid du velger.",
+  "roadmap.v33.text": "En versjon som handler om styrke, ikke nye funksjoner."
 }
