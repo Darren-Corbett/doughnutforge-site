@@ -503,4 +503,6 @@ export default {
   "footer.product": "ผลิตภัณฑ์",
   "footer.help": "ช่วยเหลือ",
   "footer.whitePaper": "ไวท์เปเปอร์",
+  "whitePaper.earlier.title": "เวอร์ชันก่อนหน้า",
+  "whitePaper.earlier.link": "Doughnut Forge {version} (PDF)",
 } satisfies Translation;

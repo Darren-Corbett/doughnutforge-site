@@ -498,4 +498,6 @@ export default {
   "footer.product": "प्रोडक्ट",
   "footer.help": "मदद",
   "footer.whitePaper": "श्वेत पत्र",
+  "whitePaper.earlier.title": "पिछले संस्करण",
+  "whitePaper.earlier.link": "Doughnut Forge {version} (PDF)",
 } satisfies Translation;

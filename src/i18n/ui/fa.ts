@@ -484,4 +484,6 @@ export default {
   "footer.product": "محصول",
   "footer.help": "راهنما",
   "footer.whitePaper": "سند فنی",
+  "whitePaper.earlier.title": "نسخه‌های پیشین",
+  "whitePaper.earlier.link": "Doughnut Forge {version} (PDF)",
 } satisfies Translation;

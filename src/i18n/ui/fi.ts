@@ -516,4 +516,6 @@ export default {
   "footer.product": "Tuote",
   "footer.help": "Apua",
   "footer.whitePaper": "White paper",
+  "whitePaper.earlier.title": "Aiemmat versiot",
+  "whitePaper.earlier.link": "Doughnut Forge {version} (PDF)",
 } satisfies Translation;

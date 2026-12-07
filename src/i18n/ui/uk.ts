@@ -498,4 +498,6 @@ export default {
   "footer.product": "Продукт",
   "footer.help": "Допомога",
   "footer.whitePaper": "Біла книга",
+  "whitePaper.earlier.title": "Попередні версії",
+  "whitePaper.earlier.link": "Doughnut Forge {version} (PDF)",
 } satisfies Translation;

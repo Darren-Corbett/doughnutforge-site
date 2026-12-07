@@ -495,4 +495,6 @@ export default {
   "footer.product": "Prodotto",
   "footer.help": "Aiuto",
   "footer.whitePaper": "White paper",
+  "whitePaper.earlier.title": "Versioni precedenti",
+  "whitePaper.earlier.link": "Doughnut Forge {version} (PDF)",
 } satisfies Translation;

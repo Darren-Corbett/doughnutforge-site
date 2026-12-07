@@ -498,4 +498,6 @@ export default {
   "footer.product": "Ürün",
   "footer.help": "Yardım",
   "footer.whitePaper": "Beyaz kitap",
+  "whitePaper.earlier.title": "Önceki sürümler",
+  "whitePaper.earlier.link": "Doughnut Forge {version} (PDF)",
 } satisfies Translation;

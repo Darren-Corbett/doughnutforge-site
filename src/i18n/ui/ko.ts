@@ -494,4 +494,6 @@ export default {
   "footer.product": "제품",
   "footer.help": "도움말",
   "footer.whitePaper": "백서",
+  "whitePaper.earlier.title": "이전 버전",
+  "whitePaper.earlier.link": "Doughnut Forge {version} (PDF)",
 } satisfies Translation;

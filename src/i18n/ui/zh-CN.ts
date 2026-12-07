@@ -490,4 +490,6 @@ export default {
   "footer.product": "产品",
   "footer.help": "帮助",
   "footer.whitePaper": "白皮书",
+  "whitePaper.earlier.title": "早期版本",
+  "whitePaper.earlier.link": "Doughnut Forge {version}（PDF）",
 } satisfies Translation;

@@ -498,4 +498,6 @@ export default {
   "footer.product": "Προϊόν",
   "footer.help": "Βοήθεια",
   "footer.whitePaper": "Λευκή βίβλος",
+  "whitePaper.earlier.title": "Προηγούμενες εκδόσεις",
+  "whitePaper.earlier.link": "Doughnut Forge {version} (PDF)",
 } satisfies Translation;

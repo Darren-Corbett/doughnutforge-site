@@ -517,4 +517,6 @@ export default {
   "footer.product": "Termék",
   "footer.help": "Súgó",
   "footer.whitePaper": "Fehér könyv",
+  "whitePaper.earlier.title": "Korábbi verziók",
+  "whitePaper.earlier.link": "Doughnut Forge {version} (PDF)",
 } satisfies Translation;

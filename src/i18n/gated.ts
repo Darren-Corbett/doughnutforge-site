@@ -141,4 +141,8 @@ export const gated: Partial<Record<UiKey, Stage>> = {
 
   // 3.1: the tab is named as the app names it (app side, 7 December 2026, final)
   "tabs.text": "v31",
+
+  // The white paper's earlier versions, listed from release day (step 10)
+  "whitePaper.earlier.title": "v31",
+  "whitePaper.earlier.link": "v31",
 };

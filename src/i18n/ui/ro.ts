@@ -499,4 +499,6 @@ export default {
   "footer.product": "Produs",
   "footer.help": "Ajutor",
   "footer.whitePaper": "Cartea albă",
+  "whitePaper.earlier.title": "Versiuni anterioare",
+  "whitePaper.earlier.link": "Doughnut Forge {version} (PDF)",
 } satisfies Translation;

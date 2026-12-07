@@ -515,4 +515,6 @@ export default {
   "footer.product": "Produkt",
   "footer.help": "Nápověda",
   "footer.whitePaper": "Bílá kniha",
+  "whitePaper.earlier.title": "Dřívější verze",
+  "whitePaper.earlier.link": "Doughnut Forge {version} (PDF)",
 } satisfies Translation;

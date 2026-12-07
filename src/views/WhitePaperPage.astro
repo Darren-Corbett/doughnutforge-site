@@ -7,7 +7,9 @@
 import { getEntry, render } from "astro:content";
 import PageHero from "../components/PageHero.astro";
 import Prose from "../components/Prose.astro";
-import { useStrings, type Language } from "../i18n";
+import archive from "../data/white-paper-archive.json";
+import { reached } from "../data/stages";
+import { fill, useStrings, type Language } from "../i18n";
 import Base from "../layouts/Base.astro";
 
 interface Props {
@@ -22,6 +24,12 @@ const { t } = useStrings(lang.code);
 const sections = headings.filter((h) => h.depth === 2);
 const base = lang.code === "en" ? "" : `/${lang.path}`;
 const pdf = `${base}/security/white-paper/doughnut-forge-white-paper-${lang.code}.pdf`;
+// Earlier versions of the paper, kept byte for byte (scripts/archive-white-paper-pdfs.mjs), from release day
+const earlier = reached("v31")
+  ? Object.entries(archive as Record<string, Record<string, string>>)
+      .filter(([, files]) => files[lang.code])
+      .map(([version]) => ({ version, href: `${base}/security/white-paper/doughnut-forge-white-paper-${version}-${lang.code}.pdf` }))
+  : [];
 ---
 
 <Base lang={lang} title={paper.data.title} description={paper.data.description}>
@@ -52,6 +60,20 @@ const pdf = `${base}/security/white-paper/doughnut-forge-white-paper-${lang.code
           )
         }
         <p class="pdf"><a href={pdf}>{paper.data.pdf}</a></p>
+        {
+          earlier.length > 0 && (
+            <div class="earlier">
+              <h2 class="earlier-title">{t("whitePaper.earlier.title")}</h2>
+              <ul role="list">
+                {earlier.map((e) => (
+                  <li>
+                    <a href={e.href}>{fill(t("whitePaper.earlier.link"), { version: e.version })}</a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )
+        }
         <div class="paper">
           <Prose sheet="reading">
             <Content />
@@ -73,6 +95,17 @@ const pdf = `${base}/security/white-paper/doughnut-forge-white-paper-${lang.code
   .pdf {
     margin-bottom: 24px;
     font-weight: 700;
+  }
+  .earlier {
+    margin-top: 12px;
+  }
+  .earlier-title {
+    font-size: 15px;
+    font-weight: 800;
+  }
+  .earlier a {
+    font-weight: 600;
+    text-decoration: underline;
   }
   .pdf a {
     display: inline-block;

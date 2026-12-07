@@ -498,4 +498,6 @@ export default {
   "footer.product": "Produk",
   "footer.help": "Bantuan",
   "footer.whitePaper": "White paper",
+  "whitePaper.earlier.title": "Versi sebelumnya",
+  "whitePaper.earlier.link": "Doughnut Forge {version} (PDF)",
 } satisfies Translation;

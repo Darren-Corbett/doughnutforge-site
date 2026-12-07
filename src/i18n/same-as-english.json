@@ -27,7 +27,8 @@
     "roadmap.v34.title",
     "roadmap.v41.title",
     "roadmap.v4.title",
-    "tabs.text"
+    "tabs.text",
+    "whitePaper.earlier.link"
   ],
   "nl": [
     "press.facts.website",
@@ -77,7 +78,8 @@
     "roadmap.v34.title",
     "roadmap.v41.title",
     "roadmap.v4.title",
-    "tabs.text"
+    "tabs.text",
+    "whitePaper.earlier.link"
   ],
   "tr": [
     "press.shots.label",
@@ -95,7 +97,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "whitePaper.earlier.link"
   ],
   "hi": [
     "press.shots.label",
@@ -113,7 +116,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "whitePaper.earlier.link"
   ],
   "th": [
     "press.shots.label",
@@ -131,7 +135,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "whitePaper.earlier.link"
   ],
   "ko": [
     "press.download",
@@ -148,7 +153,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "whitePaper.earlier.link"
   ],
   "it": [
     "press.shots.label",
@@ -168,7 +174,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "whitePaper.earlier.link"
   ],
   "ro": [
     "press.shots.label",
@@ -186,7 +193,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "whitePaper.earlier.link"
   ],
   "pl": [
     "press.shots.label",
@@ -204,7 +212,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "whitePaper.earlier.link"
   ],
   "cs": [
     "press.shots.label",
@@ -222,7 +231,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "whitePaper.earlier.link"
   ],
   "hu": [
     "press.shots.label",
@@ -240,7 +250,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "whitePaper.earlier.link"
   ],
   "sv": [
     "nav.support",
@@ -261,7 +272,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "whitePaper.earlier.link"
   ],
   "no": [
     "press.shots.label",
@@ -281,7 +293,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "whitePaper.earlier.link"
   ],
   "fi": [
     "press.shots.label",
@@ -300,7 +313,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "whitePaper.earlier.link"
   ],
   "ru": [
     "press.shots.label",
@@ -318,7 +332,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "whitePaper.earlier.link"
   ],
   "uk": [
     "press.shots.label",
@@ -336,7 +351,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "whitePaper.earlier.link"
   ],
   "el": [
     "press.shots.label",
@@ -354,7 +370,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "whitePaper.earlier.link"
   ],
   "fr": [
     "technical.keys.derivation.text",
@@ -370,7 +387,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "whitePaper.earlier.link"
   ],
   "es": [
     "technical.encryption.nonces.label",
@@ -388,7 +406,8 @@
     "roadmap.v34.title",
     "roadmap.v41.title",
     "roadmap.v4.title",
-    "tabs.text"
+    "tabs.text",
+    "whitePaper.earlier.link"
   ],
   "es-MX": [
     "technical.encryption.nonces.label",
@@ -407,7 +426,8 @@
     "roadmap.v34.title",
     "roadmap.v41.title",
     "roadmap.v4.title",
-    "tabs.text"
+    "tabs.text",
+    "whitePaper.earlier.link"
   ],
   "pt-BR": [
     "technical.encryption.nonces.label",
@@ -425,7 +445,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "whitePaper.earlier.link"
   ],
   "ja": [
     "technical.stored.passes.text",
@@ -479,7 +500,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "whitePaper.earlier.link"
   ],
   "ms": [
     "technical.keys.derivation.text",
@@ -496,7 +518,8 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "whitePaper.earlier.link"
   ],
   "vi": [
     "technical.keys.derivation.text",
@@ -512,6 +535,19 @@
     "roadmap.v33.title",
     "roadmap.v34.title",
     "roadmap.v41.title",
-    "roadmap.v4.title"
+    "roadmap.v4.title",
+    "whitePaper.earlier.link"
+  ],
+  "ar": [
+    "whitePaper.earlier.link"
+  ],
+  "he": [
+    "whitePaper.earlier.link"
+  ],
+  "fa": [
+    "whitePaper.earlier.link"
+  ],
+  "ur": [
+    "whitePaper.earlier.link"
   ]
 }

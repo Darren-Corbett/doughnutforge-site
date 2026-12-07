@@ -650,4 +650,6 @@ export default {
   "footer.product": "Product",
   "footer.help": "Help",
   "footer.whitePaper": "White paper",
+  "whitePaper.earlier.title": "Earlier versions",
+  "whitePaper.earlier.link": "Doughnut Forge {version} (PDF)",
 } as const;

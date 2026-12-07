@@ -507,4 +507,6 @@ export default {
   "footer.product": "Sản phẩm",
   "footer.help": "Trợ giúp",
   "footer.whitePaper": "Sách trắng",
+  "whitePaper.earlier.title": "Các phiên bản trước",
+  "whitePaper.earlier.link": "Doughnut Forge {version} (PDF)",
 } satisfies Translation;
