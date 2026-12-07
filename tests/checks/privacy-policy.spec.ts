@@ -6,7 +6,7 @@ import { expect, test } from "@playwright/test";
 import { execFile } from "node:child_process";
 import { readdirSync, readFileSync } from "node:fs";
 import { promisify } from "node:util";
-import { siteLanguages } from "../../src/i18n/site-languages";
+import { heldUntilV31, siteLanguages } from "../../src/i18n/site-languages";
 
 const root = new URL("../../", import.meta.url).pathname;
 const dir = `${root}src/content/legal/privacy/`;
@@ -22,8 +22,11 @@ const ui = async (code: string, key: string): Promise<string> => {
 
 const WEBSITE = ["sec6Title", "sec6Counts", "sec6Never", "sec6Device", "sec6Processor", "sec6Basis", "sec6OptOut", "sec6Public", "sec6Hosting"];
 
-test("every language has a policy file", () => {
-  expect(readdirSync(dir).filter((f) => f.endsWith(".json")).sort()).toEqual(languages.map((l) => `${l.code}.json`).sort());
+test("every language has a policy file, and the only others are the languages that come with 3.1", () => {
+  const files = readdirSync(dir).filter((f) => f.endsWith(".json"));
+  for (const l of languages) expect(files, l.code).toContain(`${l.code}.json`);
+  const others = files.filter((f) => !languages.some((l) => `${l.code}.json` === f)).map((f) => f.slice(0, -5));
+  for (const code of others) expect(heldUntilV31, code).toContain(code);
 });
 
 test("the English opening is about the app, and the website has its own section", () => {
