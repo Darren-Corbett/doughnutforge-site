@@ -11455,5 +11455,22 @@
         "issue": "«طريقة للعودة» is vaguer than 'a way back in'; a history line, left as it is."
       }
     ]
+  },
+  "he": {
+    "status": "reviewed",
+    "reviewedBy": "subagent (independent of the drafter)",
+    "reviewedAt": "2026-12-07",
+    "findings": [
+      {
+        "key": "technical.*",
+        "severity": "note",
+        "issue": "File names such as .vlt2 inside right-to-left text: check in a browser when the Mac is free."
+      },
+      {
+        "key": "meta.*",
+        "severity": "note",
+        "issue": "'Offline' is ללא אינטרנט in titles (what Hebrew speakers search for), not אופליין."
+      }
+    ]
   }
 }
