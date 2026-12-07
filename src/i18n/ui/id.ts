@@ -24,7 +24,7 @@ export default {
   "home.lead": "Doughnut Forge mengunci file dan teks di iPhone, iPad, Android, atau komputer Anda dan memungkinkan Anda membagikannya kepada orang yang Anda percaya.",
   "home.what.title": "Apa itu Doughnut Forge?",
   "home.what.text":
-    "Doughnut Forge adalah aplikasi enkripsi file offline untuk Mac, iPhone, iPad, Android, dan Windows. Aplikasi ini mengunci file dan teks di perangkat Anda sendiri, dan Anda hanya membagikannya kepada orang yang Anda pilih.",
+    "Doughnut Forge adalah aplikasi enkripsi file offline untuk iPhone, iPad, Android, Mac, dan Windows. Aplikasi ini mengunci file dan teks di perangkat Anda sendiri, dan Anda hanya membagikannya kepada orang yang Anda pilih.",
   "home.cta.primary": "Dapatkan Doughnut Forge",
   "home.cta.secondary": "Lihat kemampuannya",
   "home.specimen.stranger": "Yang dilihat orang lain",
@@ -179,7 +179,7 @@ export default {
   "press.lead": "Semua yang Anda perlukan untuk menulis tentang Doughnut Forge: deskripsi, fakta, ikon, dan tangkapan layar.",
   "press.about.title": "Tentang Doughnut Forge",
   "press.about.short": "Deskripsi singkat",
-  "press.about.shortText": "Doughnut Forge adalah aplikasi enkripsi file offline untuk Mac, iPhone, iPad, Android, dan Windows.",
+  "press.about.shortText": "Doughnut Forge adalah aplikasi enkripsi file offline untuk iPhone, iPad, Android, Mac, dan Windows.",
   "press.about.long": "Deskripsi panjang",
   "press.facts.title": "Lembar fakta",
   "press.facts.name": "Nama",

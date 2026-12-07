@@ -24,7 +24,7 @@ export default {
   "home.lead": "Doughnut Forge, iPhone, iPad, Android veya bilgisayarınızdaki dosyaları ve metinleri kilitler ve bunları güvendiğiniz kişilerle paylaşmanızı sağlar.",
   "home.what.title": "Doughnut Forge nedir?",
   "home.what.text":
-    "Doughnut Forge; Mac, iPhone, iPad, Android ve Windows için çevrimdışı bir dosya şifreleme uygulamasıdır. Dosyalarınızı ve metinlerinizi kendi cihazınızda kilitler ve bunları yalnızca seçtiğiniz kişilerle paylaşırsınız.",
+    "Doughnut Forge; iPhone, iPad, Android, Mac ve Windows için çevrimdışı bir dosya şifreleme uygulamasıdır. Dosyalarınızı ve metinlerinizi kendi cihazınızda kilitler ve bunları yalnızca seçtiğiniz kişilerle paylaşırsınız.",
   "home.cta.primary": "Doughnut Forge'u edinin",
   "home.cta.secondary": "Neler yaptığını görün",
   "home.specimen.stranger": "Başka herkesin gördüğü",
@@ -179,7 +179,7 @@ export default {
   "press.lead": "Doughnut Forge hakkında yazmak için ihtiyacınız olan her şey: tanıtım metinleri, bilgiler, simgeler ve ekran görüntüleri.",
   "press.about.title": "Doughnut Forge hakkında",
   "press.about.short": "Kısa tanıtım",
-  "press.about.shortText": "Doughnut Forge; Mac, iPhone, iPad, Android ve Windows için çevrimdışı bir dosya şifreleme uygulamasıdır.",
+  "press.about.shortText": "Doughnut Forge; iPhone, iPad, Android, Mac ve Windows için çevrimdışı bir dosya şifreleme uygulamasıdır.",
   "press.about.long": "Uzun tanıtım",
   "press.facts.title": "Bilgi sayfası",
   "press.facts.name": "Ad",

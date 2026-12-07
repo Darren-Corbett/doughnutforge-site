@@ -24,7 +24,7 @@ export default {
   "home.lead": "Doughnut Forge îți blochează fișierele și textele pe iPhone, iPad, Android sau computer și îți permite să le partajezi cu oamenii în care ai încredere.",
   "home.what.title": "Ce este Doughnut Forge?",
   "home.what.text":
-    "Doughnut Forge este o aplicație de criptare offline a fișierelor pentru Mac, iPhone, iPad, Android și Windows. Îți blochează fișierele și textele pe propriul dispozitiv, iar tu le partajezi doar cu oamenii pe care îi alegi.",
+    "Doughnut Forge este o aplicație de criptare offline a fișierelor pentru iPhone, iPad, Android, Mac și Windows. Îți blochează fișierele și textele pe propriul dispozitiv, iar tu le partajezi doar cu oamenii pe care îi alegi.",
   "home.cta.primary": "Obține Doughnut Forge",
   "home.cta.secondary": "Vezi ce face",
   "home.specimen.stranger": "Ce vede oricine altcineva",
@@ -179,7 +179,7 @@ export default {
   "press.lead": "Tot ce îți trebuie ca să scrii despre Doughnut Forge: descrieri, date, pictograme și capturi de ecran.",
   "press.about.title": "Despre Doughnut Forge",
   "press.about.short": "Descriere scurtă",
-  "press.about.shortText": "Doughnut Forge este o aplicație de criptare offline a fișierelor pentru Mac, iPhone, iPad, Android și Windows.",
+  "press.about.shortText": "Doughnut Forge este o aplicație de criptare offline a fișierelor pentru iPhone, iPad, Android, Mac și Windows.",
   "press.about.long": "Descriere lungă",
   "press.facts.title": "Fișă informativă",
   "press.facts.name": "Nume",

@@ -24,7 +24,7 @@ export default {
   "home.lead": "Doughnut Forge vergrendelt uw bestanden en tekst op uw iPhone, iPad, Android of computer en laat u ze delen met de mensen die u vertrouwt.",
   "home.what.title": "Wat is Doughnut Forge?",
   "home.what.text":
-    "Doughnut Forge is een app voor offline bestandsversleuteling voor Mac, iPhone, iPad, Android en Windows. De app vergrendelt uw bestanden en tekst op uw eigen apparaat, en u deelt ze alleen met de mensen die u kiest.",
+    "Doughnut Forge is een app voor offline bestandsversleuteling voor iPhone, iPad, Android, Mac en Windows. De app vergrendelt uw bestanden en tekst op uw eigen apparaat, en u deelt ze alleen met de mensen die u kiest.",
   "home.cta.primary": "Doughnut Forge downloaden",
   "home.cta.secondary": "Bekijk wat de app doet",
   "home.specimen.stranger": "Wat ieder ander ziet",
@@ -173,7 +173,7 @@ export default {
   "press.lead": "Alles wat u nodig hebt om over Doughnut Forge te schrijven: beschrijvingen, feiten, iconen en schermafbeeldingen.",
   "press.about.title": "Over Doughnut Forge",
   "press.about.short": "Korte beschrijving",
-  "press.about.shortText": "Doughnut Forge is een app voor offline bestandsversleuteling voor Mac, iPhone, iPad, Android en Windows.",
+  "press.about.shortText": "Doughnut Forge is een app voor offline bestandsversleuteling voor iPhone, iPad, Android, Mac en Windows.",
   "press.about.long": "Lange beschrijving",
   "press.facts.title": "Factsheet",
   "press.facts.name": "Naam",

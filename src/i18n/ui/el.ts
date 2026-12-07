@@ -24,7 +24,7 @@ export default {
   "home.lead": "Το Doughnut Forge κλειδώνει τα αρχεία και το κείμενό σας στο iPhone, το iPad, το Android ή τον υπολογιστή σας και σας επιτρέπει να τα μοιράζεστε με όσους εμπιστεύεστε.",
   "home.what.title": "Τι είναι το Doughnut Forge;",
   "home.what.text":
-    "Το Doughnut Forge είναι μια εφαρμογή offline κρυπτογράφησης αρχείων για Mac, iPhone, iPad, Android και Windows. Κλειδώνει τα αρχεία και το κείμενό σας στη δική σας συσκευή, και τα μοιράζεστε μόνο με όσους επιλέγετε.",
+    "Το Doughnut Forge είναι μια εφαρμογή offline κρυπτογράφησης αρχείων για iPhone, iPad, Android, Mac και Windows. Κλειδώνει τα αρχεία και το κείμενό σας στη δική σας συσκευή, και τα μοιράζεστε μόνο με όσους επιλέγετε.",
   "home.cta.primary": "Αποκτήστε το Doughnut Forge",
   "home.cta.secondary": "Δείτε τι κάνει",
   "home.specimen.stranger": "Τι βλέπουν όλοι οι άλλοι",
@@ -179,7 +179,7 @@ export default {
   "press.lead": "Ό,τι χρειάζεστε για να γράψετε για το Doughnut Forge: περιγραφές, στοιχεία, εικονίδια και στιγμιότυπα οθόνης.",
   "press.about.title": "Σχετικά με το Doughnut Forge",
   "press.about.short": "Σύντομη περιγραφή",
-  "press.about.shortText": "Το Doughnut Forge είναι μια εφαρμογή offline κρυπτογράφησης αρχείων για Mac, iPhone, iPad, Android και Windows.",
+  "press.about.shortText": "Το Doughnut Forge είναι μια εφαρμογή offline κρυπτογράφησης αρχείων για iPhone, iPad, Android, Mac και Windows.",
   "press.about.long": "Αναλυτική περιγραφή",
   "press.facts.title": "Βασικά στοιχεία",
   "press.facts.name": "Όνομα",

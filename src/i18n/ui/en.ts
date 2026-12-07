@@ -29,7 +29,7 @@ export default {
   "home.lead": "Doughnut Forge locks your files and text on your iPhone, iPad, Android or computer and lets you share them with the people you trust.",
   "home.what.title": "What is Doughnut Forge?",
   "home.what.text":
-    "Doughnut Forge is an offline file encryption app for Mac, iPhone, iPad, Android and Windows. It locks your files and text on your own device, and you share them only with the people you choose.",
+    "Doughnut Forge is an offline file encryption app for iPhone, iPad, Android, Mac and Windows. It locks your files and text on your own device, and you share them only with the people you choose.",
   "home.cta.primary": "Get Doughnut Forge",
   "home.cta.secondary": "See what it does",
 
@@ -248,7 +248,7 @@ export default {
   "press.about.title": "About Doughnut Forge",
   "press.about.short": "Short description",
   "press.about.shortText":
-    "Doughnut Forge is an offline file encryption app for Mac, iPhone, iPad, Android and Windows.",
+    "Doughnut Forge is an offline file encryption app for iPhone, iPad, Android, Mac and Windows.",
   "press.about.long": "Long description",
   "press.facts.title": "Fact sheet",
   "press.facts.name": "Name",

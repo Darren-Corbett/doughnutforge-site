@@ -24,7 +24,7 @@ export default {
   "home.lead": "Doughnut Forge khóa tệp và văn bản trên iPhone, iPad, Android hoặc máy tính của bạn và cho phép bạn chia sẻ chúng với những người bạn tin tưởng.",
   "home.what.title": "Doughnut Forge là gì?",
   "home.what.text":
-    "Doughnut Forge là ứng dụng mã hóa tệp ngoại tuyến cho Mac, iPhone, iPad, Android và Windows. Ứng dụng khóa tệp và văn bản ngay trên thiết bị của bạn, và bạn chỉ chia sẻ chúng với những người bạn chọn.",
+    "Doughnut Forge là ứng dụng mã hóa tệp ngoại tuyến cho iPhone, iPad, Android, Mac và Windows. Ứng dụng khóa tệp và văn bản ngay trên thiết bị của bạn, và bạn chỉ chia sẻ chúng với những người bạn chọn.",
   "home.cta.primary": "Tải Doughnut Forge",
   "home.cta.secondary": "Xem ứng dụng làm được gì",
   "home.specimen.stranger": "Những gì người khác thấy",
@@ -185,7 +185,7 @@ export default {
   "press.lead": "Mọi thứ bạn cần để viết về Doughnut Forge: mô tả, thông tin, biểu tượng và ảnh chụp màn hình.",
   "press.about.title": "Giới thiệu Doughnut Forge",
   "press.about.short": "Mô tả ngắn",
-  "press.about.shortText": "Doughnut Forge là ứng dụng mã hóa tệp ngoại tuyến cho Mac, iPhone, iPad, Android và Windows.",
+  "press.about.shortText": "Doughnut Forge là ứng dụng mã hóa tệp ngoại tuyến cho iPhone, iPad, Android, Mac và Windows.",
   "press.about.long": "Mô tả dài",
   "press.facts.title": "Bảng thông tin",
   "press.facts.name": "Tên",

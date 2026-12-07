@@ -24,7 +24,7 @@ export default {
   "home.lead": "Doughnut Forge защищает ваши файлы и текст на iPhone, iPad, Android или компьютере и позволяет делиться ими с теми, кому вы доверяете.",
   "home.what.title": "Что такое Doughnut Forge?",
   "home.what.text":
-    "Doughnut Forge — приложение для офлайн-шифрования файлов на Mac, iPhone, iPad, Android и Windows. Оно защищает ваши файлы и текст на вашем собственном устройстве, а делитесь вы ими только с теми, кого выберете сами.",
+    "Doughnut Forge — приложение для офлайн-шифрования файлов на iPhone, iPad, Android, Mac и Windows. Оно защищает ваши файлы и текст на вашем собственном устройстве, а делитесь вы ими только с теми, кого выберете сами.",
   "home.cta.primary": "Получить Doughnut Forge",
   "home.cta.secondary": "Что умеет приложение",
   "home.specimen.stranger": "Что видят все остальные",
@@ -179,7 +179,7 @@ export default {
   "press.lead": "Всё, что нужно, чтобы написать о Doughnut Forge: описания, факты, иконки и скриншоты.",
   "press.about.title": "О Doughnut Forge",
   "press.about.short": "Краткое описание",
-  "press.about.shortText": "Doughnut Forge — приложение для офлайн-шифрования файлов на Mac, iPhone, iPad, Android и Windows.",
+  "press.about.shortText": "Doughnut Forge — приложение для офлайн-шифрования файлов на iPhone, iPad, Android, Mac и Windows.",
   "press.about.long": "Подробное описание",
   "press.facts.title": "Основные факты",
   "press.facts.name": "Название",

@@ -24,7 +24,7 @@ export default {
   "home.lead": "A Doughnut Forge lezárja a fájljaidat és szövegeidet az iPhone-odon, iPadeden, Androidodon vagy a számítógépeden, és lehetővé teszi, hogy megoszd őket azokkal, akikben megbízol.",
   "home.what.title": "Mi az a Doughnut Forge?",
   "home.what.text":
-    "A Doughnut Forge offline fájltitkosító alkalmazás Macre, iPhone-ra, iPadre, Androidra és Windowsra. Lezárja a fájljaidat és szövegeidet a saját eszközödön, és csak azokkal osztod meg őket, akiket te választasz.",
+    "A Doughnut Forge offline fájltitkosító alkalmazás iPhone-ra, iPadre, Androidra, Macre és Windowsra. Lezárja a fájljaidat és szövegeidet a saját eszközödön, és csak azokkal osztod meg őket, akiket te választasz.",
   "home.cta.primary": "Doughnut Forge letöltése",
   "home.cta.secondary": "Nézd meg, mit tud",
   "home.specimen.stranger": "Amit bárki más lát",
@@ -187,7 +187,7 @@ export default {
   "press.lead": "Minden, amire szükséged van, ha a Doughnut Forge alkalmazásról írsz: leírások, tények, ikonok és képernyőképek.",
   "press.about.title": "A Doughnut Forge alkalmazásról",
   "press.about.short": "Rövid leírás",
-  "press.about.shortText": "A Doughnut Forge offline fájltitkosító alkalmazás Macre, iPhone-ra, iPadre, Androidra és Windowsra.",
+  "press.about.shortText": "A Doughnut Forge offline fájltitkosító alkalmazás iPhone-ra, iPadre, Androidra, Macre és Windowsra.",
   "press.about.long": "Hosszú leírás",
   "press.facts.title": "Tényadatlap",
   "press.facts.name": "Név",

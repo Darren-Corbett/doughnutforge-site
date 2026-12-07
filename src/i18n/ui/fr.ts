@@ -24,7 +24,7 @@ export default {
   "home.lead": "Doughnut Forge verrouille vos fichiers et textes sur votre iPhone, votre iPad, votre Android ou votre ordinateur et vous permet de les partager avec les personnes en qui vous avez confiance.",
   "home.what.title": "Qu'est-ce que Doughnut Forge ?",
   "home.what.text":
-    "Doughnut Forge est une application de chiffrement de fichiers hors ligne pour Mac, iPhone, iPad, Android et Windows. Elle verrouille vos fichiers et textes sur votre propre appareil, et vous ne les partagez qu'avec les personnes de votre choix.",
+    "Doughnut Forge est une application de chiffrement de fichiers hors ligne pour iPhone, iPad, Android, Mac et Windows. Elle verrouille vos fichiers et textes sur votre propre appareil, et vous ne les partagez qu'avec les personnes de votre choix.",
   "home.cta.primary": "Obtenir Doughnut Forge",
   "home.cta.secondary": "Voir ce que fait l'app",
   "home.specimen.stranger": "Ce que voient les autres",
@@ -173,7 +173,7 @@ export default {
   "press.lead": "Tout ce qu'il faut pour écrire sur Doughnut Forge : descriptions, faits, icônes et captures d'écran.",
   "press.about.title": "À propos de Doughnut Forge",
   "press.about.short": "Description courte",
-  "press.about.shortText": "Doughnut Forge est une application de chiffrement de fichiers hors ligne pour Mac, iPhone, iPad, Android et Windows.",
+  "press.about.shortText": "Doughnut Forge est une application de chiffrement de fichiers hors ligne pour iPhone, iPad, Android, Mac et Windows.",
   "press.about.long": "Description longue",
   "press.facts.title": "Fiche d'information",
   "press.facts.name": "Nom",

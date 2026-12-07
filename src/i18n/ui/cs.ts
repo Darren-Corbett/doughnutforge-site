@@ -24,7 +24,7 @@ export default {
   "home.lead": "Doughnut Forge zamyká vaše soubory a text ve vašem iPhonu, iPadu, Androidu nebo počítači a umožňuje vám je sdílet s lidmi, kterým důvěřujete.",
   "home.what.title": "Co je Doughnut Forge?",
   "home.what.text":
-    "Doughnut Forge je aplikace pro šifrování souborů offline pro Mac, iPhone, iPad, Android a Windows. Zamyká vaše soubory a text ve vašem vlastním zařízení a sdílíte je jen s lidmi, které si vyberete.",
+    "Doughnut Forge je aplikace pro šifrování souborů offline pro iPhone, iPad, Android, Mac a Windows. Zamyká vaše soubory a text ve vašem vlastním zařízení a sdílíte je jen s lidmi, které si vyberete.",
   "home.cta.primary": "Získat Doughnut Forge",
   "home.cta.secondary": "Podívejte se, co umí",
   "home.specimen.stranger": "Co vidí kdokoli jiný",
@@ -187,7 +187,7 @@ export default {
   "press.lead": "Vše, co potřebujete, abyste mohli psát o Doughnut Forge: popisy, fakta, ikony a snímky obrazovky.",
   "press.about.title": "O Doughnut Forge",
   "press.about.short": "Krátký popis",
-  "press.about.shortText": "Doughnut Forge je aplikace pro šifrování souborů offline pro Mac, iPhone, iPad, Android a Windows.",
+  "press.about.shortText": "Doughnut Forge je aplikace pro šifrování souborů offline pro iPhone, iPad, Android, Mac a Windows.",
   "press.about.long": "Dlouhý popis",
   "press.facts.title": "Přehled faktů",
   "press.facts.name": "Název",

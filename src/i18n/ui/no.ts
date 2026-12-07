@@ -24,7 +24,7 @@ export default {
   "home.lead": "Doughnut Forge låser filene og teksten din på iPhone, iPad, Android eller datamaskinen og lar deg dele dem med folk du stoler på.",
   "home.what.title": "Hva er Doughnut Forge?",
   "home.what.text":
-    "Doughnut Forge er en app for offline filkryptering for Mac, iPhone, iPad, Android og Windows. Den låser filene og teksten din på din egen enhet, og du deler dem bare med folk du velger.",
+    "Doughnut Forge er en app for offline filkryptering for iPhone, iPad, Android, Mac og Windows. Den låser filene og teksten din på din egen enhet, og du deler dem bare med folk du velger.",
   "home.cta.primary": "Skaff deg Doughnut Forge",
   "home.cta.secondary": "Se hva appen gjør",
   "home.specimen.stranger": "Det alle andre ser",
@@ -184,7 +184,7 @@ export default {
   "press.lead": "Alt du trenger for å skrive om Doughnut Forge: beskrivelser, fakta, ikoner og skjermbilder.",
   "press.about.title": "Om Doughnut Forge",
   "press.about.short": "Kort beskrivelse",
-  "press.about.shortText": "Doughnut Forge er en app for offline filkryptering for Mac, iPhone, iPad, Android og Windows.",
+  "press.about.shortText": "Doughnut Forge er en app for offline filkryptering for iPhone, iPad, Android, Mac og Windows.",
   "press.about.long": "Lang beskrivelse",
   "press.facts.title": "Faktaark",
   "press.facts.name": "Navn",

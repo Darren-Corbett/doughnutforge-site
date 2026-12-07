@@ -24,7 +24,7 @@ export default {
   "home.lead": "Doughnut Forge verschlüsselt Ihre Dateien und Texte auf Ihrem iPhone, iPad, Android oder Computer und lässt Sie diese mit Menschen teilen, denen Sie vertrauen.",
   "home.what.title": "Was ist Doughnut Forge?",
   "home.what.text":
-    "Doughnut Forge ist eine App zur Offline-Dateiverschlüsselung für Mac, iPhone, iPad, Android und Windows. Sie verschlüsselt Ihre Dateien und Texte auf Ihrem eigenen Gerät, und Sie teilen sie nur mit den Menschen, die Sie auswählen.",
+    "Doughnut Forge ist eine App zur Offline-Dateiverschlüsselung für iPhone, iPad, Android, Mac und Windows. Sie verschlüsselt Ihre Dateien und Texte auf Ihrem eigenen Gerät, und Sie teilen sie nur mit den Menschen, die Sie auswählen.",
   "home.cta.primary": "Doughnut Forge holen",
   "home.cta.secondary": "Was die App kann",
   "home.specimen.stranger": "Was alle anderen sehen",
@@ -173,7 +173,7 @@ export default {
   "press.lead": "Alles, was Sie brauchen, um über Doughnut Forge zu schreiben: Beschreibungen, Fakten, Icons und Screenshots.",
   "press.about.title": "Über Doughnut Forge",
   "press.about.short": "Kurzbeschreibung",
-  "press.about.shortText": "Doughnut Forge ist eine App zur Offline-Dateiverschlüsselung für Mac, iPhone, iPad, Android und Windows.",
+  "press.about.shortText": "Doughnut Forge ist eine App zur Offline-Dateiverschlüsselung für iPhone, iPad, Android, Mac und Windows.",
   "press.about.long": "Ausführliche Beschreibung",
   "press.facts.title": "Datenblatt",
   "press.facts.name": "Name",

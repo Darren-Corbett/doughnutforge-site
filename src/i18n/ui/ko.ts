@@ -24,7 +24,7 @@ export default {
   "home.lead": "Doughnut Forge는 iPhone, iPad, Android 또는 컴퓨터의 파일과 텍스트를 잠그고 신뢰하는 사람과 공유할 수 있게 해 줍니다.",
   "home.what.title": "Doughnut Forge란?",
   "home.what.text":
-    "Doughnut Forge는 Mac, iPhone, iPad, Android, Windows용 오프라인 파일 암호화 앱입니다. 파일과 텍스트를 내 기기에서 잠그고, 내가 선택한 사람과만 공유합니다.",
+    "Doughnut Forge는 iPhone, iPad, Android, Mac, Windows용 오프라인 파일 암호화 앱입니다. 파일과 텍스트를 내 기기에서 잠그고, 내가 선택한 사람과만 공유합니다.",
   "home.cta.primary": "Doughnut Forge 받기",
   "home.cta.secondary": "기능 살펴보기",
   "home.specimen.stranger": "다른 사람에게 보이는 내용",
@@ -180,7 +180,7 @@ export default {
   "press.lead": "Doughnut Forge에 관한 글을 쓰는 데 필요한 모든 것: 소개 문구, 제품 정보, 아이콘, 스크린샷.",
   "press.about.title": "Doughnut Forge 소개",
   "press.about.short": "짧은 소개",
-  "press.about.shortText": "Doughnut Forge는 Mac, iPhone, iPad, Android, Windows용 오프라인 파일 암호화 앱입니다.",
+  "press.about.shortText": "Doughnut Forge는 iPhone, iPad, Android, Mac, Windows용 오프라인 파일 암호화 앱입니다.",
   "press.about.long": "자세한 소개",
   "press.facts.title": "제품 정보",
   "press.facts.name": "이름",

@@ -24,7 +24,7 @@ export default {
   "home.lead": "Doughnut Forge ล็อกไฟล์และข้อความบน iPhone, iPad, Android หรือคอมพิวเตอร์ของคุณ และให้คุณแชร์กับคนที่คุณไว้ใจได้",
   "home.what.title": "Doughnut Forge คืออะไร?",
   "home.what.text":
-    "Doughnut Forge คือแอปเข้ารหัสไฟล์แบบออฟไลน์สำหรับ Mac, iPhone, iPad, Android และ Windows แอปจะล็อกไฟล์และข้อความไว้บนอุปกรณ์ของคุณเอง และคุณแชร์ให้เฉพาะคนที่คุณเลือกเท่านั้น",
+    "Doughnut Forge คือแอปเข้ารหัสไฟล์แบบออฟไลน์สำหรับ iPhone, iPad, Android, Mac และ Windows แอปจะล็อกไฟล์และข้อความไว้บนอุปกรณ์ของคุณเอง และคุณแชร์ให้เฉพาะคนที่คุณเลือกเท่านั้น",
   "home.cta.primary": "รับ Doughnut Forge",
   "home.cta.secondary": "ดูว่าทำอะไรได้บ้าง",
   "home.specimen.stranger": "สิ่งที่คนอื่นเห็น",
@@ -183,7 +183,7 @@ export default {
   "press.lead": "ทุกสิ่งที่คุณต้องใช้เพื่อเขียนถึง Doughnut Forge: คำอธิบาย ข้อเท็จจริง ไอคอน และภาพหน้าจอ",
   "press.about.title": "เกี่ยวกับ Doughnut Forge",
   "press.about.short": "คำอธิบายแบบสั้น",
-  "press.about.shortText": "Doughnut Forge คือแอปเข้ารหัสไฟล์แบบออฟไลน์สำหรับ Mac, iPhone, iPad, Android และ Windows",
+  "press.about.shortText": "Doughnut Forge คือแอปเข้ารหัสไฟล์แบบออฟไลน์สำหรับ iPhone, iPad, Android, Mac และ Windows",
   "press.about.long": "คำอธิบายแบบยาว",
   "press.facts.title": "ข้อเท็จจริงโดยสรุป",
   "press.facts.name": "ชื่อ",

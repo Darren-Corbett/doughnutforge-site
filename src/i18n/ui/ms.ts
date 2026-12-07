@@ -24,7 +24,7 @@ export default {
   "home.lead": "Doughnut Forge mengunci fail dan teks pada iPhone, iPad, Android atau komputer anda dan membolehkan anda berkongsinya dengan orang yang anda percayai.",
   "home.what.title": "Apakah itu Doughnut Forge?",
   "home.what.text":
-    "Doughnut Forge ialah aplikasi penyulitan fail luar talian untuk Mac, iPhone, iPad, Android dan Windows. Ia mengunci fail dan teks pada peranti anda sendiri, dan anda hanya berkongsinya dengan orang yang anda pilih.",
+    "Doughnut Forge ialah aplikasi penyulitan fail luar talian untuk iPhone, iPad, Android, Mac dan Windows. Ia mengunci fail dan teks pada peranti anda sendiri, dan anda hanya berkongsinya dengan orang yang anda pilih.",
   "home.cta.primary": "Dapatkan Doughnut Forge",
   "home.cta.secondary": "Lihat keupayaannya",
   "home.specimen.stranger": "Apa yang orang lain lihat",
@@ -185,7 +185,7 @@ export default {
   "press.lead": "Semua yang anda perlukan untuk menulis tentang Doughnut Forge: penerangan, fakta, ikon dan tangkapan skrin.",
   "press.about.title": "Tentang Doughnut Forge",
   "press.about.short": "Penerangan ringkas",
-  "press.about.shortText": "Doughnut Forge ialah aplikasi penyulitan fail luar talian untuk Mac, iPhone, iPad, Android dan Windows.",
+  "press.about.shortText": "Doughnut Forge ialah aplikasi penyulitan fail luar talian untuk iPhone, iPad, Android, Mac dan Windows.",
   "press.about.long": "Penerangan panjang",
   "press.facts.title": "Helaian fakta",
   "press.facts.name": "Nama",

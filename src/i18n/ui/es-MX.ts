@@ -24,7 +24,7 @@ export default {
   "home.lead": "Doughnut Forge protege tus archivos y texto en tu iPhone, iPad, Android o computadora y te permite compartirlos con las personas en las que confías.",
   "home.what.title": "¿Qué es Doughnut Forge?",
   "home.what.text":
-    "Doughnut Forge es una app de cifrado de archivos sin conexión para Mac, iPhone, iPad, Android y Windows. Protege tus archivos y texto en tu propio dispositivo, y solo los compartes con las personas que elijas.",
+    "Doughnut Forge es una app de cifrado de archivos sin conexión para iPhone, iPad, Android, Mac y Windows. Protege tus archivos y texto en tu propio dispositivo, y solo los compartes con las personas que elijas.",
   "home.cta.primary": "Consigue Doughnut Forge",
   "home.cta.secondary": "Descubre lo que hace",
   "home.specimen.stranger": "Lo que ve cualquier otra persona",
@@ -173,7 +173,7 @@ export default {
   "press.lead": "Todo lo que necesitas para escribir sobre Doughnut Forge: descripciones, datos, íconos y capturas de pantalla.",
   "press.about.title": "Acerca de Doughnut Forge",
   "press.about.short": "Descripción breve",
-  "press.about.shortText": "Doughnut Forge es una app de cifrado de archivos sin conexión para Mac, iPhone, iPad, Android y Windows.",
+  "press.about.shortText": "Doughnut Forge es una app de cifrado de archivos sin conexión para iPhone, iPad, Android, Mac y Windows.",
   "press.about.long": "Descripción larga",
   "press.facts.title": "Ficha técnica",
   "press.facts.name": "Nombre",

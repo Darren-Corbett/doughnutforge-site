@@ -24,7 +24,7 @@ export default {
   "home.lead": "Doughnut Forgeは、iPhone、iPad、Android、コンピュータ上のファイルとテキストをロックし、信頼できる相手と共有できるようにします。",
   "home.what.title": "Doughnut Forgeとは？",
   "home.what.text":
-    "Doughnut Forgeは、Mac、iPhone、iPad、Android、Windows向けのオフラインファイル暗号化アプリです。ファイルとテキストを自分のデバイス上でロックし、共有するのは自分が選んだ相手だけです。",
+    "Doughnut Forgeは、iPhone、iPad、Android、Mac、Windows向けのオフラインファイル暗号化アプリです。ファイルとテキストを自分のデバイス上でロックし、共有するのは自分が選んだ相手だけです。",
   "home.cta.primary": "Doughnut Forgeを入手",
   "home.cta.secondary": "できることを見る",
   "home.specimen.stranger": "ほかの人に見える内容",
@@ -179,7 +179,7 @@ export default {
   "press.lead": "紹介文、概要、アイコン、スクリーンショットなど、Doughnut Forgeについて書くのに必要なものがそろっています。",
   "press.about.title": "Doughnut Forgeについて",
   "press.about.short": "短い紹介文",
-  "press.about.shortText": "Doughnut Forgeは、Mac、iPhone、iPad、Android、Windows向けのオフラインファイル暗号化アプリです。",
+  "press.about.shortText": "Doughnut Forgeは、iPhone、iPad、Android、Mac、Windows向けのオフラインファイル暗号化アプリです。",
   "press.about.long": "詳しい紹介文",
   "press.facts.title": "ファクトシート",
   "press.facts.name": "名称",

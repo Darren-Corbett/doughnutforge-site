@@ -24,7 +24,7 @@ export default {
   "home.lead": "Doughnut Forge 在您的 iPhone、iPad、Android 或电脑上锁定文件和文本，并让您与信任的人分享。",
   "home.what.title": "Doughnut Forge 是什么？",
   "home.what.text":
-    "Doughnut Forge 是一款适用于 Mac、iPhone、iPad、Android 和 Windows 的离线文件加密应用。它在您自己的设备上锁定文件和文本，您只与自己选择的人分享。",
+    "Doughnut Forge 是一款适用于 iPhone、iPad、Android、Mac 和 Windows 的离线文件加密应用。它在您自己的设备上锁定文件和文本，您只与自己选择的人分享。",
   "home.cta.primary": "获取 Doughnut Forge",
   "home.cta.secondary": "了解它能做什么",
   "home.specimen.stranger": "其他任何人看到的",
@@ -176,7 +176,7 @@ export default {
   "press.lead": "撰写 Doughnut Forge 相关内容所需的一切：描述、概况、图标和截图。",
   "press.about.title": "关于 Doughnut Forge",
   "press.about.short": "简短描述",
-  "press.about.shortText": "Doughnut Forge 是一款适用于 Mac、iPhone、iPad、Android 和 Windows 的离线文件加密应用。",
+  "press.about.shortText": "Doughnut Forge 是一款适用于 iPhone、iPad、Android、Mac 和 Windows 的离线文件加密应用。",
   "press.about.long": "详细描述",
   "press.facts.title": "概况",
   "press.facts.name": "名称",

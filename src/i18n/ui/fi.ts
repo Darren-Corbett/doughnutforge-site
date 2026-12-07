@@ -24,7 +24,7 @@ export default {
   "home.lead": "Doughnut Forge lukitsee tiedostosi ja tekstisi iPhonellasi, iPadillasi, Androidillasi tai tietokoneellasi ja antaa sinun jakaa ne luotettujen ihmisten kanssa.",
   "home.what.title": "Mikä Doughnut Forge on?",
   "home.what.text":
-    "Doughnut Forge on tiedostojen offline-salaussovellus Macille, iPhonelle, iPadille, Androidille ja Windowsille. Se lukitsee tiedostosi ja tekstisi omalla laitteellasi, ja jaat ne vain valitsemillesi ihmisille.",
+    "Doughnut Forge on tiedostojen offline-salaussovellus iPhonelle, iPadille, Androidille, Macille ja Windowsille. Se lukitsee tiedostosi ja tekstisi omalla laitteellasi, ja jaat ne vain valitsemillesi ihmisille.",
   "home.cta.primary": "Hanki Doughnut Forge",
   "home.cta.secondary": "Katso, mitä se tekee",
   "home.specimen.stranger": "Mitä kaikki muut näkevät",
@@ -187,7 +187,7 @@ export default {
   "press.lead": "Kaikki, mitä tarvitset kirjoittaaksesi Doughnut Forgesta: kuvaukset, faktat, kuvakkeet ja kuvakaappaukset.",
   "press.about.title": "Tietoa Doughnut Forgesta",
   "press.about.short": "Lyhyt kuvaus",
-  "press.about.shortText": "Doughnut Forge on tiedostojen offline-salaussovellus Macille, iPhonelle, iPadille, Androidille ja Windowsille.",
+  "press.about.shortText": "Doughnut Forge on tiedostojen offline-salaussovellus iPhonelle, iPadille, Androidille, Macille ja Windowsille.",
   "press.about.long": "Pitkä kuvaus",
   "press.facts.title": "Perustiedot",
   "press.facts.name": "Nimi",

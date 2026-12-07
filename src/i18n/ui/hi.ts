@@ -24,7 +24,7 @@ export default {
   "home.lead": "Doughnut Forge आपके iPhone, iPad, Android या कंप्यूटर पर आपकी फ़ाइलों और टेक्स्ट को लॉक करता है और आपको उन्हें अपने भरोसेमंद लोगों के साथ शेयर करने देता है।",
   "home.what.title": "Doughnut Forge क्या है?",
   "home.what.text":
-    "Doughnut Forge Mac, iPhone, iPad, Android और Windows के लिए एक ऑफ़लाइन फ़ाइल एन्क्रिप्शन ऐप है। यह आपकी फ़ाइलों और टेक्स्ट को आपके अपने डिवाइस पर लॉक करता है, और आप उन्हें सिर्फ़ उन्हीं लोगों के साथ शेयर करते हैं जिन्हें आप चुनते हैं।",
+    "Doughnut Forge iPhone, iPad, Android, Mac और Windows के लिए एक ऑफ़लाइन फ़ाइल एन्क्रिप्शन ऐप है। यह आपकी फ़ाइलों और टेक्स्ट को आपके अपने डिवाइस पर लॉक करता है, और आप उन्हें सिर्फ़ उन्हीं लोगों के साथ शेयर करते हैं जिन्हें आप चुनते हैं।",
   "home.cta.primary": "Doughnut Forge पाएँ",
   "home.cta.secondary": "देखें यह क्या करता है",
   "home.specimen.stranger": "बाकी सबको क्या दिखता है",
@@ -179,7 +179,7 @@ export default {
   "press.lead": "Doughnut Forge के बारे में लिखने के लिए आपको जो कुछ चाहिए: विवरण, तथ्य, आइकन और स्क्रीनशॉट।",
   "press.about.title": "Doughnut Forge के बारे में",
   "press.about.short": "छोटा विवरण",
-  "press.about.shortText": "Doughnut Forge Mac, iPhone, iPad, Android और Windows के लिए एक ऑफ़लाइन फ़ाइल एन्क्रिप्शन ऐप है।",
+  "press.about.shortText": "Doughnut Forge iPhone, iPad, Android, Mac और Windows के लिए एक ऑफ़लाइन फ़ाइल एन्क्रिप्शन ऐप है।",
   "press.about.long": "विस्तृत विवरण",
   "press.facts.title": "फ़ैक्ट शीट",
   "press.facts.name": "नाम",

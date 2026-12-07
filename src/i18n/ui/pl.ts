@@ -24,7 +24,7 @@ export default {
   "home.lead": "Doughnut Forge blokuje Twoje pliki i tekst na iPhonie, iPadzie, Androidzie lub komputerze i pozwala udostępniać je osobom, którym ufasz.",
   "home.what.title": "Czym jest Doughnut Forge?",
   "home.what.text":
-    "Doughnut Forge to aplikacja do szyfrowania plików offline dla urządzeń Mac, iPhone, iPad, Android i Windows. Blokuje Twoje pliki i tekst na Twoim własnym urządzeniu, a udostępniasz je tylko wybranym osobom.",
+    "Doughnut Forge to aplikacja do szyfrowania plików offline dla urządzeń iPhone, iPad, Android, Mac i Windows. Blokuje Twoje pliki i tekst na Twoim własnym urządzeniu, a udostępniasz je tylko wybranym osobom.",
   "home.cta.primary": "Pobierz Doughnut Forge",
   "home.cta.secondary": "Zobacz, co potrafi",
   "home.specimen.stranger": "Co widzą wszyscy inni",
@@ -185,7 +185,7 @@ export default {
   "press.lead": "Wszystko, czego potrzebujesz, by pisać o Doughnut Forge: opisy, fakty, ikony i zrzuty ekranu.",
   "press.about.title": "O Doughnut Forge",
   "press.about.short": "Krótki opis",
-  "press.about.shortText": "Doughnut Forge to aplikacja do szyfrowania plików offline dla urządzeń Mac, iPhone, iPad, Android i Windows.",
+  "press.about.shortText": "Doughnut Forge to aplikacja do szyfrowania plików offline dla urządzeń iPhone, iPad, Android, Mac i Windows.",
   "press.about.long": "Długi opis",
   "press.facts.title": "Karta informacyjna",
   "press.facts.name": "Nazwa",

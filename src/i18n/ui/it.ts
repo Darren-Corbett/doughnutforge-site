@@ -24,7 +24,7 @@ export default {
   "home.lead": "Doughnut Forge blocca file e testo sul tuo iPhone, iPad, Android o computer e ti permette di condividerli con le persone di cui ti fidi.",
   "home.what.title": "Che cos'è Doughnut Forge?",
   "home.what.text":
-    "Doughnut Forge è un'app di crittografia offline dei file per Mac, iPhone, iPad, Android e Windows. Blocca i tuoi file e il tuo testo sul tuo dispositivo, e li condividi solo con le persone che scegli.",
+    "Doughnut Forge è un'app di crittografia offline dei file per iPhone, iPad, Android, Mac e Windows. Blocca i tuoi file e il tuo testo sul tuo dispositivo, e li condividi solo con le persone che scegli.",
   "home.cta.primary": "Scarica Doughnut Forge",
   "home.cta.secondary": "Scopri cosa fa",
   "home.specimen.stranger": "Cosa vedono gli altri",
@@ -173,7 +173,7 @@ export default {
   "press.lead": "Tutto ciò che ti serve per scrivere di Doughnut Forge: descrizioni, informazioni, icone e screenshot.",
   "press.about.title": "Informazioni su Doughnut Forge",
   "press.about.short": "Descrizione breve",
-  "press.about.shortText": "Doughnut Forge è un'app di crittografia offline dei file per Mac, iPhone, iPad, Android e Windows.",
+  "press.about.shortText": "Doughnut Forge è un'app di crittografia offline dei file per iPhone, iPad, Android, Mac e Windows.",
   "press.about.long": "Descrizione lunga",
   "press.facts.title": "Scheda informativa",
   "press.facts.name": "Nome",

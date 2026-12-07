@@ -24,7 +24,7 @@ export default {
   "home.lead": "Doughnut Forge protege seus arquivos e textos no seu iPhone, iPad, Android ou computador e permite compartilhá-los com as pessoas em quem você confia.",
   "home.what.title": "O que é o Doughnut Forge?",
   "home.what.text":
-    "O Doughnut Forge é um aplicativo de criptografia offline de arquivos para Mac, iPhone, iPad, Android e Windows. Ele protege seus arquivos e textos no seu próprio dispositivo, e você os compartilha só com as pessoas que escolher.",
+    "O Doughnut Forge é um aplicativo de criptografia offline de arquivos para iPhone, iPad, Android, Mac e Windows. Ele protege seus arquivos e textos no seu próprio dispositivo, e você os compartilha só com as pessoas que escolher.",
   "home.cta.primary": "Obtenha o Doughnut Forge",
   "home.cta.secondary": "Veja o que ele faz",
   "home.specimen.stranger": "O que qualquer outra pessoa vê",
@@ -173,7 +173,7 @@ export default {
   "press.lead": "Tudo o que você precisa para escrever sobre o Doughnut Forge: descrições, dados, ícones e capturas de tela.",
   "press.about.title": "Sobre o Doughnut Forge",
   "press.about.short": "Descrição curta",
-  "press.about.shortText": "O Doughnut Forge é um aplicativo de criptografia offline de arquivos para Mac, iPhone, iPad, Android e Windows.",
+  "press.about.shortText": "O Doughnut Forge é um aplicativo de criptografia offline de arquivos para iPhone, iPad, Android, Mac e Windows.",
   "press.about.long": "Descrição longa",
   "press.facts.title": "Ficha técnica",
   "press.facts.name": "Nome",
