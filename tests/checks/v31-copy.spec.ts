@@ -165,3 +165,17 @@ test("the blog schema uses a post's v31 title and description from release day",
   expect(config).toMatch(/v31: z\s*\.object\(\{ title: z\.string\(\)\.optional\(\), description: z\.string\(\)\.optional\(\) \}\)/);
   expect(config).toMatch(/reached\("v31"\) && data\.v31/);
 });
+
+// The white paper page lists earlier versions from release day (step 10): a heading and
+// one PDF link per archived version, from src/data/white-paper-archive.json
+test("earlier white paper versions: two strings held until v31, and the page lists the archive", async () => {
+  const en = await strings("en");
+  const stages = await gated();
+  expect(en["whitePaper.earlier.title"]).toBe("Earlier versions");
+  expect(en["whitePaper.earlier.link"]).toBe("Doughnut Forge {version} (PDF)");
+  expect(stages["whitePaper.earlier.title"]).toBe("v31");
+  expect(stages["whitePaper.earlier.link"]).toBe("v31");
+  const view = readFileSync(`${root}src/views/WhitePaperPage.astro`, "utf8");
+  expect(view).toContain("white-paper-archive.json");
+  expect(view).toMatch(/reached\("v31"\)/);
+});
