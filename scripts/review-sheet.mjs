@@ -7,6 +7,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
+import { inScopeKey, openHits } from "./mum-test.mjs";
 import { sourceState } from "./translation-sources.mjs";
 
 const SITE = new URL("..", import.meta.url).pathname;
@@ -28,6 +29,16 @@ const en = await load("en");
 const enApp = read("src/i18n/app/en.json");
 const enStore = read("src/i18n/store/en.json");
 const enPolicy = read("src/content/legal/privacy/en.json");
+
+// The mum test on each line's English (scripts/mum-test.mjs): from 3.1
+const mumKnown = read("scripts/mum-test-known.json");
+const mumCell = (key) => {
+  if (mumKnown.some((k) => k.text === key)) return "approved";
+  const hits = openHits(en[key] ?? "", mumKnown);
+  if (key.startsWith("roadmap.")) return hits.length ? `roadmap, list only: ${hits.join(", ")}` : "roadmap";
+  if (!inScopeKey(key)) return "out of scope";
+  return hits.length ? `fails: ${hits.join(", ")}` : "pass";
+};
 
 const esc = (s = "") => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const row = (cells) => `<tr>${cells.map((c) => `<td>${c}</td>`).join("")}</tr>`;
@@ -52,7 +63,7 @@ for (const lang of langs) {
     .map((key) => {
       const fs = findings.get(key) ?? [];
       const notes = fs.map((f) => `<p class="${f.severity}"><b>${f.severity}</b>: ${esc(f.issue)}${f.suggestion ? `<br>Suggested: <span lang="${lang.hreflang}">${esc(f.suggestion)}</span>` : ""}</p>`).join("");
-      return row([`<code>${key}</code>`, `NEW${flag(key)}`, esc(en[key]), `<span lang="${lang.hreflang}">${esc(ui[key])}</span>`, esc(full?.backTranslations?.[key] ?? ""), notes]);
+      return row([`<code>${key}</code>`, `NEW${flag(key)}`, esc(en[key]), `<span lang="${lang.hreflang}">${esc(ui[key])}</span>`, esc(full?.backTranslations?.[key] ?? ""), esc(mumCell(key)), notes]);
     })
     .join("\n");
   const reused = [
@@ -62,7 +73,7 @@ for (const lang of langs) {
     ["store mac.closing", "store", enStore.mac.closing, store.mac.closing],
     ["privacy title (nav and footer link)", "privacy", enPolicy.strings.title, policy.strings.title],
   ]
-    .map(([k, src, e, t]) => row([`<code>${esc(k)}</code>`, src, esc(e), `<span lang="${lang.hreflang}">${esc(t)}</span>`, "", ""]))
+    .map(([k, src, e, t]) => row([`<code>${esc(k)}</code>`, src, esc(e), `<span lang="${lang.hreflang}">${esc(t)}</span>`, "", "", ""]))
     .join("\n");
   const blocking = (status.findings ?? []).filter((f) => f.severity === "blocking").length;
 
@@ -76,10 +87,10 @@ for (const lang of langs) {
 ${full?.register ? `<p>Register: ${esc(full.register)}</p>` : ""}
 <p>To publish this language, set its <code>status</code> to <code>reviewed</code> in <code>src/i18n/review.json</code>.</p>
 <h2>Site copy (new, drafted for the site)</h2>
-<table><tr><th>Key</th><th>Source</th><th>English</th><th>${esc(lang.name)}</th><th>Back-translation</th><th>Findings</th></tr>
+<table><tr><th>Key</th><th>Source</th><th>English</th><th>${esc(lang.name)}</th><th>Back-translation</th><th>Mum test</th><th>Findings</th></tr>
 ${newRows}</table>
 <h2>Reused, already translated (app, store listing, privacy policy)</h2>
-<table><tr><th>Where</th><th>Source</th><th>English</th><th>${esc(lang.name)}</th><th></th><th></th></tr>
+<table><tr><th>Where</th><th>Source</th><th>English</th><th>${esc(lang.name)}</th><th></th><th></th><th></th></tr>
 ${reused}</table>
 </body></html>
 `,
