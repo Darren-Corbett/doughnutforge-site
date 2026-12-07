@@ -40,7 +40,13 @@ const blog = defineCollection({
       image: image().optional(),
       imageAlt: z.string().optional(),
       lang: z.string(),
-    }),
+      /** The title and description from release day (src/data/stages.ts), approved with 3.1 */
+      v31: z
+        .object({ title: z.string().optional(), description: z.string().optional() })
+        .optional(),
+    })
+    // From v31 a post shows its release-day title and description, everywhere it is read
+    .transform((data) => (reached("v31") && data.v31 ? { ...data, ...data.v31 } : data)),
 });
 
 // The security white paper: one Markdown file per language, in
