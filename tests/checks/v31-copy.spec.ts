@@ -178,4 +178,6 @@ test("earlier white paper versions: two strings held until v31, and the page lis
   const view = readFileSync(`${root}src/views/WhitePaperPage.astro`, "utf8");
   expect(view).toContain("white-paper-archive.json");
   expect(view).toMatch(/reached\("v31"\)/);
+  // "Doughnut Forge 3.0 (PDF)" keeps its brackets in place on right-to-left pages
+  expect(view).toMatch(/<bdi>\{fill\(t\("whitePaper\.earlier\.link"\)/);
 });
