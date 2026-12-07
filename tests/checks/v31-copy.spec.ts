@@ -108,3 +108,25 @@ for (const [slug, live, next] of [
     const text = post(slug);
     expect(text).toContain(`<Stage until="v31">${live}</Stage><Stage from="v31">${next}</Stage>`);
   });
+
+// Files and messages (step 7a, Darren, 3 December 2026), English exactly, held until v31
+const FILES_AND_MESSAGES: Record<string, string> = {
+  "home.what.text": "Doughnut Forge is an offline file encryption app for iPhone, iPad, Android, Mac and Windows. It locks your files and messages on your own device, and only the people you choose can open them, however you send them.",
+  "home.lead": "Doughnut Forge locks your files and messages on your iPhone, iPad, Android or computer and lets you share them with the people you trust.",
+  "features.lead": "Doughnut Forge locks your files and messages on your iPhone, iPad, Android or computer and lets you share them with the people you trust. However you send them, only they can open them.",
+  "features.cta.text": "Encrypt files and messages on your own device, and share them only with the people you choose.",
+  "meta.home.description": "Doughnut Forge: offline file encryption for iPhone, iPad, Android, Mac and PC. Encrypt files and messages for the people you choose. No account, no servers, no subscription.",
+  "meta.features.title": "Features: encrypt files, folders and messages without an account | Doughnut Forge",
+  "meta.features.description": "Encrypt files and messages on your own iPhone, iPad, Android or computer, and share them with people you trust, with encryption designed to resist future quantum computers. No account and no servers.",
+  "blog.cta.text": "Encrypt files and messages on your own iPhone, iPad, Android or computer and share them with the people you trust.",
+};
+
+test("files and messages: held until v31, English exactly, today's words kept until then", async () => {
+  const en = await strings("en");
+  const stages = await gated();
+  for (const [key, next] of Object.entries(FILES_AND_MESSAGES)) {
+    expect(stages[key], key).toBe("v31");
+    expect(en[key], key).toBe(next);
+    expect(before("en")[key], key).not.toContain("messages");
+  }
+});
