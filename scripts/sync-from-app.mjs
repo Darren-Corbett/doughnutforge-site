@@ -170,7 +170,41 @@ const pageParts = (lang, mac) => {
   };
 };
 
+// Phone-only languages (3.1) have no Mac listing: Arabic, Hebrew and Urdu take their
+// store copy from the App Store listing, Persian from Google Play, as the App Store
+// has no Persian (Darren, 7 December 2026). Google Play has no promotional text, so
+// "No subscription. No account. No servers." is the first sentence of its second paragraph.
+const PHONE_ONLY = { ar: ["ios", "ar-SA"], he: ["ios", "he"], ur: ["ios", "ur-PK"], fa: ["android", "fa"] };
+const readGooglePlay = (loc) => {
+  const dir = join(APP, "fastlane/metadata/android", loc);
+  const description = readFileSync(join(dir, "full_description.txt"), "utf8").trim();
+  const paragraphs = description.split(/\n\s*\n/).map((p) => p.trim());
+  return {
+    subtitle: readFileSync(join(dir, "short_description.txt"), "utf8").trim(),
+    promotionalText: "",
+    opening: paragraphs[0],
+    noSubscription: paragraphs[1],
+    closing: paragraphs.at(-1),
+    features: [...description.matchAll(/^• (.+?)\s*[:：]\s*(.+)$/gm)].map(([, title, text]) => ({ title, text })),
+  };
+};
+
 for (const lang of langs) {
+  if (PHONE_ONLY[lang]) {
+    const [platform, loc] = PHONE_ONLY[lang];
+    const listing = platform === "ios" ? readStore("ios", loc) : readGooglePlay(loc);
+    if (listing.features.length !== 8) throw new Error(`${lang}: expected 8 features in the ${platform} listing, found ${listing.features.length}`);
+    const parts =
+      platform === "ios"
+        ? pageParts(lang, listing)
+        : { headline: sentencesOf(lang, "mac.opening", listing.opening)[0], never: sentencesOf(lang, "noSubscription", listing.noSubscription)[0] };
+    writeJson(`src/i18n/store/${lang}.json`, {
+      _source: source(`fastlane/metadata/${platform}/${loc}`),
+      mac: { ...listing, parts },
+      ios: listing,
+    });
+    continue;
+  }
   const loc = STORE_LOCALE[lang] ?? lang;
   const mac = readStore("mac", loc);
   const ios = readStore("ios", loc);
