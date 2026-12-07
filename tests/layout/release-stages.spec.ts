@@ -542,3 +542,12 @@ for (const slug of ["doughnut-forge-vs-veracrypt", "doughnut-forge-vs-cryptomato
     }
   });
 }
+
+// Step 7b (owner, 3 December 2026): five new FAQ entries about messages and checking, from release day
+const FAQ_V31 = ["send", "tick", "oneTimeCode", "fileCards", "photoDetails"];
+test("3.1 released: the new FAQ entries on messages and checking", async ({ page }) => {
+  const on = reached("v31");
+  for (const id of FAQ_V31) for (const part of ["q", "a"]) expect((gated as Record<string, string>)[`faq.${id}.${part}`], `faq.${id}.${part}`).toBe("v31");
+  await page.goto("/support/");
+  for (const id of FAQ_V31) await expect(page.locator(`#faq-${id}`), id).toHaveCount(on ? 1 : 0);
+});
