@@ -699,3 +699,19 @@ Not claimed: Starling's survey figures (one bank's poll); any victims' stories; 
 | 20.16 | Next is 3.2: more ways to keep your messages private | `roadmap.v32.text` (exact) | 2026-12-07 |
 
 Not claimed: which platforms write messages (a question for the app); the keyboard (left to the white paper); permissions; any 3.2 detail beyond its summary (its lines say "keys", a mum-test word); dates; prices.
+
+## 3.1 lines in two live posts (held for the "v31" stage; step 7b, PROVISIONAL until the app's final 3.1 words)
+Written 7 December 2026 behind `<Stage from="v31">`; today's text stays behind `<Stage until="v31">`. App = strings on `chore/messages-notes-sweep` (5351eef2c, read only); P = the 3.1 prompt's facts.
+
+| # | Post | Claim at v31 | Source | Checked |
+|---|---|---|---|---|
+| V31.1 | share-encrypted-files | Swap contact cards once, check the card with a one-time code; then send files and messages only the other person can open | `roadmap.v31.check`, `roadmap.v31.messages`; App `contacts.json` verify.share.body | 2026-12-07 |
+| V31.2 | share-encrypted-files | The card is safe to share; others use it to lock files and messages for you, and only you can open them | the live post's own step 2; `roadmap.v31.messages` | 2026-12-07 |
+| V31.3 | share-encrypted-files | The one-time code is shown only once; send it a different way, like a text or a call; keep it private even after it is typed | App verify.code.once, verify.share.hint, verify.share.private | 2026-12-07 |
+| V31.4 | share-encrypted-files | Type their code when adding the card; it checks the card is theirs; the contact shows a tick; a code can be typed later under Contact code | App verify.enter.label, verify.share.body, verify.skipped; P (the tick) | 2026-12-07 |
+| V31.5 | share-encrypted-files | Both typed: extra protection, set up automatically | `roadmap.v31.layer` (exact) | 2026-12-07 |
+| V31.6 | share-encrypted-files | The sender is named only when the file matches that contact's new card (replaces "signed with the keys on", a mum-test word) | row 6.x of the live text; WP sender section | 2026-12-07 |
+| V31.7 | can-whatsapp-read-my-messages | In the Chats tab: write a message, add photos, videos or files, send it as a small file through WhatsApp or any app; only you and the people you choose can open it; never saved unlocked | `roadmap.v31.messages`, `roadmap.v31.unlocked` (exact); App messages.json explainer.file.detail ("Send it with any app you already use, like email or WhatsApp") | 2026-12-07 |
+| V31.8 | can-whatsapp-read-my-messages | Check each contact with a one-time code you pass on yourself; a checked contact shows a tick | `roadmap.v31.check`; P | 2026-12-07 |
+
+Not claimed: the app's 3.1 menu names for sharing a card (unchanged from the live post until the app's final words); new pictures (step 9).

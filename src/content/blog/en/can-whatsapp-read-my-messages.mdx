@@ -71,7 +71,16 @@ None of this means you should stop using WhatsApp. For everyday chat it works we
 
 ## Encrypting the file or message itself
 
+<Stage until="v31">
+
 This is what [Doughnut Forge](/) does. It encrypts files and short messages on your own device, for the people you choose. There is no account and there are no Doughnut Forge servers, so there is no company in the middle holding your messages.
+
+</Stage>
+<Stage from="v31">
+
+This is what [Doughnut Forge](/) does. It encrypts files and messages on your own device, for the people you choose. In its Chats tab, you write a message, add photos, videos or files if you like, and send it as a small file, through WhatsApp or any other app. Only you and the people you choose can open it. A message is never saved unlocked: it shows on screen only while it is open. There is no account and there are no Doughnut Forge servers, so there is no company in the middle holding your messages.
+
+</Stage>
 
 <Flow
   caption="An encrypted file goes from your device, through any channel, to the people you chose, and only they can open it."
@@ -83,7 +92,7 @@ This is what [Doughnut Forge](/) does. It encrypts files and short messages on y
 />
 
 - **Any route works.** <Stage until="v31">Send the encrypted file by email, in a chat, on a USB stick or through cloud storage. An encrypted message is plain text, so it can be pasted into an email, a chat or even a social media post, as long as the text arrives unchanged. Doughnut Forge has not been tested with every app the text might pass through.</Stage><Stage from="v31">Send the encrypted file or message by email, in a chat, on a USB stick or through cloud storage.</Stage>
-- **Only the people you choose can open it.** Each person needs Doughnut Forge and their own identity. You add them once, from their contact card.
+- **Only the people you choose can open it.** Each person needs Doughnut Forge and their own identity. You add them once, from their contact card.<Stage from="v31"> Check each contact with a one-time code you pass on yourself, and a checked contact shows a tick.</Stage>
 - **It does not hide everything.** The service that carries it can still see that something was sent or posted, when, and roughly how big it is. And anyone you send it to can copy what is inside.
 
 <Shot

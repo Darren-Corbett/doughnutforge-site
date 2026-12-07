@@ -17,7 +17,16 @@ import Send from "@lucide/astro/icons/send";
 import iphoneIdentity from "../../../assets/app/v2/en/iphone-identity-light.webp";
 import iphoneEncrypt from "../../../assets/app/v2/en/iphone-encrypt-light.webp";
 
+<Stage until="v31">
+
 **In short:** the safest way to share a private file is to encrypt it so that only the other person's own key can open it. Then it does not matter how you send it. You swap a public "contact card" with them once, check it really is theirs, and from then on you can send them files that no one else can read.
+
+</Stage>
+<Stage from="v31">
+
+**In short:** the safest way to share a private file is to lock it so that only the other person can open it. Then it does not matter how you send it. You swap contact cards with them once, check the card with a one-time code, and from then on you can send them files and messages that no one else can open.
+
+</Stage>
 
 ## The problem with sending a password with the file
 
@@ -30,6 +39,8 @@ That works, but it is fragile:
 - **Passwords get reused.** One shared password tends to end up protecting many files.
 
 If you do send a password-protected ZIP file, [Is a password-protected ZIP file secure?](https://doughnut-forge.app/blog/is-a-password-protected-zip-file-secure/) explains how to check its encryption and send it safely.
+
+<Stage until="v31">
 
 ## A better way: a public card and a private key
 
@@ -50,11 +61,41 @@ You share your card once. After that, anyone with it can send you files that onl
   ]}
 />
 
+</Stage>
+<Stage from="v31">
+
+## A better way: swap contact cards once
+
+With Doughnut Forge, no password travels with the file at all. Each of you has a contact card. It is safe to share with anyone: others use it to lock files and messages for you, and only you can open them.
+
+You swap cards once and check them with a one-time code. After that, you can send each other files that only the other person can open, and nothing secret ever travels with them.
+
+<Flow
+  caption="Sharing with Doughnut Forge: swap contact cards, check each card with a one-time code, then encrypt the file for that person and send it any way you like."
+  steps={[
+    { icon: IdCard, text: "Swap contact cards", tone: "violet" },
+    { icon: VerifiedCheck, text: "Type their one-time code", tone: "pink" },
+    { icon: FileLock, text: "Encrypt the file for them", tone: "blue" },
+    { icon: Send, text: "Send it however you like", tone: "green" },
+  ]}
+/>
+
+</Stage>
+
 ## With Doughnut Forge, step by step
 
 ### 1. Both of you create an identity
 
+<Stage until="v31">
+
 Each person installs Doughnut Forge and creates an identity. This makes the private key, which stays on the device, and 24 recovery words. Keep those words safe and never share them.
+
+</Stage>
+<Stage from="v31">
+
+Each person installs Doughnut Forge and creates an identity. It stays on the device, and comes with 24 recovery words. Keep those words safe and never share them.
+
+</Stage>
 
 ### 2. Swap contact cards
 
@@ -68,6 +109,8 @@ Your contact card is safe to share. It lets people encrypt files for you, but it
   caption="The Identity screen in the iPhone app. Share contact card sends your contact card."
 />
 
+<Stage until="v31">
+
 ### 3. Add their card to your contacts
 
 When you receive their card, open **Contacts** and choose **Add contact**, then pick the card file. You can add several cards at once. The app checks each card as you add it, but only comparing the contact code tells you it is the right person's card.<Stage from="first3"> A contact on an older card shows “Old card: ask for a new one” until they share their card again.</Stage>
@@ -77,6 +120,23 @@ When you receive their card, open **Contacts** and choose **Add contact**, then 
 Each contact has a short contact code. Ask the other person to read out the code shown on their own **Identity** screen, in person or on a call, and compare it with the code shown for them in your contacts. If they match, you have the right card.<Stage from="first3"> After the update to the new file format, everyone has a new code, so compare codes again when a contact sends you their new card.</Stage>
 
 This step matters most when the card reached you through a channel someone else could interfere with. Only add cards you received directly from the person they belong to. <Stage until="first3">If a card does not match a contact you already have, the app refuses it.</Stage><Stage from="first3">The app cannot tell on its own whether a card really belongs to the person who sent it. Comparing the contact code is the only way to know.</Stage>
+
+</Stage>
+<Stage from="v31">
+
+### 3. Send your one-time code
+
+When you share your card, the app shows you a one-time code, only once. Send it a different way from the card, like a text or a call. Keep the code private, even after it is typed.
+
+### 4. Add their card and type their code
+
+When you receive their card, open **Contacts** and choose **Add contact**, then pick the card file. Type the one-time code they sent you. It checks that the card is theirs. Then the contact shows a tick.
+
+Once you have both typed each other's code, what you send each other gets extra protection, set up automatically.
+
+Only add cards you received directly from the person they belong to. If you add a card without a code, you can type the code later, under **Contact code**.
+
+</Stage>
 
 <Shot
   src={iphoneEncrypt}
@@ -107,18 +167,39 @@ The other person opens the file in Doughnut Forge and decrypts it with their own
 
 </Stage>
 <Stage from="all3">
+<Stage until="v31">
 
 - **"Could not open this file":** the file was not encrypted for the identity on this device, or it is damaged. Ask the sender to encrypt it for you again, and to check they chose the right contact.
 - **"The sender is not in your Contacts, or their contact card is out of date.":** the file still opens, with this warning and "If you were not expecting this, check with the person who sent it before you open or use it." The app names a contact as the sender only when the file is signed with the keys on that contact's new card. Otherwise it shows that the sender is unknown. The name is only as reliable as the card: compare the contact code.
 - **"Sender not shown":** shown for files made with an older version of Doughnut Forge, and when opening a folder was stopped part-way. The line under it says which.
 
 </Stage>
+<Stage from="v31">
+
+- **"Could not open this file":** the file was not encrypted for the identity on this device, or it is damaged. Ask the sender to encrypt it for you again, and to check they chose the right contact.
+- **"The sender is not in your Contacts, or their contact card is out of date.":** the file still opens, with this warning and "If you were not expecting this, check with the person who sent it before you open or use it." The app names a contact as the sender only when the file matches that contact's new card. Otherwise it shows that the sender is unknown. The name is only as reliable as the card: check it with a one-time code.
+- **"Sender not shown":** shown for files made with an older version of Doughnut Forge, and when opening a folder was stopped part-way. The line under it says which.
+
+</Stage>
+</Stage>
 
 ## Good habits
+
+<Stage until="v31">
 
 - **Only add cards you received directly** from the person they belong to, and compare the contact code.
 - **Never send your recovery words or password** to anyone, for any reason.
 - **Folders encrypted on a computer open on computers.** They cannot be opened on iPhone<Stage until="android"> or iPad</Stage><Stage from="android">, iPad or Android</Stage>, so send single files to someone who uses a phone.
 - **Keep your recovery words safe.** If you lose them and your password, files sent to you cannot be opened.
+
+</Stage>
+<Stage from="v31">
+
+- **Only add cards you received directly** from the person they belong to, and check them with a one-time code.
+- **Never send your recovery words or password** to anyone, for any reason.
+- **Folders encrypted on a computer open on computers.** They cannot be opened on iPhone<Stage until="android"> or iPad</Stage><Stage from="android">, iPad or Android</Stage>, so send single files to someone who uses a phone.
+- **Keep your recovery words safe.** If you lose them and your password, files sent to you cannot be opened.
+
+</Stage>
 
 New to encrypting files? Start with [How to encrypt files on a Mac without using the cloud](/blog/encrypt-files-on-mac-without-cloud/), or read [Offline file encryption: how it works and what it protects](/blog/offline-encryption-privacy/). Questions are welcome on the [support page](/support/), and the [download page](/download/) lists every platform.
