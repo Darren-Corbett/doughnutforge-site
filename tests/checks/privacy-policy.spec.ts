@@ -89,7 +89,7 @@ test("the built privacy pages say exactly what the policy files say, in every la
 // stage, and the wording check accepts it as missing only until then
 test("the in-app purchase line is held back until the mobile pricing stage, in every language", () => {
   const held = (JSON.parse(readFileSync(`${dir}en.json`, "utf8")) as { held?: Record<string, string> }).held;
-  expect(held).toEqual({ sec2Purchase: "mobileFree", sec1Permissions: "v31" });
+  expect(held).toEqual({ sec2Purchase: "mobileFree", sec1Permissions: "v31", sec1DescV31: "v31" });
   expect(en.strings.sec2Purchase).toBe(
     "If you buy the in-app purchase, Apple or Google keeps a record of the purchase under its own privacy policy. The developer does not receive your files, keys or contacts.",
   );
@@ -125,4 +125,19 @@ test("the permissions paragraph is held back until 3.1 is released, in every lan
   expect(held?.sec1Permissions).toBe("v31");
   expect(en.strings.sec1Permissions).toBe(PERMISSIONS);
   for (const { code } of languages) expect(read(code).strings.sec1Permissions, code).toBeTruthy();
+});
+
+// From 3.1 section 1 also lists .vltm2 message files as kept on your device
+// (Darren, 7 December 2026): sec1DescV31 replaces sec1Desc at v31 ("retired" is
+// shown until its stage, "held" from it); every language names the file in code
+test("section 1 lists message files from v31, replacing today's paragraph, in every language", () => {
+  const policy = JSON.parse(readFileSync(`${dir}en.json`, "utf8")) as { retired?: Record<string, string> };
+  expect(policy.retired).toEqual({ sec1Desc: "v31" });
+  expect(en.strings.sec1DescV31).toBe(
+    en.strings.sec1Desc!.replace(
+      'contact cards and <code class="k2">.vlt2</code> files generated',
+      'contact cards, <code class="k2">.vlt2</code> files and <code class="k3">.vltm2</code> message files generated',
+    ),
+  );
+  for (const { code } of languages) expect(read(code).strings.sec1DescV31, code).toContain('<code class="k3">.vltm2</code>');
 });
