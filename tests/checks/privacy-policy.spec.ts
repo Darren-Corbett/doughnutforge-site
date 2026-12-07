@@ -89,7 +89,7 @@ test("the built privacy pages say exactly what the policy files say, in every la
 // stage, and the wording check accepts it as missing only until then
 test("the in-app purchase line is held back until the mobile pricing stage, in every language", () => {
   const held = (JSON.parse(readFileSync(`${dir}en.json`, "utf8")) as { held?: Record<string, string> }).held;
-  expect(held).toEqual({ sec2Purchase: "mobileFree" });
+  expect(held).toEqual({ sec2Purchase: "mobileFree", sec1Permissions: "v31" });
   expect(en.strings.sec2Purchase).toBe(
     "If you buy the in-app purchase, Apple or Google keeps a record of the purchase under its own privacy policy. The developer does not receive your files, keys or contacts.",
   );
@@ -113,3 +113,16 @@ for (const code of ["en", "en-US"])
     expect(read(code).strings.sec1Desc).toBe(SEC1);
   });
 
+
+// From 3.1 the app can add photos and videos to a message and take them with the
+// camera, so section 1 says what it asks for (DRAFT, app advisor 7 December 2026,
+// Android to be confirmed); held back until 3.1 is released, in every language
+const PERMISSIONS =
+  "The app asks for a permission only when it needs one, and says why in one line. It does not ask for access to your photo library: when you add photos or videos to a message, you choose them in your device's own picker, and the app sees only the ones you choose. On iPhone and iPad, it asks to use the camera and microphone only when you tap to take a photo or video. If you say no, everything else works. Nothing you choose or take leaves your device unless you send it yourself.";
+
+test("the permissions paragraph is held back until 3.1 is released, in every language", () => {
+  const held = (JSON.parse(readFileSync(`${dir}en.json`, "utf8")) as { held?: Record<string, string> }).held;
+  expect(held?.sec1Permissions).toBe("v31");
+  expect(en.strings.sec1Permissions).toBe(PERMISSIONS);
+  for (const { code } of languages) expect(read(code).strings.sec1Permissions, code).toBeTruthy();
+});
