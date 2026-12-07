@@ -11433,5 +11433,27 @@
         "backTranslation": "Everything you send them then gets a second lock. It is set up through the app's existing encryption."
       }
     ]
+  },
+  "ar": {
+    "status": "reviewed",
+    "reviewedBy": "subagent (independent of the drafter)",
+    "reviewedAt": "2026-12-07",
+    "findings": [
+      {
+        "key": "offline.text",
+        "severity": "note",
+        "issue": "Keeps 'keys' as the English does (an open mum-test hit); follows the English when Darren changes it."
+      },
+      {
+        "key": "faq.unlock.a",
+        "severity": "note",
+        "issue": "The purchase is named «تشفير الملفات» as in the app's messages.json; to check against the Arabic store listing."
+      },
+      {
+        "key": "roadmap.v2.text",
+        "severity": "note",
+        "issue": "«طريقة للعودة» is vaguer than 'a way back in'; a history line, left as it is."
+      }
+    ]
   }
 }
