@@ -24,7 +24,7 @@ import iphoneEncrypt from "../../../assets/app/v2/en/iphone-encrypt-light.webp";
 </Stage>
 <Stage from="v31">
 
-**In short:** the safest way to share a private file is to lock it so that only the other person can open it. Then it does not matter how you send it. You swap contact cards with them once, check the card with a one-time code, and from then on you can send them files and messages that no one else can open.
+**In short:** the safest way to share a private file is to lock it so that only the other person can open it. Then it does not matter how you send it. You swap contact cards with them once and check the card with a one-time code. From then on, you can send them files and messages that no one else can open.
 
 </Stage>
 
@@ -71,7 +71,7 @@ With Doughnut Forge, no password travels with the file at all. Each of you has a
 You swap cards once and check them with a one-time code. After that, you can send each other files that only the other person can open, and nothing secret ever travels with them.
 
 <Flow
-  caption="Sharing with Doughnut Forge: swap contact cards, check each card with a one-time code, then encrypt the file for that person and send it any way you like."
+  caption="Sharing with Doughnut Forge: swap contact cards and check each card with a one-time code. Then encrypt the file for that person and send it any way you like."
   steps={[
     { icon: IdCard, text: "Swap contact cards", tone: "violet" },
     { icon: VerifiedCheck, text: "Type their one-time code", tone: "pink" },
@@ -177,7 +177,7 @@ The other person opens the file in Doughnut Forge and decrypts it with their own
 <Stage from="v31">
 
 - **"Could not open this file":** the file was not encrypted for the identity on this device, or it is damaged. Ask the sender to encrypt it for you again, and to check they chose the right contact.
-- **"The sender is not in your Contacts, or their contact card is out of date.":** the file still opens, with this warning and "If you were not expecting this, check with the person who sent it before you open or use it." The app names a contact as the sender only when the file matches that contact's new card. Otherwise it shows that the sender is unknown. The name is only as reliable as the card: check it with a one-time code.
+- **"The sender is not in your Contacts, or their contact card is out of date.":** the file still opens, with this warning. The app names a contact as the sender only when the file matches that contact's new card. Otherwise it shows that the sender is unknown. The name is only as reliable as the card: check it with a one-time code. The app also says: "If you were not expecting this, check with the person who sent it before you open or use it."
 - **"Sender not shown":** shown for files made with an older version of Doughnut Forge, and when opening a folder was stopped part-way. The line under it says which.
 
 </Stage>
