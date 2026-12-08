@@ -1,9 +1,12 @@
 // The long reading pages on wide screens (owner, 2 December 2026). From 1024px a blog
 // post's title, date and text share one centred 720px column, with the text straight on
 // the page in 18px. From 1200px the white paper adds a sticky "On this page" list beside
-// the text, centred together, that marks the section being read. Phones and tablets
-// keep their layout, and no other page changes.
+// the text, centred together, that marks the section being read. The other long text
+// pages that had a card (stats, privacy, legal, and the answered questions and known
+// issues) read the same way from 1024px, their tables filling the column (owner,
+// 8 December 2026). Phones and tablets keep their layout.
 import { type Page } from "@playwright/test";
+import { readFileSync } from "node:fs";
 import { siteLanguages } from "../../src/i18n/site-languages";
 import { expect, test } from "../support/browser";
 import { reached } from "../support/release";
@@ -49,10 +52,58 @@ test("blog post on phone and tablet: the layout of before", async ({ page }) => 
   expect(await style(page, ".prose", "border-top-width")).toBe("2px");
 });
 
-test("other long pages keep their card on wide screens", async ({ page }) => {
-  await open(page, "/privacy/", 1280);
-  expect((await rect(page, ".prose")).width).toBe(672);
-  expect(await style(page, ".prose", "border-top-width")).toBe("2px");
+// The issue pages exist only when a list has an issue (src/data/issues.json, or ISSUES_FILE)
+type Item = { slug: string };
+const issues = JSON.parse(readFileSync(process.env.ISSUES_FILE ?? new URL("../../src/data/issues.json", import.meta.url).pathname, "utf8")) as Record<"answered" | "known", Item[]>;
+const ISSUE_PAGES = (
+  [
+    ["answered", "/support/answered/"],
+    ["known", "/support/known-issues/"],
+  ] as const
+).flatMap(([list, path]) => (issues[list].length ? [path, `${path}${issues[list][0]!.slug}/`] : []));
+// The pages that had a card on every width ("always") keep it on phones; the others ("wide") had none there
+const CARD_ON_PHONES = new Set(ISSUE_PAGES);
+const READING_PAGES = ["/stats/", "/privacy/", "/legal/", "/de/privacy/", ...ISSUE_PAGES];
+
+for (const path of READING_PAGES) {
+  for (const width of WIDE) {
+    test(`${path} at ${width}px: title and text in one centred 720px column, no card`, async ({ page }) => {
+      await open(page, path, width);
+      const text = await rect(page, ".prose");
+      expect(text.width).toBe(720);
+      expect(Math.abs(text.left - (width - text.right))).toBeLessThanOrEqual(2);
+      expect((await rect(page, "h1")).left).toBe(text.left);
+      expect(await style(page, ".prose", "border-top-width")).toBe("0px");
+      expect(await style(page, ".prose", "background-color")).toBe("rgba(0, 0, 0, 0)");
+      expect(await style(page, ".prose p", "font-size")).toBe("18px");
+    });
+  }
+
+  test(`${path} on phone and tablet: the layout of before`, async ({ page }) => {
+    const card = CARD_ON_PHONES.has(path);
+    await open(page, path, 360);
+    expect(await style(page, ".prose", "border-top-width")).toBe(card ? "2px" : "0px");
+    expect(await style(page, ".prose p", "font-size")).toBe("17px");
+    expect(await rect(page, ".prose")).toMatchObject({ left: 16, width: 328 });
+    await open(page, path, 768);
+    expect(await rect(page, ".prose")).toMatchObject({ left: 24, width: 672 });
+    expect(await style(page, ".prose", "border-top-width")).toBe("2px");
+  });
+}
+
+// The stats tables fill the text column, as the white paper's do (shown once the numbers load)
+test("/stats/ at 1280px: the tables fill the text column", async ({ page }) => {
+  await open(page, "/stats/", 1280);
+  await page.locator("section.numbers").evaluateAll((all) => all.forEach((s) => s.removeAttribute("hidden")));
+  const text = await rect(page, ".prose");
+  const tables = await page.locator("table.totals").evaluateAll((all) =>
+    all.map((t) => {
+      const b = t.getBoundingClientRect();
+      return { left: Math.round(b.left), right: Math.round(b.right) };
+    }),
+  );
+  expect(tables.length).toBeGreaterThan(0);
+  for (const table of tables) expect(table).toEqual({ left: text.left, right: text.right });
 });
 
 test.describe("white paper", () => {
