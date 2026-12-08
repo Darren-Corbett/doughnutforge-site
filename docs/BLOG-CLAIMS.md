@@ -660,7 +660,7 @@ Not claimed: who is targeted most; any figures; any product or service beyond th
 
 | # | Claim in the post | Source | Checked |
 |---|---|---|---|
-| 19.1 | Short clips in a loved one's voice "to impersonate a close relative in a crisis situation, asking for immediate financial assistance or demanding a ransom" | FB (exact) | 2026-12-07 |
+| 19.1 | Clips in a loved one's voice "to impersonate a close relative in a crisis situation, asking for immediate financial assistance or demanding a ransom" | FB (exact) | 2026-12-07 |
 | 19.2 | AI "can now copy someone's voice from as little as 3 seconds of audio, perhaps taken from a video online" | AA (exact); SB ("from as little as three seconds of audio") | 2026-12-07 |
 | 19.3 | The FBI and Age UK both recommend a family safe phrase | FB ("Create a secret word or phrase with your family"); AA ("agree a 'safe phrase' with close family, a word only you know") | 2026-12-07 |
 | 19.4 | "never share that phrase by text or online, where a fraudster could find it" | AA (exact) | 2026-12-07 |
