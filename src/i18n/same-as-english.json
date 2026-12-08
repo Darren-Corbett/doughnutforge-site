@@ -539,15 +539,68 @@
     "whitePaper.earlier.link"
   ],
   "ar": [
-    "whitePaper.earlier.link"
+    "whitePaper.earlier.link",
+    "press.shots.label",
+    "roadmap.v2.title",
+    "roadmap.v3.title",
+    "roadmap.v31.title",
+    "roadmap.v32.title",
+    "roadmap.v33.title",
+    "roadmap.v34.title",
+    "roadmap.v4.title",
+    "roadmap.v41.title",
+    "technical.keys.derivation.text",
+    "technical.stored.memory.text",
+    "technical.stored.passes.text",
+    "technical.stored.lanes.text",
+    "technical.unlock.mac.label",
+    "technical.unlock.windows.label",
+    "technical.unlock.android.label"
   ],
   "he": [
-    "whitePaper.earlier.link"
+    "whitePaper.earlier.link",
+    "press.shots.label",
+    "press.download",
+    "roadmap.v2.title",
+    "roadmap.v3.title",
+    "roadmap.v31.title",
+    "roadmap.v32.title",
+    "roadmap.v33.title",
+    "roadmap.v34.title",
+    "roadmap.v4.title",
+    "roadmap.v41.title",
+    "technical.keys.derivation.text",
+    "technical.stored.memory.text",
+    "technical.stored.passes.text",
+    "technical.stored.lanes.text",
+    "technical.unlock.mac.label",
+    "technical.unlock.windows.label",
+    "technical.unlock.android.label"
   ],
   "fa": [
-    "whitePaper.earlier.link"
+    "whitePaper.earlier.link",
+    "press.shots.label",
+    "technical.keys.derivation.text",
+    "technical.unlock.mac.label",
+    "technical.unlock.windows.label",
+    "technical.unlock.android.label"
   ],
   "ur": [
-    "whitePaper.earlier.link"
+    "whitePaper.earlier.link",
+    "press.shots.label",
+    "roadmap.v2.title",
+    "roadmap.v3.title",
+    "roadmap.v31.title",
+    "roadmap.v32.title",
+    "roadmap.v33.title",
+    "roadmap.v34.title",
+    "roadmap.v4.title",
+    "roadmap.v41.title",
+    "technical.stored.memory.text",
+    "technical.stored.passes.text",
+    "technical.stored.lanes.text",
+    "technical.unlock.mac.label",
+    "technical.unlock.windows.label",
+    "technical.unlock.android.label"
   ]
 }
