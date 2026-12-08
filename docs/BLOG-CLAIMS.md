@@ -716,3 +716,22 @@ Written 7 December 2026 behind `<Stage from="v31">`; today's text stays behind `
 | V31.8 | can-whatsapp-read-my-messages | Check each contact with a one-time code you pass on yourself; a checked contact shows a tick | `roadmap.v31.check`; P | 2026-12-07 |
 
 Not claimed: the app's 3.1 menu names for sharing a card (unchanged from the live post until the app's final words); new pictures (step 9).
+
+## Post 21: Is it safe to email a copy of your passport? (draft)
+`src/content/blog/en/email-a-copy-of-your-passport.mdx`, phrase "is it safe to email a copy of my passport". Backlog row Q5. Drafted 8 December 2026, `draft: true` until the owner's yes; every source opened live on that day. No UK government page answers the question (backlog limit), so the copy advice is the Dutch government's and is credited to it; its Dutch is translated in the post. Sources: NL = [Rijksoverheid: Hoe maak ik een veilige kopie van mijn identiteitsbewijs?](https://www.rijksoverheid.nl/onderwerpen/identiteitsfraude/vraag-en-antwoord/veilige-kopie-identiteitsbewijs) (no date on the page); RW = [GOV.UK: Prove your right to work to an employer](https://www.gov.uk/prove-right-to-work); IT = [ICO: Identity theft](https://ico.org.uk/for-the-public/identity-theft/) (no date on the page).
+
+| # | Claim in the post | Source | Checked |
+|---|---|---|---|
+| 21.1 | Identity theft is when your personal information, "such as your name, date of birth", is used by someone else | IT (exact) | 2026-12-08 |
+| 21.2 | Not a British or Irish citizen: prove your right to work with "a share code", got online | RW ("you can use ... a share code - you can get a share code online") | 2026-12-08 |
+| 21.3 | British or Irish passport: some employers use an online identity service; "Ask your employer if they offer this." | RW (exact) | 2026-12-08 |
+| 21.4 | The Dutch government's app is KopieID; its steps: cross out what is not needed, watermark with who and why plus the date | NL ("Met de KopieID-app maakt u ... een veilige kopie"; the steps) | 2026-12-08 |
+| 21.5 | "cross out details that are not needed by the recipient"; examples: citizen service number, passport photo | NL ("Streep gegevens door die niet noodzakelijk zijn voor de ontvanger"; "Bijvoorbeeld het burgerservicenummer (bsn) of de pasfoto") | 2026-12-08 |
+| 21.6 | With the watermark, a copy that reaches a fraudster is "harder to commit fraud with" | NL ("Dan is het dankzij de KopieID-app moeilijker om ermee te frauderen") | 2026-12-08 |
+| 21.7 | KopieID only saves a copy if the phone or tablet has a password set | NL ("Opslaan kan alleen als u een wachtwoord heeft ingesteld op uw telefoon of tablet") | 2026-12-08 |
+| 21.8 | Doughnut Forge: encrypt for the people you choose, only they can open it; both need the app; swap contact cards once before the first file | as row 11 (ZIP post) and the share-encrypted-files post; today's wording (the 3.1 one-time code is not mentioned) | repo |
+| 21.9 | Report a lost or stolen passport to the issuer; Cifas protective registration ("carry out extra checks"); bank, credit file, police crime reference number | IT (exact and steps) | 2026-12-08 |
+| 21.10 | WhatsApp messages travel encrypted; chat backups are stored elsewhere | the WhatsApp post's rows (post 6) | repo |
+| R21.1 | *Reasoning:* email copies stay in sent folders, inboxes and backups; ask what it is for and how long they keep it; send to a checked address; delete your own copies; a photo and a scan show the same details; any photo editor can draw over a detail and add text | general reasoning | 2026-12-08 |
+
+Not claimed: legal advice on who may ask for ID; right-to-rent rules; that KopieID reads UK passports; any figures.
