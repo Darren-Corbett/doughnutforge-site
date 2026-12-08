@@ -13,9 +13,9 @@ const { t } = useStrings(lang.code);
 ---
 
 <Base lang={lang} title={t("meta.legal.title")} description={t("meta.legal.description")} image="/og/legal.png">
-  <PageHero title={t("legal.title")} />
-  <div class="section">
-    <Prose sheet="wide">
+  <PageHero title={t("legal.title")} column="reading-column" />
+  <div class="section reading-column">
+    <Prose sheet="wide" reading>
       <h2>{t("legal.trademarks.title")}</h2>
       <p>{t("legal.trademarks.apple")}</p>
       <p>{t("legal.trademarks.microsoft")}</p>

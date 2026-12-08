@@ -5,15 +5,16 @@ interface Props {
   class?: string;
   /** "always" by default. "wide": a page that is one long text, where on phones the
       card's edge and padding would cut lines short, so the card starts at 640px.
-      "reading": as "wide", but from 1024px the text sits straight on the page in a
-      larger size, for the long reading pages (blog posts, the white paper).
       "none": text inside another layout, such as a ruled row, with no card. */
-  sheet?: "always" | "wide" | "reading" | "none";
+  sheet?: "always" | "wide" | "none";
+  /** From 1024px the text sits straight on the page in a larger size, in the page's
+      720px reading column (owner, 2 and 8 December 2026). Phones and tablets keep the sheet. */
+  reading?: boolean;
 }
-const { class: className = "", sheet = "always" } = Astro.props;
+const { class: className = "", sheet = "always", reading = false } = Astro.props;
 ---
 
-<div class:list={["prose", `sheet-${sheet}`, className]}>
+<div class:list={["prose", `sheet-${sheet}`, { reading }, className]}>
   <slot />
 </div>
 
@@ -133,8 +134,7 @@ const { class: className = "", sheet = "always" } = Astro.props;
     background: none;
   }
   @media (max-width: 639px) {
-    .sheet-wide,
-    .sheet-reading {
+    .sheet-wide {
       padding: 0;
       border: 0;
       border-radius: 0;
@@ -144,7 +144,7 @@ const { class: className = "", sheet = "always" } = Astro.props;
   /* Wide screens: no card, a larger size and more space between lines, in the
      720px column (owner, 2 December 2026) */
   @media (min-width: 1024px) {
-    .sheet-reading {
+    .reading {
       max-width: none;
       padding: 0;
       border: 0;
@@ -153,10 +153,10 @@ const { class: className = "", sheet = "always" } = Astro.props;
       font-size: 18px;
       line-height: 1.7;
     }
-    .sheet-reading :global(h2) {
+    .reading :global(h2) {
       --fs: 24px;
     }
-    .sheet-reading :global(h3) {
+    .reading :global(h3) {
       --fs: 20px;
     }
   }

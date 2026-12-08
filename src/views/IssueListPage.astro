@@ -19,9 +19,9 @@ const ogImage = { answered: "/og/answered.png", known: "/og/known-issues.png" }[
 ---
 
 <Base lang={lang} title={t(`meta.${list}.title` as UiKey)} description={t(`meta.${list}.description` as UiKey)} image={ogImage}>
-  <PageHero title={t(key("title"))} lead={t(key("lead"))} />
-  <div class="section">
-    <Prose>
+  <PageHero title={t(key("title"))} lead={t(key("lead"))} column="reading-column" />
+  <div class="section reading-column">
+    <Prose reading>
       <ul class="issues" role="list">
         {
           issues[list].map((item) => (

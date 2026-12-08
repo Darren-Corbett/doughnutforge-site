@@ -33,9 +33,9 @@ const sections: { title: PolicyKey; texts: PolicyKey[] }[] = [
 ---
 
 <Base lang={lang} title={`${policyTitle(lang.code)} | ${site.name}`} description={t("meta.privacy.description")} image="/og/privacy.png">
-  <PageHero title={html("title")} lead={html("effectiveDate")} policyKeys={{ title: "title", lead: "effectiveDate" }} html />
-  <div class="section">
-    <Prose sheet="wide">
+  <PageHero title={html("title")} lead={html("effectiveDate")} policyKeys={{ title: "title", lead: "effectiveDate" }} html column="reading-column" />
+  <div class="section reading-column">
+    <Prose sheet="wide" reading>
       <p data-policy="hero" set:html={html("hero")} />
       {
         sections.map((s) => (

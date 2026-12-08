@@ -51,9 +51,9 @@ const optOut = {
 ---
 
 <Base lang={lang} title={t("meta.stats.title")} description={t("meta.stats.description")} image="/og/stats.png">
-  <PageHero title={t("stats.title")} />
-  <div class="section">
-    <Prose sheet="wide">
+  <PageHero title={t("stats.title")} column="reading-column" />
+  <div class="section reading-column">
+    <Prose sheet="wide" reading>
       <p>{t("stats.intro")}</p>
       <h2>{t("stats.counted.title")}</h2>
       <p>{t("stats.counted.intro")}</p>

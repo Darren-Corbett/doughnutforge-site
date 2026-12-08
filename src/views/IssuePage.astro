@@ -20,9 +20,9 @@ const description = paragraphs(item.answer)[0]!.slice(0, 155);
 ---
 
 <Base lang={lang} title={`${item.title} | Doughnut Forge`} description={description} image="/og/support.png">
-  <PageHero title={item.title} />
-  <div class="section">
-    <Prose>
+  <PageHero title={item.title} column="reading-column" />
+  <div class="section reading-column">
+    <Prose reading>
       <h2>{t("issue.question")}</h2>
       <div data-issue="question">{paragraphs(item.question).map((p) => <p>{p}</p>)}</div>
       <h2>{t("issue.answer")}</h2>
