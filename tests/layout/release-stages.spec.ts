@@ -86,7 +86,8 @@ test("every store has 3.0: the new format's copy and the white paper", async ({ 
   await page.goto("/security/");
   await expect(page.locator("main")).toContainText(await uiNow("en", "security.quantum.title"));
   // The owner's stage-3 headline (20 November 2026), never "Post-quantum encryption and signatures"
-  expect((await uiNow("en", "security.quantum.title")).includes("protection designed for the quantum age")).toBe(on);
+  // From 3.1 the headline passes the mum test: "Built for the long term" (security.quantum.title, v31)
+  expect((await uiNow("en", "security.quantum.title")).includes("protection designed for the quantum age")).toBe(on && !reached("v31"));
   expect(await uiNow("en", "security.quantum.title")).not.toMatch(/encryption and signatures/i);
   // The white paper: its page, its PDF and every link to it
   await expect(page.locator('a[href="/security/white-paper/"]')).toHaveCount(on ? 2 : 0);
@@ -208,14 +209,14 @@ test("3.1 released: the roadmap for release day", async ({ page }) => {
     "Private messages: write a message, add photos, videos or files, and send it as a small file. Only you and the people you choose can open it.",
     "A message is never saved unlocked: it shows on screen only while it is open.",
     "Check a contact with a short code you pass on yourself.",
-    "Once you have both typed each other’s code, what you send each other gets extra protection, set up automatically.",
+    "Once you have both typed each other's code, what you send each other gets extra protection, set up automatically.",
   ]);
   expect(await page.locator('[data-roadmap="next"] h3').allInnerTexts()).toEqual(["Doughnut Forge 3.2"]);
   await release("next", "Doughnut Forge 3.2", "More ways to keep your messages private.", [
     "If you choose, send a message as three pieces, each a different way, say email, WhatsApp and a USB stick. As long as no one gets two of them, it stays private, even if encryption is broken one day.",
     "Split a file into three pieces to keep in different places. As long as no one gets two of them, it stays private in the same way.",
     "Once you and a checked contact have both sent something, your messages use keys that change and are then thrown away. A copy someone saves stays private, even if they get your recovery words later.",
-    "Messages between you and a checked contact prove to the two of you who sent them, and can’t be used to prove it to anyone else.",
+    "Messages between you and a checked contact prove to the two of you who sent them, and can't be used to prove it to anyone else.",
     "Choose a time after which your device forgets your messages with a contact.",
   ]);
   expect(await page.locator('[data-roadmap="then"] h3').allInnerTexts()).toEqual(["Doughnut Forge 3.3"]);
@@ -337,7 +338,11 @@ test("mobile pricing stage: the free phrase and the paid apps, in the guide's wo
   test.skip(!reached("mobileFree"), "phones are not free yet");
   const { free } = pricingSplit(platforms, release.storesWith3);
   const devices = free.flatMap((id) => (id === "ios" ? ["iPhone", "iPad"] : ["Android"]));
-  const on = `On ${devices.length > 2 ? `${devices.slice(0, -1).join(", ")} and ${devices.at(-1)}` : devices.join(" and ")}, Doughnut Forge is free to download and use, including text encryption and opening anything sent to you. Encrypting files, photos and videos is a one-time purchase.`;
+  // From 3.1 the free phrase names messages (step 7b, PROVISIONAL until the app's final words)
+  const what = reached("v31")
+    ? ": write and reply to messages, and open anything sent to you. Encrypting files, and adding photos, videos or files to a message, is a one-time purchase."
+    : ", including text encryption and opening anything sent to you. Encrypting files, photos and videos is a one-time purchase.";
+  const on = `On ${devices.length > 2 ? `${devices.slice(0, -1).join(", ")} and ${devices.at(-1)}` : devices.join(" and ")}, Doughnut Forge is free to download and use${what}`;
   for (const path of ["/pricing/", "/support/", "/press/"]) {
     await page.goto(path);
     // textContent: the FAQ answers sit in closed <details>
