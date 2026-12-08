@@ -87,6 +87,21 @@ const LANGS = {
   // "hãy xác minh" (check) is not matched, only "đã / được xác minh" (verified).
   // "được xác thực" is "authenticated" (Technical details), so only after a person.
   vi: { verified: W`(?:đã|được) (?:xác minh|kiểm chứng)|(?:liên hệ|người gửi|danh tính) (?:đã )?(?:được )?xác thực`, tamper: W`giả mạo|bị can thiệp|bị sửa đổi`, proves: W`chứng minh|xác minh|xác thực|đảm bảo`, sender: W`ai đã gửi|người gửi`, notYet: W`chưa` },
+  // Right to left (from 3.1). Each "verified" is the app's own word for "Verified"
+  // (common.json shell.createPassword.verified, contacts.json metrics.verifiedLinks),
+  // never its word for "checked" (the tick, contacts.json verify.checked).
+  // Arabic: "تم التحقق" (was verified), "موثّق" (attested); the site says "فحص" for checked.
+  // A word may carry "ال" (the) or "و" (and) in front.
+  ar: { verified: W`تم التحقق|(?:و?ال)?(?:موثّ?ق\w*|متحقَّ?ق منه\w*)`, tamper: W`(?:و?ال)?(?:تلاعب\w*|عبث)`, proves: W`يثبت|تثبت|يتحقق|يؤكد|يضمن`, sender: W`من أرسل\w*|(?:و?ال)?مرسل\w*`, notYet: W`بعد` },
+  // Hebrew: "אומת" (was verified), "מאומת" (verified); the site says "נבדק" for checked.
+  // A word may carry ה (the), ו (and) or ש (that) in front.
+  he: { verified: W`[הוש]?(?:אומת\w*|מאומת\w*)`, tamper: W`[הו]?(?:שיבוש\w*|שובש\w*|זיוף|מזויף\w*|חבלה)`, proves: W`מוכיח\w*|מאמת\w*|מאשר\w*|מבטיח\w*`, sender: W`מי שלח\w*|[הו]?שולח\w*`, notYet: W`עדיין|עוד לא` },
+  // Persian: "تأیید شد" / "تأییدشده" (verified), with a space or a zero-width non-joiner;
+  // "تأیید" alone (confirm) is not matched. The site says "بررسی" for checked.
+  fa: { verified: W`ت[أا]یید[\s\u200c]?شد\w*|احراز[\s\u200c]?شده`, tamper: W`دستکاری\w*`, proves: W`ثابت می[\s\u200c]?کند|تأیید می[\s\u200c]?کند|تضمین می[\s\u200c]?کند|اثبات می[\s\u200c]?کند`, sender: `${W`چه کسی`}.{0,40}${W`فرستاد\w*`}|${W`فرستنده\w*`}`, notYet: W`هنوز` },
+  // Urdu: "تصدیق شدہ" (verified), "تصدیق ہو گئی" (was verified); "تصدیق کر لیں" (check
+  // with) is not matched. The site says "چیک" for checked.
+  ur: { verified: W`تصدیق[\s\u200c]?شد\w*|تصدیق ہو (?:گئی|گیا|گئے)`, tamper: W`چھیڑ[\s\u200c]?چھاڑ|رد[\s\u200c]?و[\s\u200c]?بدل`, proves: W`ثابت کرت\w*|تصدیق کرت\w*|ضمانت دیت\w*`, sender: `${W`کس نے`}.{0,20}${W`بھیج\w*`}|${W`بھیجنے وال\w*`}`, notYet: W`ابھی` },
 };
 
 // Verifying a person: a verify or confirm word (any form, "verifying" too)
@@ -138,6 +153,14 @@ const IDENTITY = {
   th: "(?:ตรวจสอบ|ยืนยัน)(?:ตัวตน|ผู้ติดต่อ)|ตัวตนที่แท้จริง",
   // "liên hệ" is singular and plural, so "mã liên hệ" and "thẻ liên hệ" are left out
   vi: `${near(String.raw`xác minh|xác nhận|xác thực`, String.raw`bạn là ai|danh tính|(?<!(?:mã|thẻ) )liên hệ`)}|${W`danh tính thực`}`,
+  // Plural "جهات الاتصال" (contacts), not "جهة اتصال" / "رمز جهة الاتصال" (a contact, the contact code)
+  ar: `${near(String.raw`(?:و?ال)?تحقق\w*|يتحقق|تأكيد|يؤكد|إثبات|يثبت`, String.raw`من (?:أنت|أنتم|هو|هي)|(?:ال)?هوي\w*|جهات الاتصال`)}|${W`(?:ال)?هوية الحقيقية`}`,
+  // Plural "אנשי קשר" (contacts), not "איש קשר" (a contact)
+  he: `${near(String.raw`[לו]?אמת\w*|מאמת\w*|לאשר|מאשר\w*|להוכיח|מוכיח\w*`, String.raw`מי (?:אתה|את|אתם|הוא|היא)|[הו]?זהות\w*|אנשי (?:ה)?קשר`)}|${W`(?:ה)?זהות האמיתית`}`,
+  // "مخاطبان" (contacts), not "مخاطب" (a contact) or "کد مخاطب" (contact code)
+  fa: `${near(String.raw`ت[أا]یید\w*|احراز|اثبات\w*`, String.raw`چه کسی هستید|هویت\w*|مخاطبان\w*`)}|${W`هویت واقعی`}`,
+  // "رابطوں" (contacts, plural), not "رابطہ" (a contact) or "رابطہ کوڈ" (contact code)
+  ur: `${near(String.raw`تصدیق|ثابت|توثیق`, String.raw`آپ کون ہیں|شناخت|رابطوں`)}|${W`(?:اصل|حقیقی) شناخت`}`,
 };
 for (const [lang, identity] of Object.entries(IDENTITY)) LANGS[lang].identity = identity;
 
