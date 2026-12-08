@@ -74,7 +74,7 @@ export default {
   "features.private.title": "Riêng tư ngay từ đầu",
   "features.offline.title": "Hoạt động không cần internet",
   "features.longTerm.text": "Được thiết kế để giữ tệp của bạn riêng tư, kể cả trước các máy tính lượng tử trong tương lai.",
-  "offline.text": "Không thuê bao, không tài khoản, không máy chủ và không theo dõi. Doughnut Forge hoạt động hoàn toàn trên thiết bị của bạn, kể cả khi không có kết nối internet. Khóa và danh bạ của bạn luôn ở bên bạn, trong tầm kiểm soát của bạn.",
+  "offline.text": "Không thuê bao, không tài khoản, không máy chủ và không theo dõi. Doughnut Forge hoạt động hoàn toàn trên thiết bị của bạn, kể cả khi không có kết nối internet. Danh tính và danh bạ của bạn luôn ở bên bạn, trong tầm kiểm soát của bạn.",
   "features.languages.label": "Ngôn ngữ",
   "features.ios.title": "Trên iPhone và iPad",
   "features.ios.text": "Ứng dụng iPhone và iPad có thêm một vài tính năng riêng.",

@@ -103,7 +103,7 @@ export default {
   "features.longTerm.text": "Designed to keep your files private even against future quantum computers.",
   // On the features, pricing and press pages: the iPhone and iPad store listing's paragraph without "You pay once, and the app is yours."
   "offline.text":
-    "No subscription, no account, no servers and no tracking. Doughnut Forge works entirely on your device, even without an internet connection. Your keys and contacts stay with you, under your control.",
+    "No subscription, no account, no servers and no tracking. Doughnut Forge works entirely on your device, even without an internet connection. Your identity and contacts stay with you, under your control.",
   "features.languages.label": "Languages",
   "features.ios.title": "On iPhone and iPad",
   "features.ios.text": "The iPhone and iPad app adds a few things of its own.",

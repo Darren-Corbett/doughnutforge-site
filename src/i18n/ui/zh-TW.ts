@@ -69,7 +69,7 @@ export default {
   "features.private.title": "從一開始就保護隱私",
   "features.offline.title": "不用連上網路也能使用",
   "features.longTerm.text": "旨在即使面對未來的量子電腦，也能讓您的檔案保持私密。",
-  "offline.text": "不需訂閱、不需帳號、沒有伺服器，也沒有追蹤。Doughnut Forge 完全在您的裝置上執行，即使沒有網路連線也能使用。您的金鑰和聯絡人都留在您身邊，由您掌控。",
+  "offline.text": "不需訂閱、不需帳號、沒有伺服器，也沒有追蹤。Doughnut Forge 完全在您的裝置上執行，即使沒有網路連線也能使用。您的身分和聯絡人都留在您身邊，由您掌控。",
   "features.languages.label": "語言",
   "features.ios.title": "在 iPhone 和 iPad 上",
   "features.ios.text": "iPhone 和 iPad 版還有一些專屬功能。",

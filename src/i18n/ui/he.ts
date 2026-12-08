@@ -72,7 +72,7 @@ export default {
   "features.private.title": "פרטיות מההתחלה",
   "features.offline.title": "עובדת בלי אינטרנט",
   "features.longTerm.text": "תוכננה לשמור על הקבצים שלך פרטיים גם מול מחשבים קוונטיים עתידיים.",
-  "offline.text": "ללא מינוי, ללא חשבון, ללא שרתים וללא מעקב. Doughnut Forge פועלת כולה במכשיר שלך, גם בלי חיבור לאינטרנט. המפתחות ואנשי הקשר שלך נשארים אצלך, בשליטתך.",
+  "offline.text": "ללא מינוי, ללא חשבון, ללא שרתים וללא מעקב. Doughnut Forge פועלת כולה במכשיר שלך, גם בלי חיבור לאינטרנט. הזהות ואנשי הקשר שלך נשארים אצלך, בשליטתך.",
   "features.languages.label": "שפות",
   "features.ios.title": "ב-iPhone וב-iPad",
   "features.ios.text": "לאפליקציה ל-iPhone ול-iPad יש כמה דברים משלה.",

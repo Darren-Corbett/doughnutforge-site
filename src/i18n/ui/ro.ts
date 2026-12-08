@@ -72,7 +72,7 @@ export default {
   "features.private.title": "Privat de la început",
   "features.offline.title": "Funcționează fără internet",
   "features.longTerm.text": "Conceput să-ți păstreze fișierele private chiar și în fața viitoarelor computere cuantice.",
-  "offline.text": "Fără abonament, fără cont, fără servere și fără urmărire. Doughnut Forge funcționează în întregime pe dispozitivul tău, chiar și fără conexiune la internet. Cheile și contactele tale rămân la tine, sub controlul tău.",
+  "offline.text": "Fără abonament, fără cont, fără servere și fără urmărire. Doughnut Forge funcționează în întregime pe dispozitivul tău, chiar și fără conexiune la internet. Identitatea și contactele tale rămân la tine, sub controlul tău.",
   "features.languages.label": "Limbi",
   "features.ios.title": "Pe iPhone și iPad",
   "features.ios.text": "Aplicația pentru iPhone și iPad adaugă câteva lucruri doar ale ei.",

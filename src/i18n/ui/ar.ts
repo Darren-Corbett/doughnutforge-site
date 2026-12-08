@@ -70,7 +70,7 @@ export default {
   "features.private.title": "خاص من البداية",
   "features.offline.title": "يعمل دون إنترنت",
   "features.longTerm.text": "مصمم ليحافظ على خصوصية ملفاتك حتى في مواجهة الحواسيب الكمومية في المستقبل.",
-  "offline.text": "بلا اشتراك، وبلا حساب، وبلا خوادم، وبلا تتبع. يعمل Doughnut Forge بالكامل على جهازك، حتى دون اتصال بالإنترنت. تبقى مفاتيحك وجهات الاتصال معك، تحت سيطرتك.",
+  "offline.text": "بلا اشتراك، وبلا حساب، وبلا خوادم، وبلا تتبع. يعمل Doughnut Forge بالكامل على جهازك، حتى دون اتصال بالإنترنت. تبقى هويتك وجهات الاتصال معك، تحت سيطرتك.",
   "features.languages.label": "اللغات",
   "features.ios.title": "على iPhone و iPad",
   "features.ios.text": "يضيف تطبيق iPhone و iPad بعض الأشياء الخاصة به.",

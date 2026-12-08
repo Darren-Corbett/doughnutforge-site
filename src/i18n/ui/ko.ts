@@ -72,7 +72,7 @@ export default {
   "features.private.title": "처음부터 비공개로",
   "features.offline.title": "인터넷 없이도 작동",
   "features.longTerm.text": "미래의 양자 컴퓨터 앞에서도 파일을 비공개로 지키도록 설계되었습니다.",
-  "offline.text": "구독도, 계정도, 서버도, 추적도 없습니다. Doughnut Forge는 인터넷 연결 없이도 기기에서 완전히 작동합니다. 키와 연락처는 내 기기에 남아 내가 직접 관리합니다.",
+  "offline.text": "구독도, 계정도, 서버도, 추적도 없습니다. Doughnut Forge는 인터넷 연결 없이도 기기에서 완전히 작동합니다. 신원과 연락처는 내 기기에 남아 내가 직접 관리합니다.",
   "features.languages.label": "언어",
   "features.ios.title": "iPhone과 iPad에서",
   "features.ios.text": "iPhone 및 iPad 앱에는 몇 가지 고유한 기능이 더해집니다.",

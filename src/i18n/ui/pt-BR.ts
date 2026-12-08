@@ -69,7 +69,7 @@ export default {
   "features.private.title": "Privado desde o início",
   "features.offline.title": "Funciona sem internet",
   "features.longTerm.text": "Projetado para manter seus arquivos privados mesmo diante dos futuros computadores quânticos.",
-  "offline.text": "Sem assinatura, sem conta, sem servidores e sem rastreamento. Doughnut Forge funciona totalmente no seu dispositivo, mesmo sem conexão com a internet. Suas chaves e contatos ficam com você, sob seu controle.",
+  "offline.text": "Sem assinatura, sem conta, sem servidores e sem rastreamento. Doughnut Forge funciona totalmente no seu dispositivo, mesmo sem conexão com a internet. Sua identidade e seus contatos ficam com você, sob seu controle.",
   "features.languages.label": "Idiomas",
   "features.ios.title": "No iPhone e iPad",
   "features.ios.text": "O app para iPhone e iPad traz alguns recursos próprios.",

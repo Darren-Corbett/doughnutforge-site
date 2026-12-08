@@ -159,4 +159,7 @@ export const gated: Partial<Record<UiKey, Stage>> = {
   "faq.fileCards.a": "v31",
   "faq.photoDetails.q": "v31",
   "faq.photoDetails.a": "v31",
+
+  // offline.text (Darren, 8 Dec): "Your identity and contacts stay with you" (mum test: no "keys")
+  "offline.text": "v31",
 };

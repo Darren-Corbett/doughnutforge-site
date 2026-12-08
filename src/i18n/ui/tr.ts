@@ -72,7 +72,7 @@ export default {
   "features.private.title": "En baştan gizli",
   "features.offline.title": "İnternet olmadan çalışır",
   "features.longTerm.text": "Dosyalarınızı gelecekteki kuantum bilgisayarlara karşı bile gizli tutmak için tasarlandı.",
-  "offline.text": "Abonelik yok, hesap yok, sunucu yok, takip yok. Doughnut Forge tamamen cihazınızda, internet bağlantısı olmadan bile çalışır. Anahtarlarınız ve kişileriniz sizde, sizin kontrolünüzde kalır.",
+  "offline.text": "Abonelik yok, hesap yok, sunucu yok, takip yok. Doughnut Forge tamamen cihazınızda, internet bağlantısı olmadan bile çalışır. Kimliğiniz ve kişileriniz sizde, sizin kontrolünüzde kalır.",
   "features.languages.label": "Diller",
   "features.ios.title": "iPhone ve iPad'de",
   "features.ios.text": "iPhone ve iPad uygulaması, kendine özgü birkaç şey daha ekler.",

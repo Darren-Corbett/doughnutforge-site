@@ -75,7 +75,7 @@ export default {
   "features.private.title": "Yksityinen alusta alkaen",
   "features.offline.title": "Toimii ilman internetiä",
   "features.longTerm.text": "Suunniteltu pitämään tiedostosi yksityisinä myös tulevia kvanttitietokoneita vastaan.",
-  "offline.text": "Ei tilausta, ei tiliä, ei palvelimia eikä seurantaa. Doughnut Forge toimii kokonaan laitteellasi, myös ilman internetyhteyttä. Avaimesi ja yhteystietosi pysyvät sinulla, sinun hallinnassasi.",
+  "offline.text": "Ei tilausta, ei tiliä, ei palvelimia eikä seurantaa. Doughnut Forge toimii kokonaan laitteellasi, myös ilman internetyhteyttä. Henkilöllisyytesi ja yhteystietosi pysyvät sinulla, sinun hallinnassasi.",
   "features.languages.label": "Kielet",
   "features.ios.title": "iPhonessa ja iPadissa",
   "features.ios.text": "iPhone- ja iPad-sovelluksessa on lisäksi muutama oma ominaisuus.",

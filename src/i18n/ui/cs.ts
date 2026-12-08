@@ -75,7 +75,7 @@ export default {
   "features.private.title": "Soukromí od samého začátku",
   "features.offline.title": "Funguje bez internetu",
   "features.longTerm.text": "Navrženo tak, aby vaše soubory zůstaly soukromé i před budoucími kvantovými počítači.",
-  "offline.text": "Bez předplatného, bez účtu, bez serverů a bez sledování. Doughnut Forge funguje celý ve vašem zařízení, i bez připojení k internetu. Vaše klíče a kontakty zůstávají u vás, pod vaší kontrolou.",
+  "offline.text": "Bez předplatného, bez účtu, bez serverů a bez sledování. Doughnut Forge funguje celý ve vašem zařízení, i bez připojení k internetu. Vaše identita a kontakty zůstávají u vás, pod vaší kontrolou.",
   "features.languages.label": "Jazyky",
   "features.ios.title": "Na iPhonu a iPadu",
   "features.ios.text": "Aplikace pro iPhone a iPad přidává i několik vlastních funkcí.",

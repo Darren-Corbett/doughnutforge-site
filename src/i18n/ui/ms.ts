@@ -74,7 +74,7 @@ export default {
   "features.private.title": "Peribadi sejak awal",
   "features.offline.title": "Berfungsi tanpa internet",
   "features.longTerm.text": "Direka untuk memastikan fail anda kekal peribadi walaupun berdepan komputer kuantum masa hadapan.",
-  "offline.text": "Tiada langganan, tiada akaun, tiada pelayan dan tiada penjejakan. Doughnut Forge berfungsi sepenuhnya pada peranti anda, walaupun tanpa sambungan internet. Kunci dan kenalan anda kekal bersama anda, di bawah kawalan anda.",
+  "offline.text": "Tiada langganan, tiada akaun, tiada pelayan dan tiada penjejakan. Doughnut Forge berfungsi sepenuhnya pada peranti anda, walaupun tanpa sambungan internet. Identiti dan kenalan anda kekal bersama anda, di bawah kawalan anda.",
   "features.languages.label": "Bahasa",
   "features.ios.title": "Pada iPhone dan iPad",
   "features.ios.text": "Aplikasi iPhone dan iPad menambah beberapa ciri tersendiri.",

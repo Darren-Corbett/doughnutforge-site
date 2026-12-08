@@ -73,7 +73,7 @@ export default {
   "features.private.title": "Privat från början",
   "features.offline.title": "Fungerar utan internet",
   "features.longTerm.text": "Utformad för att hålla dina filer privata även mot framtida kvantdatorer.",
-  "offline.text": "Ingen prenumeration, inget konto, inga servrar och ingen spårning. Doughnut Forge körs helt på din enhet, även utan internetanslutning. Dina nycklar och kontakter stannar hos dig, under din kontroll.",
+  "offline.text": "Ingen prenumeration, inget konto, inga servrar och ingen spårning. Doughnut Forge körs helt på din enhet, även utan internetanslutning. Din identitet och dina kontakter stannar hos dig, under din kontroll.",
   "features.languages.label": "Språk",
   "features.ios.title": "På iPhone och iPad",
   "features.ios.text": "Appen för iPhone och iPad har några egna funktioner.",

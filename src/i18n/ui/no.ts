@@ -73,7 +73,7 @@ export default {
   "features.private.title": "Privat fra starten",
   "features.offline.title": "Fungerer uten internett",
   "features.longTerm.text": "Laget for å holde filene dine private, også mot fremtidige kvantedatamaskiner.",
-  "offline.text": "Ingen abonnement, ingen konto, ingen servere og ingen sporing. Doughnut Forge kjører helt på enheten din, også uten internettilkobling. Nøklene og kontaktene dine blir hos deg, under din kontroll.",
+  "offline.text": "Ingen abonnement, ingen konto, ingen servere og ingen sporing. Doughnut Forge kjører helt på enheten din, også uten internettilkobling. Identiteten og kontaktene dine blir hos deg, under din kontroll.",
   "features.languages.label": "Språk",
   "features.ios.title": "På iPhone og iPad",
   "features.ios.text": "Appen for iPhone og iPad har noen egne funksjoner i tillegg.",
