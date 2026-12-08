@@ -32,12 +32,12 @@
   "features.lead": "Doughnut Forge lukitsee tiedostosi ja tekstisi iPhonellasi, iPadillasi, Androidillasi tai tietokoneellasi ja antaa sinun jakaa ne luotettujen ihmisten kanssa. Lähetitpä ne miten tahansa, vain he voivat avata ne.",
   "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "Kertaostos, ei koskaan tilausta.",
-  "home.pricing.text": "Osta Doughnut Forge kerran jokaiselle käyttämällesi alustalle, sen alustan omasta kaupasta. Kauppa näyttää hinnan siellä, missä asut.",
+  "home.pricing.text": "{free} -laitteissa Doughnut Forgen lataaminen ja käyttö on maksutonta, mukaan lukien tekstin salaus ja kaiken sinulle lähetetyn avaaminen. Tiedostojen, kuvien ja videoiden salaaminen on kertaostos. {paid} ovat maksullisia sovelluksia, jotka ostetaan kerran omista kaupoistaan. Kauppa näyttää hinnan asuinmaasi mukaan.",
   "meta.pricing.title": "Hinnat: kertaostos, ei koskaan tilausta | Doughnut Forge",
-  "meta.pricing.description": "Osta Doughnut Forge kerran jokaiselle käyttämällesi alustalle, sen alustan omasta kaupasta. Ei tilausta, ei tiliä eikä mitään uusittavaa.",
-  "faq.subscription.a": "Ei. Doughnut Forge on kertaostos, ei koskaan tilaus. Ostat sen kerran alustasi kaupasta, eikä mitään tarvitse uusia.",
+  "meta.pricing.description": "{free} -laitteissa Doughnut Forgen lataaminen ja käyttö on maksutonta, mukaan lukien tekstin salaus ja kaiken sinulle lähetetyn avaaminen. Tiedostojen, kuvien ja videoiden salaaminen on kertaostos. {paid} ovat maksullisia sovelluksia, jotka ostetaan kerran omista kaupoistaan.",
+  "faq.subscription.a": "Ei. Mitään ei tarvitse uusia. {free} -laitteissa Doughnut Forgen lataaminen ja käyttö on maksutonta, mukaan lukien tekstin salaus ja kaiken sinulle lähetetyn avaaminen. Tiedostojen, kuvien ja videoiden salaaminen on kertaostos. {paid} ovat maksullisia sovelluksia, jotka ostetaan kerran omista kaupoistaan.",
   "faq.offline.a": "Et. Tiliä ei tarvitse luoda, ja Doughnut Forge toimii täysin laitteellasi, myös ilman internetyhteyttä. Yhteyttä tarvitset vain sovelluksen lataamiseen tai jos haluat lähettää salattuja tiedostoja internetin kautta.",
-  "press.facts.priceValue": "Kertaostos jokaiselle alustalle, ei koskaan tilaus",
+  "press.facts.priceValue": "{free} -laitteissa Doughnut Forgen lataaminen ja käyttö on maksutonta, mukaan lukien tekstin salaus ja kaiken sinulle lähetetyn avaaminen. Tiedostojen, kuvien ja videoiden salaaminen on kertaostos. {paid} ovat maksullisia sovelluksia, jotka ostetaan kerran omista kaupoistaan. Ei tilausta.",
   "technical.visible.size.text": "suunnilleen näkyvissä (pakattu koko).",
   "technical.encryption.auth.text": "sisältö ja kohteen otsake todennetaan. Jos niitä on muutettu, avaaminen epäonnistuu eikä mitään tallenneta.",
   "technical.limits.recipients.text": "Kuka tahansa, joka voi avata kohteen, voi tallentaa, kopioida tai jakaa sen sisällön.",
@@ -69,5 +69,8 @@
   "faq.code.a": "Tämän päivityksen myötä jokaisen yhteystietokortissa on uudet avaimet, joten jokaisen yhteystietokoodi muuttui kerran. Siinä on edelleen 16 merkkiä neljässä ryhmässä. Jaa yhteystietokorttisi uudelleen niille, joiden kanssa viestit, ja vertaa koodeja uudelleen, kun yhteystieto lähettää sinulle uuden korttinsa.",
   "features.cta.text": "Salaa tiedostot ja tekstit omalla laitteellasi ja jaa ne vain valitsemillesi ihmisille.",
   "meta.features.title": "Ominaisuudet: salaa tiedostot, kansiot ja tekstit ilman tiliä | Doughnut Forge",
-  "tabs.text": "Teksti"
+  "tabs.text": "Teksti",
+  "faq.free.a": "{free} -laitteissa Doughnut Forgen lataaminen ja käyttö on maksutonta, mukaan lukien tekstin salaus ja kaiken sinulle lähetetyn avaaminen. Avaaminen toimii myös tiedostoille, kuville ja videoille. Yhteystietosi, henkilöllisyytesi ja asetuksesi kuuluvat mukaan, eikä mainoksia ole.",
+  "faq.refund.a": "Hyvityksen jälkeen sovellus ei enää salaa tiedostoja, kuvia ja videoita. Tekstin salaus ja kaiken sinulle lähetetyn avaaminen ovat edelleen maksuttomia.",
+  "faq.messaging.a": "Viestisovellukset, kuten WhatsApp, salaavat viestit päästä päähän, mutta vain omassa sovelluksessaan. Olet riippuvainen sovellusta ylläpitävästä yrityksestä: sen sovelluksesta, sen varmuuskopioita koskevista säännöistä, siitä, mitä se näkee siitä, miten käytät sovellusta, ja siitä, voitko helposti siirtyä muualle. Doughnut Forge salaa itse tiedoston tai viestin laitteellasi. Se pysyy salattuna riippumatta siitä, miten lähetät sen: sähköpostilla, pilvitallennustilassa, chatissa tai tekstinä sosiaalisen median julkaisuun liitettynä, kunhan teksti saapuu muuttumattomana. Vain valitsemasi ihmiset voivat avata sen. Palvelu, jonka kautta se kulkee, näkee silti, että jotain lähetettiin tai julkaistiin, milloin ja suunnilleen kuinka suuri se on."
 }

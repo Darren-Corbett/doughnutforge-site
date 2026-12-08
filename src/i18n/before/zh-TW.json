@@ -32,12 +32,12 @@
   "features.lead": "Doughnut Forge 在您的 iPhone、iPad、Android 或電腦上鎖定檔案和文字，並讓您與信任的人分享。無論用什麼方式傳送，只有他們能開啟。",
   "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "一次性購買，絕非訂閱。",
-  "home.pricing.text": "您使用的每個平台，都要在該平台的商店購買一次 Doughnut Forge。商店會顯示您所在地區的價格。",
+  "home.pricing.text": "在 {free} 上，Doughnut Forge 可免費下載和使用，包括文字加密及開啟傳送給您的任何內容。加密檔案、照片和影片是一次性購買。{paid} 版是付費 App，在各自的商店購買一次。商店會顯示您所在地區的價格。",
   "meta.pricing.title": "價格：一次性購買，絕非訂閱 | Doughnut Forge",
-  "meta.pricing.description": "您使用的每個平台，都在該平台的商店購買一次 Doughnut Forge。不需訂閱、不需帳號，也不用續訂。",
-  "faq.subscription.a": "不需要。Doughnut Forge 是一次性購買，絕非訂閱。您只要在您所用平台的商店購買一次，不需要續訂。",
+  "meta.pricing.description": "在 {free} 上，Doughnut Forge 可免費下載和使用，包括文字加密及開啟傳送給您的任何內容。加密檔案、照片和影片是一次性購買。{paid} 版是付費 App，在各自的商店購買一次。",
+  "faq.subscription.a": "不需要。沒有需要續訂的項目。在 {free} 上，Doughnut Forge 可免費下載和使用，包括文字加密及開啟傳送給您的任何內容。加密檔案、照片和影片是一次性購買。{paid} 版是付費 App，在各自的商店購買一次。",
   "faq.offline.a": "不需要。不必建立帳號，Doughnut Forge 完全在您的裝置上執行，即使沒有網路連線也能使用。只有下載 App 時，或是您選擇透過網際網路傳送加密檔案時，才需要連線。",
-  "press.facts.priceValue": "每個平台一次性購買，絕非訂閱",
+  "press.facts.priceValue": "在 {free} 上，Doughnut Forge 可免費下載和使用，包括文字加密及開啟傳送給您的任何內容。加密檔案、照片和影片是一次性購買。{paid} 版是付費 App，在各自的商店購買一次。無須訂閱。",
   "technical.visible.size.text": "大致可見（壓縮後的大小）。",
   "technical.encryption.auth.text": "內容和該項目的標頭都經過驗證。如果它們遭到變更，開啟就會失敗，而且不會儲存任何內容。",
   "technical.limits.recipients.text": "任何能開啟某個項目的人，都可以儲存、複製或分享其中的內容。",
@@ -69,5 +69,8 @@
   "faq.code.a": "這次更新後，每個人的聯絡人卡片都帶有新的金鑰，因此每個人的聯絡人代碼都變更了一次。代碼仍為 16 個字元，分為四組。請重新向與您通訊的人分享您的聯絡人卡片，並在聯絡人傳來新卡片時再次比對代碼。",
   "features.cta.text": "在您自己的裝置上加密檔案和文字，只與您選擇的人分享。",
   "meta.features.title": "功能：不需帳號即可加密檔案、資料夾和文字 | Doughnut Forge",
-  "tabs.text": "文字"
+  "tabs.text": "文字",
+  "faq.free.a": "在 {free} 上，Doughnut Forge 可免費下載和使用，包括文字加密及開啟傳送給您的任何內容。開啟功能也適用於檔案、照片和影片。您的聯絡人、身分和設定都包含在內，而且沒有廣告。",
+  "faq.refund.a": "退款後，App 將不再加密檔案、照片和影片。文字加密及開啟傳送給您的任何內容仍然免費。",
+  "faq.messaging.a": "WhatsApp 等通訊 App 會對訊息進行端對端加密，但僅限於它們自己的 App 之內。您必須依賴經營它的公司：它的 App、它的備份規則、它能看到您如何使用該 App 的哪些資訊，以及您能否輕鬆改用其他服務。Doughnut Forge 在您的裝置上加密檔案或訊息本身。無論您透過哪種方式傳送，它都會保持加密：透過電子郵件、放在雲端儲存空間、在聊天中，或以文字形式貼到社群媒體貼文裡，只要文字原封不動地送達即可。只有您選擇的人才能開啟它。它所經過的服務仍然可以看到有內容被傳送或張貼、傳送或張貼的時間，以及它的大致大小。"
 }

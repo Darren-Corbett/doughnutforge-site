@@ -32,12 +32,12 @@
   "features.lead": "Doughnut Forge, iPhone, iPad, Android veya bilgisayarınızdaki dosyaları ve metinleri kilitler ve bunları güvendiğiniz kişilerle paylaşmanızı sağlar. Nasıl gönderirseniz gönderin, onları yalnızca o kişiler açabilir.",
   "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "Tek seferlik satın alma. Asla abonelik yok.",
-  "home.pricing.text": "Doughnut Forge'u kullandığınız her platform için o platformun mağazasından bir kez satın alın. Mağaza, bulunduğunuz yerdeki fiyatı gösterir.",
+  "home.pricing.text": "{free} cihazlarda Doughnut Forge, metin şifreleme ve size gönderilen her şeyi açma dahil, ücretsiz indirilip kullanılabilir. Dosya, fotoğraf ve videoları şifrelemek tek seferlik bir satın alımdır. {paid} sürümleri ücretli uygulamalardır ve kendi mağazalarından bir kez satın alınır. Mağaza, yaşadığınız yerdeki fiyatı gösterir.",
   "meta.pricing.title": "Fiyatlar: tek seferlik satın alma, abonelik yok | Doughnut Forge",
-  "meta.pricing.description": "Doughnut Forge'u kullandığınız her platform için o platformun mağazasından bir kez satın alın. Abonelik yok, hesap yok, yenilenecek bir şey yok.",
-  "faq.subscription.a": "Hayır. Doughnut Forge tek seferlik bir satın almadır, asla abonelik değildir. Platformunuzun mağazasından bir kez satın alırsınız ve yenilenecek bir şey yoktur.",
+  "meta.pricing.description": "{free} cihazlarda Doughnut Forge, metin şifreleme ve size gönderilen her şeyi açma dahil, ücretsiz indirilip kullanılabilir. Dosya, fotoğraf ve videoları şifrelemek tek seferlik bir satın alımdır. {paid} sürümleri ücretli uygulamalardır ve kendi mağazalarından bir kez satın alınır.",
+  "faq.subscription.a": "Hayır. Yenilenecek bir şey yoktur. {free} cihazlarda Doughnut Forge, metin şifreleme ve size gönderilen her şeyi açma dahil, ücretsiz indirilip kullanılabilir. Dosya, fotoğraf ve videoları şifrelemek tek seferlik bir satın alımdır. {paid} sürümleri ücretli uygulamalardır ve kendi mağazalarından bir kez satın alınır.",
   "faq.offline.a": "Hayır. Oluşturulacak bir hesap yoktur ve Doughnut Forge, internet bağlantısı olmadan bile tamamen cihazınızda çalışır. Bağlantıya yalnızca uygulamayı indirmek için ya da şifreli dosyaları internet üzerinden göndermeyi seçerseniz ihtiyacınız olur.",
-  "press.facts.priceValue": "Her platform için tek seferlik satın alma, asla abonelik değil",
+  "press.facts.priceValue": "{free} cihazlarda Doughnut Forge, metin şifreleme ve size gönderilen her şeyi açma dahil, ücretsiz indirilip kullanılabilir. Dosya, fotoğraf ve videoları şifrelemek tek seferlik bir satın alımdır. {paid} sürümleri ücretli uygulamalardır ve kendi mağazalarından bir kez satın alınır. Abonelik yok.",
   "technical.visible.size.text": "yaklaşık olarak görünür (sıkıştırılmış boyut).",
   "technical.encryption.auth.text": "içerik ve öğenin başlığı doğrulanır. Bunlar değiştirilirse açma başarısız olur ve hiçbir şey kaydedilmez.",
   "technical.limits.recipients.text": "Bir öğeyi açabilen herkes içindekileri kaydedebilir, kopyalayabilir veya paylaşabilir.",
@@ -69,5 +69,8 @@
   "faq.code.a": "Bu güncellemeyle herkesin kişi kartı yeni anahtarlar taşıyor, bu yüzden herkesin kişi kodu bir kez değişti. Kod hâlâ dört gruptan oluşan 16 karakterdir. Kişi kartınızı yazıştığınız kişilerle yeniden paylaşın ve bir kişi size yeni kartını gönderdiğinde kodları yeniden karşılaştırın.",
   "features.cta.text": "Dosyaları ve metinleri kendi cihazınızda şifreleyin ve yalnızca seçtiğiniz kişilerle paylaşın.",
   "meta.features.title": "Özellikler: hesap olmadan dosya, klasör ve metin şifreleme | Doughnut Forge",
-  "tabs.text": "Metin"
+  "tabs.text": "Metin",
+  "faq.free.a": "{free} cihazlarda Doughnut Forge, metin şifreleme ve size gönderilen her şeyi açma dahil, ücretsiz indirilip kullanılabilir. Açma özelliği dosyalar, fotoğraflar ve videolar için de çalışır. Kişileriniz, kimliğiniz ve ayarlarınız dahildir ve reklam yoktur.",
+  "faq.refund.a": "İadeden sonra uygulama artık dosya, fotoğraf ve videoları şifrelemez. Metin şifreleme ve size gönderilen her şeyi açma hâlâ ücretsizdir.",
+  "faq.messaging.a": "WhatsApp gibi mesajlaşma uygulamaları mesajları uçtan uca şifreler, ancak yalnızca kendi uygulamalarının içinde. Uygulamayı işleten şirkete bağlı kalırsınız: uygulamasına, yedeklemeyle ilgili kurallarına, uygulamayı nasıl kullandığınız hakkında neler görebildiğine ve ondan kolayca ayrılıp ayrılamayacağınıza. Doughnut Forge dosyanın veya mesajın kendisini, cihazınızda şifreler. Nasıl gönderirseniz gönderin şifreli kalır: e-postayla, bulut depolamada, bir sohbette ya da bir sosyal medya gönderisine metin olarak yapıştırılmış hâlde; yeter ki metin değişmeden ulaşsın. Onu yalnızca seçtiğiniz kişiler açabilir. Üzerinden geçtiği hizmet yine de bir şeyin gönderildiğini veya paylaşıldığını, ne zaman olduğunu ve yaklaşık ne büyüklükte olduğunu görebilir."
 }

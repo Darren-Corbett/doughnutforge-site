@@ -59,7 +59,7 @@ export default {
   "tabs.text": "Chats",
 
   "home.pricing.title": "No subscription.",
-  "home.pricing.text": "On {free}, Doughnut Forge is free to download and use, including text encryption and opening anything sent to you. Encrypting files, photos and videos is a one-time purchase. {paid} are paid apps, bought once in their stores. The store shows the price where you live.",
+  "home.pricing.text": "On {free}, Doughnut Forge is free to download and use: write and reply to messages, and open anything sent to you. Encrypting files, and adding photos, videos or files to a message, is a one-time purchase. {paid} are paid apps, bought once in their stores. The store shows the price where you live.",
 
   // {platforms} is one platform or a list, such as "Android"
   "download.coming": "Planned: {platforms}.",
@@ -122,7 +122,7 @@ export default {
 
   // Pricing page
   "meta.pricing.title": "Pricing: no subscription | Doughnut Forge",
-  "meta.pricing.description": "On {free}, Doughnut Forge is free to download and use, including text encryption and opening anything sent to you. Encrypting files, photos and videos is a one-time purchase. {paid} are paid apps, bought once in their stores.",
+  "meta.pricing.description": "On {free}, Doughnut Forge is free to download and use: write and reply to messages, and open anything sent to you. Encrypting files, and adding photos, videos or files to a message, is a one-time purchase. {paid} are paid apps, bought once in their stores.",
   "pricing.where.title": "Where to buy",
   "pricing.where.text":
     "Each platform is a separate purchase from its own store. Buying on iPhone and iPad does not include Android, Mac or Windows, and buying on Android, Mac or Windows does not include any other platform.",
@@ -180,15 +180,15 @@ export default {
   "support.faq.title": "Frequently asked questions",
 
   "faq.subscription.q": "Is Doughnut Forge a subscription?",
-  "faq.subscription.a": "No. There is nothing to renew. On {free}, Doughnut Forge is free to download and use, including text encryption and opening anything sent to you. Encrypting files, photos and videos is a one-time purchase. {paid} are paid apps, bought once in their stores.",
+  "faq.subscription.a": "No. There is nothing to renew. On {free}, Doughnut Forge is free to download and use: write and reply to messages, and open anything sent to you. Encrypting files, and adding photos, videos or files to a message, is a one-time purchase. {paid} are paid apps, bought once in their stores.",
   "faq.free.q": "What is free on {free}?",
-  "faq.free.a": "On {free}, Doughnut Forge is free to download and use, including text encryption and opening anything sent to you. Opening works for files, photos and videos too. Your contacts, identity and settings are included, and there are no ads.",
+  "faq.free.a": "On {free}, Doughnut Forge is free to download and use: write and reply to messages, and open anything sent to you, including files, photos and videos. Your contacts, identity and settings are included, and there are no ads.",
   "faq.unlock.q": "What is the in-app purchase for?",
   "faq.unlock.a": "It lets you encrypt files, photos and videos. It is a one-time purchase, called “Encrypt files” in the store. In the app, tap Encrypt file, then “Buy for …”. There is no subscription, and the store shows the price in your own currency.",
   "faq.restorePurchase.q": "How do I encrypt files on my other devices?",
   "faq.restorePurchase.a": "The in-app purchase also works on your other devices that use the same {stores} account. On each one, tap “Restore purchase” in the app.",
   "faq.refund.q": "What happens if my purchase is refunded?",
-  "faq.refund.a": "After a refund, the app no longer encrypts files, photos and videos. Text encryption and opening anything sent to you are still free.",
+  "faq.refund.a": "After a refund, the app no longer encrypts files or adds photos, videos or files to messages. Writing and replying to messages, and opening anything sent to you, are still free.",
   "faq.desktop.q": "Does buying change on Mac or Windows?",
   "faq.desktop.a": "No. Mac and Windows are paid apps, bought once in the Mac App Store or the Microsoft Store. There is no in-app purchase, and nothing in the app is locked.",
   "faq.platforms.q": "If I buy it on one platform, do I also get it on another?",
@@ -218,7 +218,17 @@ export default {
     "Yes. They open it in Doughnut Forge. Only the people you chose can open it, because it is locked to them.",
   "faq.messaging.q": "Why not just use WhatsApp or another encrypted messaging app?",
   "faq.messaging.a":
-    "Messaging apps such as WhatsApp encrypt messages end to end, but only inside their own app. You rely on the company that runs it: its app, its rules for backups, what it can see about how you use it, and whether you can easily move away. Doughnut Forge encrypts the file or message itself, on your device. It stays encrypted however you send it: by email, in cloud storage, in a chat, or pasted as text into a social media post, as long as the text arrives unchanged. Only the people you choose can open it. The service it passes through can still see that something was sent or posted, when, and roughly how big it is.",
+    "Messaging apps such as WhatsApp encrypt messages end to end, but only inside their own app. You rely on the company that runs it: its app, its rules for backups, what it can see about how you use it, and whether you can easily move away. Doughnut Forge runs no servers. A message you write in it is a small file, locked on your device, and it stays locked however you send it: by email, in cloud storage, or in any chat app, WhatsApp included. Only the people you choose can open it. The service it passes through can still see that something was sent, when, and roughly how big it is.",
+  "faq.send.q": "How do I send a message?",
+  "faq.send.a": "Open Chats and write a new message. Choose who it is for, write it, and add photos, videos or files if you like. Then press Send and choose how it goes: by email, in WhatsApp or in any app you already use. It travels as a small file that only the people you chose can open. To send someone a message, first add their contact card.",
+  "faq.tick.q": "What does the tick next to a contact mean?",
+  "faq.tick.a": "It means you checked that contact's card with a one-time code. It is the only sign that a contact is checked. The (i) next to it says: “You checked Sam's card with a code. Files and messages you send each other also get extra protection, set up automatically.”",
+  "faq.oneTimeCode.q": "What is the one-time code?",
+  "faq.oneTimeCode.a": "When you share your contact card, the app shows you a one-time code, only once. Send it a different way from the card, like a text or a call. Whoever gets your card types the code when they add it, and it checks that the card is yours. Keep the code private, even after it is typed. Once you have both typed each other's code, what you send each other gets extra protection, set up automatically.",
+  "faq.fileCards.q": "How do photos and videos show on Android and Windows?",
+  "faq.fileCards.a": "On Android and Windows, photos and videos in a message show as file cards in 3.1. Open one to see it in another app. That app gets a copy that is not protected, so if it keeps the copy, delete it there when you are done.",
+  "faq.photoDetails.q": "What happens to a photo's details when I add it to a message?",
+  "faq.photoDetails.a": "Location and hidden details are removed from JPEG, PNG, GIF and WebP photos. HEIC photos and videos are sent as they are. The file's name is sent as it is.",
   "faq.which.q": "Which platforms can I use it on?",
   // {available} is a list such as "iPhone and iPad, Android, Mac and Windows"; SupportPage adds download.coming when a platform is coming
   "faq.which.a": "Doughnut Forge is available for {available}.",
@@ -260,7 +270,7 @@ export default {
   "press.facts.available": "Available for",
   "press.facts.coming": "Planned",
   "press.facts.price": "Price",
-  "press.facts.priceValue": "On {free}, Doughnut Forge is free to download and use, including text encryption and opening anything sent to you. Encrypting files, photos and videos is a one-time purchase. {paid} are paid apps, bought once in their stores. No subscription.",
+  "press.facts.priceValue": "On {free}, Doughnut Forge is free to download and use: write and reply to messages, and open anything sent to you. Encrypting files, and adding photos, videos or files to a message, is a one-time purchase. {paid} are paid apps, bought once in their stores. No subscription.",
   "press.facts.languages": "Languages",
   "press.facts.website": "Website",
   "press.facts.contact": "Press contact",

@@ -83,17 +83,25 @@
     "en": "dd20a7118adb",
     "text": "d538ca315681"
   },
+  "faq.fileCards.a": {
+    "en": "df4334942e1c",
+    "text": "82f6e36024ab"
+  },
+  "faq.fileCards.q": {
+    "en": "973ca7d8dfd8",
+    "text": "b1788eb951c4"
+  },
   "faq.free.a": {
-    "en": "2a97cfbcada0",
-    "text": "7aa511c627dc"
+    "en": "f0aec9d35abf",
+    "text": "1536eadde898"
   },
   "faq.free.q": {
     "en": "b8293ef87a01",
     "text": "1da5c9ddd65a"
   },
   "faq.messaging.a": {
-    "en": "df8a6450b9a0",
-    "text": "944a97fb39b6"
+    "en": "21975a5d3c92",
+    "text": "5fe9864f0cc5"
   },
   "faq.messaging.q": {
     "en": "bb75b8ead320",
@@ -115,6 +123,14 @@
     "en": "249de21a831d",
     "text": "a49311848d18"
   },
+  "faq.oneTimeCode.a": {
+    "en": "1c599a97e840",
+    "text": "c5b088b67c10"
+  },
+  "faq.oneTimeCode.q": {
+    "en": "20c3b605562f",
+    "text": "5975ea746122"
+  },
   "faq.password.a": {
     "en": "bfd119ae593b",
     "text": "1cc7b9cab2b2"
@@ -122,6 +138,14 @@
   "faq.password.q": {
     "en": "ab2b4d5792a8",
     "text": "0679d887cbc7"
+  },
+  "faq.photoDetails.a": {
+    "en": "af1eaea1edf2",
+    "text": "30c4c6473166"
+  },
+  "faq.photoDetails.q": {
+    "en": "ab44878fd5d3",
+    "text": "3f2afba29d61"
   },
   "faq.platforms.a": {
     "en": "d9d248a422b3",
@@ -152,8 +176,8 @@
     "text": "ad91f3659047"
   },
   "faq.refund.a": {
-    "en": "7aa3d9475ac3",
-    "text": "f84597fae457"
+    "en": "9c4fad0601db",
+    "text": "de29c621ba43"
   },
   "faq.refund.q": {
     "en": "e570f20be087",
@@ -175,6 +199,14 @@
     "en": "89c90a22d0ec",
     "text": "aa6bed698527"
   },
+  "faq.send.a": {
+    "en": "e7482d1f1cd6",
+    "text": "5c317bbc417f"
+  },
+  "faq.send.q": {
+    "en": "7f08334f98ca",
+    "text": "449ea629e6d1"
+  },
   "faq.share.a": {
     "en": "b5188970c764",
     "text": "725f5bc0107d"
@@ -192,12 +224,20 @@
     "text": "33710088d785"
   },
   "faq.subscription.a": {
-    "en": "b00341e78e4f",
-    "text": "c3aa297c1f5e"
+    "en": "511c5ad04779",
+    "text": "5c3042b26422"
   },
   "faq.subscription.q": {
     "en": "e755b5900d91",
     "text": "7b101bc026a7"
+  },
+  "faq.tick.a": {
+    "en": "394c8c8fe8a3",
+    "text": "ef175ca96c6a"
+  },
+  "faq.tick.q": {
+    "en": "272d5046c790",
+    "text": "4dd13cc0f37a"
   },
   "faq.unlock.a": {
     "en": "983adffa5357",
@@ -380,8 +420,8 @@
     "text": "a551f3ee696f"
   },
   "home.pricing.text": {
-    "en": "b32384f15312",
-    "text": "af9d6cc93030"
+    "en": "6b67df428fd9",
+    "text": "6a724f7ec3e7"
   },
   "home.pricing.title": {
     "en": "1f7f79212359",
@@ -524,8 +564,8 @@
     "text": "02680a7235a5"
   },
   "meta.pricing.description": {
-    "en": "9e2dce5237c0",
-    "text": "b33f051e74e2"
+    "en": "6eeee329c401",
+    "text": "d191ec68fb20"
   },
   "meta.pricing.title": {
     "en": "8b31abd34ed8",
@@ -672,8 +712,8 @@
     "text": "f2d6e6db791e"
   },
   "press.facts.priceValue": {
-    "en": "0cc3c89d6e8c",
-    "text": "75f39bd7e2b3"
+    "en": "271a33933724",
+    "text": "7084f3eb22d8"
   },
   "press.facts.title": {
     "en": "235407ec6905",

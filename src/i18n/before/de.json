@@ -32,12 +32,12 @@
   "features.lead": "Doughnut Forge verschlüsselt Ihre Dateien und Texte auf Ihrem iPhone, iPad, Android oder Computer und lässt Sie diese mit Menschen teilen, denen Sie vertrauen. Egal, wie Sie sie versenden: Nur diese Menschen können sie öffnen.",
   "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "Einmaliger Kauf, niemals ein Abo.",
-  "home.pricing.text": "Kaufen Sie Doughnut Forge einmal für jede Plattform, die Sie nutzen, im Store dieser Plattform. Der Store zeigt Ihnen den Preis für Ihr Land.",
+  "home.pricing.text": "Auf {free} können Sie Doughnut Forge kostenlos laden und nutzen, einschließlich Textverschlüsselung und Öffnen von allem, was Ihnen gesendet wird. Das Verschlüsseln von Dateien, Fotos und Videos ist ein einmaliger Kauf. {paid} sind kostenpflichtige Apps, einmal gekauft im jeweiligen Store. Der Store zeigt den Preis für Ihr Land.",
   "meta.pricing.title": "Preise: einmaliger Kauf, kein Abo | Doughnut Forge",
-  "meta.pricing.description": "Kaufen Sie Doughnut Forge einmal für jede Plattform, die Sie nutzen, im Store dieser Plattform. Kein Abo, kein Konto und nichts zu verlängern.",
-  "faq.subscription.a": "Nein. Doughnut Forge ist ein einmaliger Kauf, niemals ein Abo. Sie kaufen die App einmal im Store für Ihre Plattform, und es gibt nichts zu verlängern.",
+  "meta.pricing.description": "Auf {free} können Sie Doughnut Forge kostenlos laden und nutzen, einschließlich Textverschlüsselung und Öffnen von allem, was Ihnen gesendet wird. Das Verschlüsseln von Dateien, Fotos und Videos ist ein einmaliger Kauf. {paid} sind kostenpflichtige Apps, einmal gekauft im jeweiligen Store.",
+  "faq.subscription.a": "Nein. Es gibt nichts zu verlängern. Auf {free} können Sie Doughnut Forge kostenlos laden und nutzen, einschließlich Textverschlüsselung und Öffnen von allem, was Ihnen gesendet wird. Das Verschlüsseln von Dateien, Fotos und Videos ist ein einmaliger Kauf. {paid} sind kostenpflichtige Apps, einmal gekauft im jeweiligen Store.",
   "faq.offline.a": "Nein. Sie müssen kein Konto erstellen, und Doughnut Forge arbeitet vollständig auf Ihrem Gerät, auch ohne Internetverbindung. Eine Verbindung brauchen Sie nur, um die App herunterzuladen, oder wenn Sie verschlüsselte Dateien über das Internet senden möchten.",
-  "press.facts.priceValue": "Einmaliger Kauf pro Plattform, niemals ein Abo",
+  "press.facts.priceValue": "Auf {free} können Sie Doughnut Forge kostenlos laden und nutzen, einschließlich Textverschlüsselung und Öffnen von allem, was Ihnen gesendet wird. Das Verschlüsseln von Dateien, Fotos und Videos ist ein einmaliger Kauf. {paid} sind kostenpflichtige Apps, einmal gekauft im jeweiligen Store. Kein Abo.",
   "technical.visible.size.text": "ungefähr sichtbar (die komprimierte Größe).",
   "technical.encryption.auth.text": "Der Inhalt und der Header des Elements werden authentifiziert. Werden sie verändert, schlägt das Öffnen fehl und es wird nichts gespeichert.",
   "technical.limits.recipients.text": "Wer ein Element öffnen kann, kann den Inhalt speichern, kopieren oder teilen.",
@@ -69,5 +69,8 @@
   "faq.code.a": "Mit diesem Update enthält jede Kontaktkarte neue Schlüssel, deshalb hat sich jeder Kontaktcode einmal geändert. Er hat weiterhin 16 Zeichen in vier Gruppen. Teilen Sie Ihre Kontaktkarte erneut mit den Personen, mit denen Sie schreiben, und vergleichen Sie die Codes erneut, wenn Ihnen ein Kontakt seine neue Karte sendet.",
   "features.cta.text": "Verschlüsseln Sie Dateien und Texte auf Ihrem eigenen Gerät und teilen Sie sie nur mit den Menschen, die Sie auswählen.",
   "meta.features.title": "Funktionen: Dateien, Ordner und Texte ohne Konto verschlüsseln | Doughnut Forge",
-  "tabs.text": "Texte"
+  "tabs.text": "Texte",
+  "faq.free.a": "Auf {free} können Sie Doughnut Forge kostenlos laden und nutzen, einschließlich Textverschlüsselung und Öffnen von allem, was Ihnen gesendet wird. Das Öffnen funktioniert auch für Dateien, Fotos und Videos. Ihre Kontakte, Ihre Identität und Ihre Einstellungen sind enthalten, und es gibt keine Werbung.",
+  "faq.refund.a": "Nach einer Erstattung verschlüsselt die App keine Dateien, Fotos und Videos mehr. Textverschlüsselung und das Öffnen von allem, was Ihnen gesendet wird, sind weiterhin kostenlos.",
+  "faq.messaging.a": "Messenger-Apps wie WhatsApp verschlüsseln Nachrichten Ende-zu-Ende, aber nur innerhalb ihrer eigenen App. Sie verlassen sich auf das Unternehmen, das sie betreibt: auf seine App, seine Regeln für Backups, darauf, was es darüber sehen kann, wie Sie die App nutzen, und darauf, ob Sie einfach zu etwas anderem wechseln können. Doughnut Forge verschlüsselt die Datei oder Nachricht selbst, auf Ihrem Gerät. Sie bleibt verschlüsselt, egal wie Sie sie senden: per E-Mail, in einem Cloud-Speicher, in einem Chat oder als Text in einen Social-Media-Beitrag eingefügt, solange der Text unverändert ankommt. Nur die Menschen, die Sie auswählen, können sie öffnen. Der Dienst, über den sie läuft, kann trotzdem sehen, dass etwas gesendet oder gepostet wurde, wann und ungefähr wie groß es ist."
 }

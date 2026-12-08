@@ -34,26 +34,26 @@ export const gated: Partial<Record<UiKey, Stage>> = {
   // A phone store sells 3.0: free to download and use, and encrypting files, photos
   // and videos is a one-time in-app purchase (pricing-and-unlock.md v2, 21 November 2026)
   "home.pricing.title": "mobileFree",
-  "home.pricing.text": "mobileFree",
+  "home.pricing.text": "v31",
   "meta.pricing.title": "mobileFree",
-  "meta.pricing.description": "mobileFree",
+  "meta.pricing.description": "v31",
   "pricing.where.textFree": "mobileFree",
   "pricing.free": "mobileFree",
   "pricing.free.googlePlay": "mobileFree",
-  "faq.subscription.a": "mobileFree",
+  "faq.subscription.a": "v31",
   "faq.free.q": "mobileFree",
-  "faq.free.a": "mobileFree",
+  "faq.free.a": "v31",
   "faq.unlock.q": "mobileFree",
   "faq.unlock.a": "mobileFree",
   "faq.restorePurchase.q": "mobileFree",
   "faq.restorePurchase.a": "mobileFree",
   "faq.refund.q": "mobileFree",
-  "faq.refund.a": "mobileFree",
+  "faq.refund.a": "v31",
   "faq.desktop.q": "mobileFree",
   "faq.desktop.a": "mobileFree",
   "faq.platforms.aFree": "mobileFree",
   "faq.offline.a": "mobileFree",
-  "press.facts.priceValue": "mobileFree",
+  "press.facts.priceValue": "v31",
   "home.freeLine": "mobileFree",
 
   // The first store with 3.0: what people meet first in the new version
@@ -145,4 +145,18 @@ export const gated: Partial<Record<UiKey, Stage>> = {
   // The white paper's earlier versions, listed from release day (step 10)
   "whitePaper.earlier.title": "v31",
   "whitePaper.earlier.link": "v31",
+
+  // Step 7b (Darren, 3 Dec): pricing lines and the WhatsApp answer, PROVISIONAL until the app's final 3.1 words
+  "faq.messaging.a": "v31",
+  // Step 7b: five new FAQ entries on messages and checking (PROVISIONAL until the app's final 3.1 words)
+  "faq.send.q": "v31",
+  "faq.send.a": "v31",
+  "faq.tick.q": "v31",
+  "faq.tick.a": "v31",
+  "faq.oneTimeCode.q": "v31",
+  "faq.oneTimeCode.a": "v31",
+  "faq.fileCards.q": "v31",
+  "faq.fileCards.a": "v31",
+  "faq.photoDetails.q": "v31",
+  "faq.photoDetails.a": "v31",
 };

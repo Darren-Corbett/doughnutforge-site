@@ -32,12 +32,12 @@
   "features.lead": "Doughnut Forge mengunci file dan teks di iPhone, iPad, Android, atau komputer Anda dan memungkinkan Anda membagikannya kepada orang yang Anda percaya. Apa pun cara Anda mengirimnya, hanya mereka yang dapat membukanya.",
   "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "Sekali beli, bukan langganan.",
-  "home.pricing.text": "Beli Doughnut Forge sekali untuk setiap platform yang Anda gunakan, dari toko platform tersebut. Toko menampilkan harga yang berlaku di tempat Anda tinggal.",
+  "home.pricing.text": "Di {free}, Doughnut Forge gratis diunduh dan digunakan, termasuk enkripsi teks dan membuka apa pun yang dikirim kepada Anda. Mengenkripsi file, foto, dan video adalah pembelian satu kali. {paid} adalah aplikasi berbayar, dibeli sekali di tokonya masing-masing. Toko menampilkan harga untuk negara tempat Anda tinggal.",
   "meta.pricing.title": "Harga: sekali beli, bukan langganan | Doughnut Forge",
-  "meta.pricing.description": "Beli Doughnut Forge sekali untuk setiap platform yang Anda gunakan, dari toko platform itu. Tanpa langganan, tanpa akun, dan tanpa perpanjangan.",
-  "faq.subscription.a": "Tidak. Doughnut Forge adalah pembelian sekali bayar, bukan langganan. Anda membelinya sekali dari toko untuk platform Anda, dan tidak ada yang perlu diperpanjang.",
+  "meta.pricing.description": "Di {free}, Doughnut Forge gratis diunduh dan digunakan, termasuk enkripsi teks dan membuka apa pun yang dikirim kepada Anda. Mengenkripsi file, foto, dan video adalah pembelian satu kali. {paid} adalah aplikasi berbayar, dibeli sekali di tokonya masing-masing.",
+  "faq.subscription.a": "Tidak. Tidak ada yang perlu diperpanjang. Di {free}, Doughnut Forge gratis diunduh dan digunakan, termasuk enkripsi teks dan membuka apa pun yang dikirim kepada Anda. Mengenkripsi file, foto, dan video adalah pembelian satu kali. {paid} adalah aplikasi berbayar, dibeli sekali di tokonya masing-masing.",
   "faq.offline.a": "Tidak. Tidak ada akun yang perlu dibuat, dan Doughnut Forge bekerja sepenuhnya di perangkat Anda, bahkan tanpa koneksi internet. Anda hanya memerlukan koneksi untuk mengunduh aplikasi, atau jika Anda memilih mengirim file terenkripsi melalui internet.",
-  "press.facts.priceValue": "Sekali beli untuk setiap platform, bukan langganan",
+  "press.facts.priceValue": "Di {free}, Doughnut Forge gratis diunduh dan digunakan, termasuk enkripsi teks dan membuka apa pun yang dikirim kepada Anda. Mengenkripsi file, foto, dan video adalah pembelian satu kali. {paid} adalah aplikasi berbayar, dibeli sekali di tokonya masing-masing. Tanpa langganan.",
   "technical.visible.size.text": "terlihat, kira-kira (ukuran setelah dikompresi).",
   "technical.encryption.auth.text": "konten dan header item diautentikasi. Jika salah satunya diubah, pembukaan gagal dan tidak ada yang disimpan.",
   "technical.limits.recipients.text": "Siapa pun yang dapat membuka item dapat menyimpan, menyalin, atau membagikan isinya.",
@@ -69,5 +69,8 @@
   "faq.code.a": "Dengan pembaruan ini, kartu kontak setiap orang membawa kunci baru, sehingga kode kontak setiap orang berubah satu kali. Kode ini tetap terdiri dari 16 karakter dalam empat kelompok. Bagikan lagi kartu kontak Anda kepada orang-orang yang berkirim pesan dengan Anda, dan bandingkan lagi kodenya saat kontak mengirimi Anda kartu barunya.",
   "features.cta.text": "Enkripsi file dan teks di perangkat Anda sendiri, dan bagikan hanya kepada orang yang Anda pilih.",
   "meta.features.title": "Fitur: enkripsi file, folder, dan teks tanpa akun | Doughnut Forge",
-  "tabs.text": "Teks"
+  "tabs.text": "Teks",
+  "faq.free.a": "Di {free}, Doughnut Forge gratis diunduh dan digunakan, termasuk enkripsi teks dan membuka apa pun yang dikirim kepada Anda. Membuka juga berlaku untuk file, foto, dan video. Kontak, identitas, dan pengaturan Anda sudah termasuk, dan tidak ada iklan.",
+  "faq.refund.a": "Setelah pengembalian dana, aplikasi tidak lagi mengenkripsi file, foto, dan video. Enkripsi teks dan membuka apa pun yang dikirim kepada Anda tetap gratis.",
+  "faq.messaging.a": "Aplikasi perpesanan seperti WhatsApp mengenkripsi pesan secara end-to-end, tetapi hanya di dalam aplikasinya sendiri. Anda bergantung pada perusahaan yang menjalankannya: aplikasinya, aturannya tentang cadangan, apa yang dapat dilihatnya tentang cara Anda menggunakannya, dan apakah Anda bisa dengan mudah beralih darinya. Doughnut Forge mengenkripsi file atau pesan itu sendiri, di perangkat Anda. File atau pesan itu tetap terenkripsi bagaimanapun Anda mengirimnya: lewat email, di penyimpanan cloud, dalam obrolan, atau ditempelkan sebagai teks ke dalam postingan media sosial, asalkan teksnya sampai tanpa berubah. Hanya orang yang Anda pilih yang dapat membukanya. Layanan yang dilewatinya tetap dapat melihat bahwa sesuatu telah dikirim atau diposting, kapan, dan kira-kira seberapa besar ukurannya."
 }

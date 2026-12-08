@@ -32,12 +32,12 @@
   "features.lead": "Doughnut Forge zamyká vaše soubory a text ve vašem iPhonu, iPadu, Androidu nebo počítači a umožňuje vám je sdílet s lidmi, kterým důvěřujete. Ať je pošlete jakkoli, otevřít je mohou jen oni.",
   "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "Jednorázový nákup, nikdy předplatné.",
-  "home.pricing.text": "Doughnut Forge si koupíte jednou pro každou platformu, kterou používáte, v obchodě dané platformy. Obchod vám ukáže cenu platnou tam, kde žijete.",
+  "home.pricing.text": "Na zařízeních {free} je Doughnut Forge zdarma ke stažení i používání, včetně šifrování textu a otevírání všeho, co vám někdo pošle. Šifrování souborů, fotek a videí je jednorázový nákup. Verze pro {paid} jsou placené aplikace, které se kupují jednou ve vlastních obchodech. Obchod ukazuje cenu pro vaši zemi.",
   "meta.pricing.title": "Ceník: jednorázový nákup, bez předplatného | Doughnut Forge",
-  "meta.pricing.description": "Doughnut Forge si koupíte jednou pro každou platformu, kterou používáte, v obchodě dané platformy. Bez předplatného, bez účtu a bez nutnosti cokoli prodlužovat.",
-  "faq.subscription.a": "Ne. Doughnut Forge je jednorázový nákup, nikdy předplatné. Koupíte si ho jednou v obchodě pro svou platformu a nic není třeba prodlužovat.",
+  "meta.pricing.description": "Na zařízeních {free} je Doughnut Forge zdarma ke stažení i používání, včetně šifrování textu a otevírání všeho, co vám někdo pošle. Šifrování souborů, fotek a videí je jednorázový nákup. Verze pro {paid} jsou placené aplikace, které se kupují jednou ve vlastních obchodech.",
+  "faq.subscription.a": "Ne. Není co obnovovat. Na zařízeních {free} je Doughnut Forge zdarma ke stažení i používání, včetně šifrování textu a otevírání všeho, co vám někdo pošle. Šifrování souborů, fotek a videí je jednorázový nákup. Verze pro {paid} jsou placené aplikace, které se kupují jednou ve vlastních obchodech.",
   "faq.offline.a": "Ne. Není potřeba zakládat žádný účet a Doughnut Forge funguje výhradně ve vašem zařízení, i bez připojení k internetu. Připojení potřebujete jen ke stažení aplikace, nebo když se rozhodnete posílat zašifrované soubory přes internet.",
-  "press.facts.priceValue": "Jednorázový nákup pro každou platformu, nikdy předplatné",
+  "press.facts.priceValue": "Na zařízeních {free} je Doughnut Forge zdarma ke stažení i používání, včetně šifrování textu a otevírání všeho, co vám někdo pošle. Šifrování souborů, fotek a videí je jednorázový nákup. Verze pro {paid} jsou placené aplikace, které se kupují jednou ve vlastních obchodech. Žádné předplatné.",
   "technical.visible.size.text": "viditelná, přibližně (velikost po kompresi).",
   "technical.encryption.auth.text": "obsah i hlavička položky jsou autentizované. Pokud se změní, otevření selže a nic se neuloží.",
   "technical.limits.recipients.text": "Kdokoli, kdo může položku otevřít, může její obsah uložit, zkopírovat nebo sdílet.",
@@ -69,5 +69,8 @@
   "faq.code.a": "S touto aktualizací nese kontaktní karta každého nové klíče, takže se kód kontaktu každého jednou změnil. Stále má 16 znaků ve čtyřech skupinách. Znovu sdílejte svou kontaktní kartu s lidmi, se kterými si píšete, a až vám kontakt pošle svou novou kartu, znovu porovnejte kódy.",
   "features.cta.text": "Šifrujte soubory a text ve vlastním zařízení a sdílejte je jen s lidmi, které si vyberete.",
   "meta.features.title": "Funkce: šifrujte soubory, složky a text bez účtu | Doughnut Forge",
-  "tabs.text": "Texty"
+  "tabs.text": "Texty",
+  "faq.free.a": "Na zařízeních {free} je Doughnut Forge zdarma ke stažení i používání, včetně šifrování textu a otevírání všeho, co vám někdo pošle. Otevírání funguje i pro soubory, fotky a videa. Vaše kontakty, identita a nastavení jsou zahrnuty a nejsou zde žádné reklamy.",
+  "faq.refund.a": "Po vrácení peněz už aplikace nešifruje soubory, fotky a videa. Šifrování textu a otevírání všeho, co vám někdo pošle, jsou stále zdarma.",
+  "faq.messaging.a": "Aplikace pro zasílání zpráv, jako je WhatsApp, šifrují zprávy koncově (end-to-end), ale jen uvnitř své vlastní aplikace. Spoléháte na společnost, která ji provozuje: na její aplikaci, její pravidla pro zálohy, na to, co může vidět o tom, jak ji používáte, a na to, zda od ní můžete snadno odejít. Doughnut Forge šifruje samotný soubor nebo zprávu, ve vašem zařízení. Ať je pošlete jakkoli, zůstanou zašifrované: e-mailem, v cloudovém úložišti, v chatu nebo vložené jako text do příspěvku na sociální síti, pokud text dorazí beze změny. Otevřít je mohou jen lidé, které vyberete. Služba, přes kterou projdou, stále vidí, že bylo něco odesláno nebo zveřejněno, kdy a přibližně jak je to velké."
 }

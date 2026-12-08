@@ -32,12 +32,12 @@
   "features.lead": "Doughnut Forge protege tus archivos y texto en tu iPhone, iPad, Android o computadora y te permite compartirlos con las personas en las que confías. Sin importar cómo los envíes, solo ellas podrán abrirlos.",
   "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "Pago único, nunca una suscripción.",
-  "home.pricing.text": "Compra Doughnut Forge una vez para cada plataforma que uses, en la tienda de esa plataforma. La tienda te muestra el precio del lugar donde vives.",
+  "home.pricing.text": "En {free}, Doughnut Forge es gratis para descargar y usar, incluidos el cifrado de texto y la apertura de todo lo que te envíen. Cifrar archivos, fotos y videos es una compra única. {paid} son apps de pago, que se compran una vez en sus tiendas. La tienda muestra el precio de tu país.",
   "meta.pricing.title": "Precios: pago único, nunca una suscripción | Doughnut Forge",
-  "meta.pricing.description": "Compra Doughnut Forge una vez para cada plataforma que uses, en la tienda de esa plataforma. Sin suscripción, sin cuenta y nada que renovar.",
-  "faq.subscription.a": "No. Doughnut Forge es un pago único, nunca una suscripción. Lo compras una vez en la tienda de tu plataforma y no hay nada que renovar.",
+  "meta.pricing.description": "En {free}, Doughnut Forge es gratis para descargar y usar, incluidos el cifrado de texto y la apertura de todo lo que te envíen. Cifrar archivos, fotos y videos es una compra única. {paid} son apps de pago, que se compran una vez en sus tiendas.",
+  "faq.subscription.a": "No. No hay nada que renovar. En {free}, Doughnut Forge es gratis para descargar y usar, incluidos el cifrado de texto y la apertura de todo lo que te envíen. Cifrar archivos, fotos y videos es una compra única. {paid} son apps de pago, que se compran una vez en sus tiendas.",
   "faq.offline.a": "No. No hay ninguna cuenta que crear, y Doughnut Forge funciona por completo en tu dispositivo, incluso sin conexión a internet. Solo necesitas conexión para descargar la app o si decides enviar archivos cifrados por internet.",
-  "press.facts.priceValue": "Pago único para cada plataforma, nunca una suscripción",
+  "press.facts.priceValue": "En {free}, Doughnut Forge es gratis para descargar y usar, incluidos el cifrado de texto y la apertura de todo lo que te envíen. Cifrar archivos, fotos y videos es una compra única. {paid} son apps de pago, que se compran una vez en sus tiendas. Sin suscripción.",
   "technical.visible.size.text": "visible, aproximadamente (el tamaño comprimido).",
   "technical.encryption.auth.text": "el contenido y el encabezado del elemento están autenticados. Si se modifican, la apertura falla y no se guarda nada.",
   "technical.limits.recipients.text": "Cualquiera que pueda abrir un elemento puede guardar, copiar o compartir su contenido.",
@@ -69,5 +69,8 @@
   "faq.code.a": "Con esta actualización, la tarjeta de contacto de cada persona lleva claves nuevas, así que el código de contacto de todos cambió una vez. Sigue teniendo 16 caracteres en cuatro grupos. Vuelve a compartir tu tarjeta de contacto con las personas con las que te escribes y vuelve a comparar los códigos cuando un contacto te envíe su nueva tarjeta.",
   "features.cta.text": "Cifra archivos y texto en tu propio dispositivo, y compártelos solo con las personas que elijas.",
   "meta.features.title": "Funciones: cifra archivos, carpetas y texto sin cuenta | Doughnut Forge",
-  "tabs.text": "Texto"
+  "tabs.text": "Texto",
+  "faq.free.a": "En {free}, Doughnut Forge es gratis para descargar y usar, incluidos el cifrado de texto y la apertura de todo lo que te envíen. La apertura también funciona con archivos, fotos y videos. Tus contactos, tu identidad y tu configuración están incluidos, y no hay anuncios.",
+  "faq.refund.a": "Después de un reembolso, la app ya no cifra archivos, fotos ni videos. El cifrado de texto y la apertura de todo lo que te envíen siguen siendo gratis.",
+  "faq.messaging.a": "Las apps de mensajería como WhatsApp cifran los mensajes de extremo a extremo, pero solo dentro de su propia app. Dependes de la empresa que la opera: su app, sus normas sobre las copias de seguridad, lo que puede ver sobre cómo la usas y si puedes dejarla fácilmente. Doughnut Forge cifra el propio archivo o mensaje, en tu dispositivo. Sigue cifrado lo envíes como lo envíes: por correo electrónico, en un almacenamiento en la nube, en un chat o pegado como texto en una publicación de una red social, siempre que el texto llegue sin cambios. Solo las personas que elijas pueden abrirlo. El servicio por el que pasa aún puede ver que se envió o publicó algo, cuándo y su tamaño aproximado."
 }

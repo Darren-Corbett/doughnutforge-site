@@ -32,12 +32,12 @@
   "features.lead": "Doughnut Forge låser dina filer och texter på din iPhone, iPad, Android eller dator och låter dig dela dem med dem du litar på. Hur du än skickar dem kan bara de öppna dem.",
   "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "Engångsköp, aldrig en prenumeration.",
-  "home.pricing.text": "Köp Doughnut Forge en gång för varje plattform du använder, i den plattformens butik. Butiken visar priset där du bor.",
+  "home.pricing.text": "På {free} är Doughnut Forge gratis att ladda ned och använda, inklusive textkryptering och öppning av allt som skickas till dig. Att kryptera filer, foton och videor är ett engångsköp. {paid} är betalda appar, köpta en gång i sina egna butiker. Butiken visar priset där du bor.",
   "meta.pricing.title": "Priser: engångsköp, aldrig en prenumeration | Doughnut Forge",
-  "meta.pricing.description": "Köp Doughnut Forge en gång för varje plattform du använder, i den plattformens butik. Ingen prenumeration, inget konto och inget att förnya.",
-  "faq.subscription.a": "Nej. Doughnut Forge är ett engångsköp, aldrig en prenumeration. Du köper appen en gång i butiken för din plattform, och det finns inget att förnya.",
+  "meta.pricing.description": "På {free} är Doughnut Forge gratis att ladda ned och använda, inklusive textkryptering och öppning av allt som skickas till dig. Att kryptera filer, foton och videor är ett engångsköp. {paid} är betalda appar, köpta en gång i sina egna butiker.",
+  "faq.subscription.a": "Nej. Det finns inget att förnya. På {free} är Doughnut Forge gratis att ladda ned och använda, inklusive textkryptering och öppning av allt som skickas till dig. Att kryptera filer, foton och videor är ett engångsköp. {paid} är betalda appar, köpta en gång i sina egna butiker.",
   "faq.offline.a": "Nej. Det finns inget konto att skapa, och Doughnut Forge fungerar helt och hållet på din enhet, även utan internetanslutning. Du behöver bara en anslutning för att ladda ner appen, eller om du väljer att skicka krypterade filer via internet.",
-  "press.facts.priceValue": "Engångsköp för varje plattform, aldrig en prenumeration",
+  "press.facts.priceValue": "På {free} är Doughnut Forge gratis att ladda ned och använda, inklusive textkryptering och öppning av allt som skickas till dig. Att kryptera filer, foton och videor är ett engångsköp. {paid} är betalda appar, köpta en gång i sina egna butiker. Ingen prenumeration.",
   "technical.visible.size.text": "ungefär synlig (den komprimerade storleken).",
   "technical.encryption.auth.text": "innehållet och objektets huvud autentiseras. Om de ändras misslyckas öppningen och ingenting sparas.",
   "technical.limits.recipients.text": "Alla som kan öppna ett objekt kan spara, kopiera eller dela innehållet.",
@@ -69,5 +69,8 @@
   "faq.code.a": "Med den här uppdateringen har allas kontaktkort nya nycklar, så allas kontaktkod har ändrats en gång. Den har fortfarande 16 tecken i fyra grupper. Dela ditt kontaktkort igen med dem du skriver med, och jämför koderna igen när en kontakt skickar sitt nya kort till dig.",
   "features.cta.text": "Kryptera filer och text på din egen enhet och dela dem bara med dem du väljer.",
   "meta.features.title": "Funktioner: kryptera filer, mappar och text utan konto | Doughnut Forge",
-  "tabs.text": "Texter"
+  "tabs.text": "Texter",
+  "faq.free.a": "På {free} är Doughnut Forge gratis att ladda ned och använda, inklusive textkryptering och öppning av allt som skickas till dig. Öppning fungerar också för filer, foton och videor. Dina kontakter, din identitet och dina inställningar ingår, och det finns ingen reklam.",
+  "faq.refund.a": "Efter en återbetalning krypterar appen inte längre filer, foton och videor. Textkryptering och öppning av allt som skickas till dig är fortfarande gratis.",
+  "faq.messaging.a": "Meddelandeappar som WhatsApp krypterar meddelanden end-to-end, men bara i sin egen app. Du förlitar dig på företaget som driver den: dess app, dess regler för säkerhetskopior, vad det kan se om hur du använder den och om du enkelt kan byta till något annat. Doughnut Forge krypterar själva filen eller meddelandet, på din enhet. Den förblir krypterad hur du än skickar den: via e-post, i molnlagring, i en chatt eller inklistrad som text i ett inlägg på sociala medier, så länge texten kommer fram oförändrad. Bara de personer du väljer kan öppna den. Tjänsten den passerar kan fortfarande se att något skickades eller publicerades, när och ungefär hur stort det är."
 }

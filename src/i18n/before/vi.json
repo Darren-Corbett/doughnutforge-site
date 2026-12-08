@@ -32,12 +32,12 @@
   "features.lead": "Doughnut Forge khóa tệp và văn bản trên iPhone, iPad, Android hoặc máy tính của bạn và cho phép bạn chia sẻ chúng với những người bạn tin tưởng. Dù bạn gửi bằng cách nào, chỉ họ mới mở được.",
   "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "Mua một lần, không bao giờ là thuê bao.",
-  "home.pricing.text": "Mua Doughnut Forge một lần cho mỗi nền tảng bạn dùng, từ cửa hàng của nền tảng đó. Cửa hàng sẽ hiển thị giá tại nơi bạn sống.",
+  "home.pricing.text": "Trên {free}, bạn có thể tải xuống và sử dụng Doughnut Forge miễn phí, bao gồm mã hóa văn bản và mở mọi thứ được gửi cho bạn. Mã hóa tệp, ảnh và video là giao dịch mua một lần. {paid} là ứng dụng trả phí, được mua một lần trong cửa hàng của từng nền tảng. Cửa hàng hiển thị giá theo nơi bạn sống.",
   "meta.pricing.title": "Giá: mua một lần, không bao giờ là thuê bao | Doughnut Forge",
-  "meta.pricing.description": "Mua Doughnut Forge một lần cho mỗi nền tảng bạn dùng, từ cửa hàng của nền tảng đó. Không thuê bao, không tài khoản và không có gì phải gia hạn.",
-  "faq.subscription.a": "Không. Doughnut Forge là sản phẩm mua một lần, không bao giờ là thuê bao. Bạn mua một lần từ cửa hàng cho nền tảng của mình, và không có gì phải gia hạn.",
+  "meta.pricing.description": "Trên {free}, bạn có thể tải xuống và sử dụng Doughnut Forge miễn phí, bao gồm mã hóa văn bản và mở mọi thứ được gửi cho bạn. Mã hóa tệp, ảnh và video là giao dịch mua một lần. {paid} là ứng dụng trả phí, được mua một lần trong cửa hàng của từng nền tảng.",
+  "faq.subscription.a": "Không. Không có gì để gia hạn. Trên {free}, bạn có thể tải xuống và sử dụng Doughnut Forge miễn phí, bao gồm mã hóa văn bản và mở mọi thứ được gửi cho bạn. Mã hóa tệp, ảnh và video là giao dịch mua một lần. {paid} là ứng dụng trả phí, được mua một lần trong cửa hàng của từng nền tảng.",
   "faq.offline.a": "Không. Không cần tạo tài khoản, và Doughnut Forge hoạt động hoàn toàn trên thiết bị của bạn, kể cả khi không có kết nối internet. Bạn chỉ cần kết nối để tải ứng dụng, hoặc khi bạn chọn gửi tệp đã mã hóa qua internet.",
-  "press.facts.priceValue": "Mua một lần cho mỗi nền tảng, không bao giờ là thuê bao",
+  "press.facts.priceValue": "Trên {free}, bạn có thể tải xuống và sử dụng Doughnut Forge miễn phí, bao gồm mã hóa văn bản và mở mọi thứ được gửi cho bạn. Mã hóa tệp, ảnh và video là giao dịch mua một lần. {paid} là ứng dụng trả phí, được mua một lần trong cửa hàng của từng nền tảng. Không có gói đăng ký.",
   "technical.visible.size.text": "thấy được, ở mức gần đúng (kích thước sau khi nén).",
   "technical.encryption.auth.text": "nội dung và phần đầu (header) của mục đều được xác thực. Nếu chúng bị thay đổi, việc mở sẽ thất bại và không có gì được lưu.",
   "technical.limits.recipients.text": "Bất kỳ ai mở được một mục đều có thể lưu, sao chép hoặc chia sẻ những gì bên trong.",
@@ -69,5 +69,8 @@
   "faq.code.a": "Với bản cập nhật này, thẻ liên hệ của mọi người đều mang khóa mới, nên mã liên hệ của mọi người đã thay đổi một lần. Mã vẫn có 16 ký tự chia thành bốn nhóm. Hãy chia sẻ lại thẻ liên hệ của bạn với những người bạn trao đổi, và so sánh lại mã khi một liên hệ gửi cho bạn thẻ mới của họ.",
   "features.cta.text": "Mã hóa tệp và văn bản ngay trên thiết bị của bạn, và chỉ chia sẻ chúng với những người bạn chọn.",
   "meta.features.title": "Tính năng: mã hóa tệp, thư mục và văn bản, không cần tài khoản | Doughnut Forge",
-  "tabs.text": "Văn bản"
+  "tabs.text": "Văn bản",
+  "faq.free.a": "Trên {free}, bạn có thể tải xuống và sử dụng Doughnut Forge miễn phí, bao gồm mã hóa văn bản và mở mọi thứ được gửi cho bạn. Bạn cũng mở được tệp, ảnh và video. Các liên hệ, danh tính và cài đặt của bạn đều được bao gồm, và không có quảng cáo.",
+  "faq.refund.a": "Sau khi hoàn tiền, ứng dụng không còn mã hóa tệp, ảnh và video. Mã hóa văn bản và mở mọi thứ được gửi cho bạn vẫn miễn phí.",
+  "faq.messaging.a": "Các ứng dụng nhắn tin như WhatsApp mã hóa tin nhắn đầu cuối, nhưng chỉ bên trong ứng dụng của chính họ. Bạn phụ thuộc vào công ty vận hành ứng dụng đó: ứng dụng của họ, quy định của họ về sao lưu, những gì họ có thể thấy về cách bạn sử dụng, và việc bạn có dễ dàng chuyển đi nơi khác hay không. Doughnut Forge mã hóa chính tệp hoặc tin nhắn, ngay trên thiết bị của bạn. Nó vẫn được mã hóa dù bạn gửi bằng cách nào: qua email, trong bộ nhớ đám mây, trong một cuộc trò chuyện, hoặc dán dưới dạng văn bản vào một bài đăng mạng xã hội, miễn là văn bản đến nơi mà không bị thay đổi. Chỉ những người bạn chọn mới mở được. Dịch vụ mà nó đi qua vẫn có thể thấy rằng có thứ gì đó đã được gửi hoặc đăng, vào lúc nào, và kích thước của nó vào khoảng bao nhiêu."
 }

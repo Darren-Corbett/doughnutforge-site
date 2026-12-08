@@ -710,7 +710,7 @@ Written 7 December 2026 behind `<Stage from="v31">`; today's text stays behind `
 | V31.3 | share-encrypted-files | The one-time code is shown only once; send it a different way, like a text or a call; keep it private even after it is typed | App verify.code.once, verify.share.hint, verify.share.private | 2026-12-07 |
 | V31.4 | share-encrypted-files | Type their code when adding the card; it checks the card is theirs; the contact shows a tick; a code can be typed later under Contact code | App verify.enter.label, verify.share.body, verify.skipped; P (the tick) | 2026-12-07 |
 | V31.5 | share-encrypted-files | Both typed: extra protection, set up automatically | `roadmap.v31.layer` (exact) | 2026-12-07 |
-| V31.6 | share-encrypted-files | The sender is named only when the file matches that contact's new card (replaces "signed with the keys on", a mum-test word) | row 6.x of the live text; WP sender section | 2026-12-07 |
+| V31.6 | share-encrypted-files | The sender is named only when the file matches that contact's new card (replaces "signed with the keys on", a mum-test word) | row 4.22 (the live text and its sources), reworded only to drop "keys" | 2026-12-07 |
 | V31.7 | can-whatsapp-read-my-messages | In the Chats tab: write a message, add photos, videos or files, send it as a small file through WhatsApp or any app; only you and the people you choose can open it; never saved unlocked | `roadmap.v31.messages`, `roadmap.v31.unlocked` (exact); App messages.json explainer.file.detail ("Send it with any app you already use, like email or WhatsApp") | 2026-12-07 |
 | V31.8 | can-whatsapp-read-my-messages | Check each contact with a one-time code you pass on yourself; a checked contact shows a tick | `roadmap.v31.check`; P | 2026-12-07 |
 

@@ -32,12 +32,12 @@
   "features.lead": "A Doughnut Forge lezárja a fájljaidat és szövegeidet az iPhone-odon, iPadeden, Androidodon vagy a számítógépeden, és lehetővé teszi, hogy megoszd őket azokkal, akikben megbízol. Bárhogyan küldöd is el őket, csak ők nyithatják meg.",
   "blog.cta.text": "Encrypt files on your own iPhone, iPad, Android or computer and share them with the people you trust.",
   "home.pricing.title": "Egyszeri vásárlás, soha nem előfizetés.",
-  "home.pricing.text": "Vedd meg a Doughnut Forge alkalmazást egyszer minden platformra, amelyet használsz, az adott platform áruházából. Az áruház a lakóhelyednek megfelelő árat mutatja.",
+  "home.pricing.text": "{free} eszközökön a Doughnut Forge ingyenesen letölthető és használható, beleértve a szövegtitkosítást és minden neked küldött tartalom megnyitását. A fájlok, fotók és videók titkosítása egyszeri vásárlás. {paid} rendszeren a Doughnut Forge fizetős alkalmazás, amelyet egyszer veszel meg a saját áruházában. Az áruház a lakóhelyed szerinti árat mutatja.",
   "meta.pricing.title": "Árak: egyszeri vásárlás, soha nem előfizetés | Doughnut Forge",
-  "meta.pricing.description": "Vedd meg a Doughnut Forge alkalmazást egyszer minden platformra, amelyet használsz, annak saját áruházából. Nincs előfizetés, nincs fiók, nincs mit megújítani.",
-  "faq.subscription.a": "Nem. A Doughnut Forge egyszeri vásárlás, soha nem előfizetés. Egyszer veszed meg a platformod áruházában, és nincs mit megújítani.",
+  "meta.pricing.description": "{free} eszközökön a Doughnut Forge ingyenesen letölthető és használható, beleértve a szövegtitkosítást és minden neked küldött tartalom megnyitását. A fájlok, fotók és videók titkosítása egyszeri vásárlás. {paid} rendszeren a Doughnut Forge fizetős alkalmazás, amelyet egyszer veszel meg a saját áruházában.",
+  "faq.subscription.a": "Nem. Nincs mit megújítani. {free} eszközökön a Doughnut Forge ingyenesen letölthető és használható, beleértve a szövegtitkosítást és minden neked küldött tartalom megnyitását. A fájlok, fotók és videók titkosítása egyszeri vásárlás. {paid} rendszeren a Doughnut Forge fizetős alkalmazás, amelyet egyszer veszel meg a saját áruházában.",
   "faq.offline.a": "Nem. Nem kell fiókot létrehoznod, és a Doughnut Forge teljes egészében a te eszközödön működik, internetkapcsolat nélkül is. Kapcsolat csak az alkalmazás letöltéséhez kell, vagy ha úgy döntesz, hogy titkosított fájlokat küldesz az interneten keresztül.",
-  "press.facts.priceValue": "Egyszeri vásárlás platformonként, soha nem előfizetés",
+  "press.facts.priceValue": "{free} eszközökön a Doughnut Forge ingyenesen letölthető és használható, beleértve a szövegtitkosítást és minden neked küldött tartalom megnyitását. A fájlok, fotók és videók titkosítása egyszeri vásárlás. {paid} rendszeren a Doughnut Forge fizetős alkalmazás, amelyet egyszer veszel meg a saját áruházában. Nincs előfizetés.",
   "technical.visible.size.text": "nagyjából látható (a tömörített méret).",
   "technical.encryption.auth.text": "a tartalom és az elem fejléce hitelesítve van. Ha megváltoztatják őket, a megnyitás sikertelen, és semmi sem kerül mentésre.",
   "technical.limits.recipients.text": "Bárki, aki meg tud nyitni egy elemet, mentheti, másolhatja vagy megoszthatja a tartalmát.",
@@ -69,5 +69,8 @@
   "faq.code.a": "Ezzel a frissítéssel mindenki névjegykártyája új kulcsokat kapott, ezért mindenki névjegykódja egyszer megváltozott. Továbbra is 16 karakterből áll, négy csoportban. Oszd meg újra a névjegykártyádat azokkal, akikkel levelezel, és hasonlítsd össze újra a kódokat, amikor egy kapcsolatod elküldi az új kártyáját.",
   "features.cta.text": "Titkosíts fájlokat és szöveget a saját eszközödön, és csak azokkal oszd meg őket, akiket te választasz.",
   "meta.features.title": "Funkciók: fájlok, mappák és szöveg titkosítása fiók nélkül | Doughnut Forge",
-  "tabs.text": "Szöveg"
+  "tabs.text": "Szöveg",
+  "faq.free.a": "{free} eszközökön a Doughnut Forge ingyenesen letölthető és használható, beleértve a szövegtitkosítást és minden neked küldött tartalom megnyitását. A megnyitás fájlokra, fotókra és videókra is működik. A kapcsolataid, az identitásod és a beállításaid is benne vannak, és nincsenek hirdetések.",
+  "faq.refund.a": "Visszatérítés után az alkalmazás már nem titkosít fájlokat, fotókat és videókat. A szövegtitkosítás és minden neked küldött tartalom megnyitása továbbra is ingyenes.",
+  "faq.messaging.a": "Az olyan üzenetküldő alkalmazások, mint a WhatsApp, végponttól végpontig titkosítják az üzeneteket, de csak a saját alkalmazásukon belül. Az alkalmazást üzemeltető cégre kell hagyatkoznod: az alkalmazására, a biztonsági mentésekre vonatkozó szabályaira, arra, hogy mit lát abból, hogyan használod, és arra, hogy könnyen el tudsz-e költözni tőle. A Doughnut Forge magát a fájlt vagy üzenetet titkosítja, a te eszközödön. Titkosítva marad, akárhogyan küldöd el: e-mailben, felhőtárhelyen, csevegésben, vagy szövegként beillesztve egy közösségimédia-bejegyzésbe, feltéve, hogy a szöveg változatlanul érkezik meg. Csak azok nyithatják meg, akiket te választasz. A szolgáltatás, amelyen áthalad, továbbra is láthatja, hogy valamit elküldtek vagy közzétettek, mikor, és nagyjából mekkora."
 }
