@@ -121,7 +121,7 @@ for (const code of ["en", "en-US"])
 // camera, so section 1 says what it asks for (final, app side 7 December 2026: on
 // Android no prompts for photos, videos or the camera); held back until 3.1 is released
 const PERMISSIONS =
-  "The app asks for a permission only when it needs one, and says why in one line. On every device, you choose photos, videos and files in the system's own picker, and the app sees only what you pick: it does not ask for access to your photo library. On iPhone and iPad, it asks to use the camera and microphone only when you tap to take a photo or video; if you say no, everything else works. On Android, it shows no permission prompts for photos, videos or the camera: taking a photo hands over to your phone's own camera app. Nothing you choose or take leaves your device unless you send it yourself.";
+  "The app asks for a permission only when it needs one, and says why in one line. On every device, you choose photos, videos and files in the system's own picker. The app sees only what you pick: it does not ask for access to your photo library. On iPhone and iPad, it asks to use the camera and microphone only when you tap to take a photo or video. If you say no, everything else works. On Android, it shows no permission prompts for photos, videos or the camera: taking a photo hands over to your phone's own camera app. Nothing you choose or take leaves your device unless you send it yourself.";
 
 test("the permissions paragraph is held back until 3.1 is released, in every language", () => {
   const held = (JSON.parse(readFileSync(`${dir}en.json`, "utf8")) as { held?: Record<string, string> }).held;
