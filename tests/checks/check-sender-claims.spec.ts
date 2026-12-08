@@ -236,3 +236,41 @@ for (const [name, lang, body, word] of [
     expect(result.code).not.toBe(0);
     expect(result.output).toContain(word);
   });
+
+// Arabic, Hebrew, Persian and Urdu (from 3.1). The app's own words: "checked" (the tick,
+// contacts.json verify.checked) and "check with the person who sent it"
+// (decryptModal.unknownSignerDetail) pass; its words for "Verified"
+// (shell.createPassword.verified, metrics.verifiedLinks) fail, and so do tamper words.
+const RTL_APP_TEXTS = {
+  ar: ["لقد فحصت بطاقة جهة الاتصال هذه برمز.", "إذا لم تكن تتوقع هذا، فتحقق مع الشخص الذي أرسله قبل أن تفتحه أو تستخدمه.", "تم الفحص مرة أخرى برمز جديد."],
+  he: ["בדקת את כרטיס איש הקשר הזה עם קוד.", "אם זה לא היה צפוי, יש לברר עם האדם ששלח את זה לפני הפתיחה או השימוש.", "נבדק שוב עם קוד חדש."],
+  fa: ["این کارت مخاطب را با یک کد بررسی کردید.", "اگر منتظر این نبودید، پیش از باز کردن یا استفاده از آن با کسی که آن را فرستاده بررسی کنید.", "دوباره با کد تازه بررسی شد."],
+  ur: ["آپ نے اس رابطہ کارڈ کو ایک کوڈ سے چیک کیا۔", "اگر آپ اس کی توقع نہیں کر رہے تھے تو اسے کھولنے یا استعمال کرنے سے پہلے بھیجنے والے سے تصدیق کر لیں۔", "نئے کوڈ سے دوبارہ چیک کیا گیا۔"],
+};
+test("passes the app's own checked and check-with-the-sender texts in Arabic, Hebrew, Persian and Urdu", async () => {
+  const files = Object.fromEntries(Object.entries(RTL_APP_TEXTS).map(([lang, texts]) => [`${lang}/index.html`, page(lang, texts.map((t) => `<p>${t}</p>`).join(""))]));
+  const result = await check(files, { v31: true });
+  expect(result.output).toContain("4 pages in 4 languages");
+  expect(result.code).toBe(0);
+});
+
+for (const [what, lang, body, words] of [
+  ["Arabic: verified contact", "ar", "<p>جهة اتصال تم التحقق منها</p>", "تم التحقق"],
+  ["Hebrew: verified contact", "he", "<p>איש קשר מאומת</p>", "מאומת"],
+  ["Persian: verified contact", "fa", "<p>مخاطب تأییدشده</p>", "تأییدشده"],
+  ["Urdu: verified contact", "ur", "<p>تصدیق شدہ رابطہ</p>", "تصدیق شدہ"],
+  ["Arabic: not tampered with", "ar", "<p>لم يتم التلاعب بالملف.</p>", "التلاعب"],
+  ["Hebrew: not tampered with", "he", "<p>הקובץ לא שובש.</p>", "שובש"],
+  ["Persian: not tampered with", "fa", "<p>فایل دستکاری نشده است.</p>", "دستکاری"],
+  ["Urdu: not tampered with", "ur", "<p>فائل میں چھیڑ چھاڑ نہیں ہوئی۔</p>", "چھیڑ چھاڑ"],
+  ["Arabic: the app proves who sent it", "ar", "<p>يثبت التطبيق من أرسل الملف.</p>", "يثبت"],
+  ["Hebrew: verify who you are", "he", "<p>האפליקציה מאמתת את הזהות שלך.</p>", "מאמתת"],
+  ["Persian: the app proves who sent it", "fa", "<p>برنامه ثابت می‌کند چه کسی فایل را فرستاده است.</p>", "ثابت می‌کند"],
+  ["Urdu: true identity", "ur", "<p>اپنے رابطوں کی اصل شناخت جانیں۔</p>", "اصل شناخت"],
+] as const) {
+  test(`fails on ${what}`, async () => {
+    const result = await check({ [`${lang}/index.html`]: page(lang, body) }, { v31: true });
+    expect(result.code).not.toBe(0);
+    expect(result.output).toContain(words);
+  });
+}
