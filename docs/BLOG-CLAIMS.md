@@ -735,3 +735,26 @@ Not claimed: the app's 3.1 menu names for sharing a card (unchanged from the liv
 | R21.1 | *Reasoning:* email copies stay in sent folders, inboxes and backups; ask what it is for and how long they keep it; send to a checked address; delete your own copies; a photo and a scan show the same details; any photo editor can draw over a detail and add text | general reasoning | 2026-12-08 |
 
 Not claimed: legal advice on who may ask for ID; right-to-rent rules; that KopieID reads UK passports; any figures.
+
+## Post 22: Does deleting a file really delete it? (draft)
+`src/content/blog/en/does-deleting-a-file-really-delete-it.mdx`, phrase "does deleting a file really delete it". Backlog row Q3. Drafted 8 December 2026, `draft: true` until the owner's yes; every source opened live on that day. Helpful only: no claim that the app deletes or shreds anything (backlog limit). Microsoft's recovery tool is named only as evidence that emptied files can come back, not recommended (backlog limit: no data-recovery product advice). Sources: SD = [NCSC: Buying, selling and donating second-hand devices](https://www.ncsc.gov.uk/guidance/buying-selling-second-hand-devices) (reviewed 7 November 2022); SS = [NCSC: Secure sanitisation of storage media](https://www.ncsc.gov.uk/guidance/secure-sanitisation-storage-media) (reviewed 5 February 2025); AM = [Apple: Delete files and folders on Mac](https://support.apple.com/en-gb/guide/mac-help/mchlp1093/mac); AP = [Apple: Delete or hide photos and videos on iPhone](https://support.apple.com/en-gb/guide/iphone/iphb4defbde9/ios); OD = [Microsoft: Restore deleted files or folders in OneDrive](https://support.microsoft.com/en-us/onedrive/restore-deleted-files-or-folders-in-onedrive); WR = [Microsoft: Windows File Recovery](https://support.microsoft.com/en-us/windows/experience/backup-recovery/windows-file-recovery).
+
+| # | Claim in the post | Source | Checked |
+|---|---|---|---|
+| 22.1 | Mac: items in the Bin "remain until you empty" it; File > Put Back | AM ("remain until you empty the Trash"; "choose File > Put Back") | 2026-12-08 |
+| 22.2 | Windows: open the Recycle Bin, select, right-click, Restore | OD (exact steps) | 2026-12-08 |
+| 22.3 | iPhone photos "kept in the Recently Deleted collection for 30 days"; recover or delete permanently any time in those 30 days | AP (exact) | 2026-12-08 |
+| 22.4 | Personal OneDrive: restore files "deleted within the last 30 days" | OD (exact) | 2026-12-08 |
+| 22.5 | Emptied items "are permanently deleted and are no longer available" | AM (exact) | 2026-12-08 |
+| 22.6 | Pressing Delete "isn't enough" | SS ("Simply hitting the 'Delete' key isn't enough") | 2026-12-08 |
+| 22.7 | Microsoft's tool tries to recover files no longer in the Recycle Bin; may fail if the space was used, "especially on a solid-state drive (SSD)" | WR (exact) | 2026-12-08 |
+| 22.8 | A determined expert "using specialist tools" may still recover data | SD (exact) | 2026-12-08 |
+| 22.9 | Before selling: back up ("Make sure you have a backup copy ..."); know your accounts and passwords; move sign-in codes to another device | SD (exact and steps) | 2026-12-08 |
+| 22.10 | Best way: "Erase all Content and Settings or Factory reset"; removes "messages, contacts, photographs, browsing history, Wi-Fi codes, passwords, and any apps you've installed" | SD (exact) | 2026-12-08 |
+| 22.11 | Do not keep personal files: "Make sure you don't choose this option ..." | SD (exact) | 2026-12-08 |
+| 22.12 | The NCSC links to the makers' instructions for Android, iPhone and iPad, Chromebook, Windows and Mac | SD | 2026-12-08 |
+| 22.13 | With FileVault or BitLocker, a factory reset makes the data unreadable; "a satisfactory level of assurance" for most devices | SS ("deletes the encryption keys, making the data unreadable"; exact) | 2026-12-08 |
+| R22.1 | *Reasoning:* deleting on one device may leave a copy in the cloud bin; deleting is fine for tidying, not for making sure nobody sees a file; a backup is the reliable way back; a reset does not remove copies in the cloud or backups | general reasoning, consistent with OD and SD | 2026-12-08 |
+| 22.D1 | No claim about Doughnut Forge in the text; the closing box only; links to the apps post | `blog.cta.*`; backlog row Q3 | repo |
+
+Not claimed: anything about SSD internals; SIM or memory cards (not on the NCSC page); any recovery product advice.
